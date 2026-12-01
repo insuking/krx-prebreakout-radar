@@ -1,23 +1,23 @@
 {
-  "generated_utc": "2026-11-20T04:12:00.875468+00:00",
-  "universe_snapshot_utc": "2026-11-20T04:11:36.833568+00:00",
+  "generated_utc": "2026-12-01T12:02:22.670158+00:00",
+  "universe_snapshot_utc": "2026-12-01T12:02:12.335566+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6225,
+  "universe_count": 6214,
   "batch_offset": 100,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-19",
+  "last_completed_session_estimate": "2026-11-30",
   "candidates": [],
   "failures": [
     {
-      "symbol": "ADP",
+      "symbol": "ADNT",
       "error": "SOURCE_DENIED_BODY"
     },
     {
@@ -409,11 +409,11 @@
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "ADMA",
+      "symbol": "ADP",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "ADNT",
+      "symbol": "ADMA",
       "error": "SOURCE_DENIED_BODY"
     }
   ],

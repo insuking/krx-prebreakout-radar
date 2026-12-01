@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-11-28T05:27:40.911077+00:00",
+  "generated_utc": "2026-12-01T12:32:26.887799+00:00",
   "market": "US",
   "status": "DAILY_RESEARCH_SIGNALS",
   "coverage": {
     "status": "SOURCE_UNAVAILABLE",
-    "universe_count": 6217,
-    "symbols_attempted": 700,
+    "universe_count": 6214,
+    "symbols_attempted": 800,
     "symbols_with_usable_prices": 0,
-    "symbols_failed": 700,
-    "symbols_unattempted": 5517
+    "symbols_failed": 800,
+    "symbols_unattempted": 5414
   },
   "signals": [],
   "major_leaders_in_top_watchlist": [],

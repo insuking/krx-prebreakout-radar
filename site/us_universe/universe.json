@@ -1,10 +1,10 @@
 {
-  "snapshot_utc": "2026-11-28T04:53:48.732218+00:00",
+  "snapshot_utc": "2026-12-01T12:02:12.335566+00:00",
   "source_urls": {
     "NASDAQ": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
     "OTHER": "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt"
   },
-  "count": 6217,
+  "count": 6214,
   "point_in_time_history": false,
   "coverage": "Current NASDAQ and other-exchange listed issues; preliminary stock filtering",
   "limitations": [
@@ -3495,13 +3495,6 @@
     {
       "symbol": "ATLC",
       "name": "Atlanticus Holdings Corporation - Common Stock",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "ATLCL",
-      "name": "Atlanticus Holdings Corporation - 6.125% Senior Notes due 2026",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
@@ -13847,7 +13840,7 @@
     },
     {
       "symbol": "EVRL",
-      "name": "Everli Global Holdings - Class A Ordinary Shares",
+      "name": "Everli Global Holdings - Class A Common Stock",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
@@ -19287,13 +19280,6 @@
     {
       "symbol": "HZN",
       "name": "Bright Horizon Energy Corporation Common Stock",
-      "exchange_source": "OTHER",
-      "listing_exchange": "N",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "HZO",
-      "name": "MarineMax, Inc.  (FL) Common Stock",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
       "security_classification": "PROVISIONAL"
@@ -29114,7 +29100,7 @@
     },
     {
       "symbol": "OPHI",
-      "name": "CollPlant Biotechnologies Ltd. - Ordinary Shares",
+      "name": "OptiPhi Computing Ltd. - Ordinary Shares",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
@@ -30027,13 +30013,6 @@
       "name": "Pitney Bowes Inc 6.70% Notes Due 2043",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "PBK",
-      "name": "PowerBank Corporation - Common Stock",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
     },
     {
@@ -31427,6 +31406,13 @@
       "name": "Post Holdings, Inc. Common Stock",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
+      "security_classification": "PROVISIONAL"
+    },
+    {
+      "symbol": "POWB",
+      "name": "PowerBank Corporation - Common Stock",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
     },
     {
@@ -40576,13 +40562,6 @@
       "name": "Valor Energy Incorporated - Common Stock",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "VAL",
-      "name": "Valaris Limited Common Shares",
-      "exchange_source": "OTHER",
-      "listing_exchange": "N",
       "security_classification": "PROVISIONAL"
     },
     {
