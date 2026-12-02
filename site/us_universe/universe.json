@@ -1,10 +1,10 @@
 {
-  "snapshot_utc": "2026-12-01T12:02:12.335566+00:00",
+  "snapshot_utc": "2026-12-02T09:00:12.736593+00:00",
   "source_urls": {
     "NASDAQ": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
     "OTHER": "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt"
   },
-  "count": 6214,
+  "count": 6207,
   "point_in_time_history": false,
   "coverage": "Current NASDAQ and other-exchange listed issues; preliminary stock filtering",
   "limitations": [
@@ -949,13 +949,6 @@
       "name": "Aeries Technology, Inc. - Class A Ordinary Share",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "AES",
-      "name": "The AES Corporation Common Stock",
-      "exchange_source": "OTHER",
-      "listing_exchange": "N",
       "security_classification": "PROVISIONAL"
     },
     {
@@ -9856,13 +9849,6 @@
       "security_classification": "PROVISIONAL"
     },
     {
-      "symbol": "CRMT",
-      "name": "America's Car-Mart, Inc. - Common Stock",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
       "symbol": "CRNC",
       "name": "Cerence Inc. - Common Stock",
       "exchange_source": "NASDAQ",
@@ -11825,13 +11811,6 @@
     {
       "symbol": "DSGN",
       "name": "Design Therapeutics, Inc. - Common Stock",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "DSGR",
-      "name": "Distribution Solutions Group, Inc. - Common Stock",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
@@ -26908,13 +26887,6 @@
       "security_classification": "PROVISIONAL"
     },
     {
-      "symbol": "NG",
-      "name": "Novagold Resources Inc.",
-      "exchange_source": "OTHER",
-      "listing_exchange": "A",
-      "security_classification": "PROVISIONAL"
-    },
-    {
       "symbol": "NGEN",
       "name": "NervGen Pharma Corp. - Common stock",
       "exchange_source": "NASDAQ",
@@ -30037,13 +30009,6 @@
       "security_classification": "PROVISIONAL"
     },
     {
-      "symbol": "PBT",
-      "name": "Permian Basin Royalty Trust Common Stock",
-      "exchange_source": "OTHER",
-      "listing_exchange": "N",
-      "security_classification": "PROVISIONAL"
-    },
-    {
       "symbol": "PBYI",
       "name": "Puma Biotechnology Inc - Common Stock",
       "exchange_source": "NASDAQ",
@@ -31882,13 +31847,6 @@
       "name": "Parsons Corporation Common Stock",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "PSNL",
-      "name": "Personalis, Inc. - Common Stock",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
     },
     {
@@ -36936,13 +36894,6 @@
       "name": "SSR Mining Inc. - Common Stock",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "SST",
-      "name": "System1, Inc. Class A Common Stock",
-      "exchange_source": "OTHER",
-      "listing_exchange": "N",
       "security_classification": "PROVISIONAL"
     },
     {
