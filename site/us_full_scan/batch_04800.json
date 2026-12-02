@@ -1,36 +1,24 @@
 {
-  "generated_utc": "2026-12-01T12:02:28.115158+00:00",
-  "universe_snapshot_utc": "2026-12-01T12:02:12.335566+00:00",
+  "generated_utc": "2026-12-02T18:25:09.658129+00:00",
+  "universe_snapshot_utc": "2026-12-02T18:24:50.576634+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6214,
+  "universe_count": 6210,
   "batch_offset": 4800,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-30",
+  "last_completed_session_estimate": "2026-12-01",
   "candidates": [],
   "failures": [
     {
-      "symbol": "RMTI",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "RNAQ",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "RNAQU",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "RNAZ",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "RNG",
@@ -405,15 +393,27 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "RNA",
-      "error": "SOURCE_DENIED_BODY"
+      "symbol": "RZLV",
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "RMTX",
-      "error": "SOURCE_DENIED_BODY"
+      "symbol": "S",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SA",
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "RNAC",
+      "error": "SOURCE_DENIED_BODY"
+    },
+    {
+      "symbol": "RNAQ",
+      "error": "SOURCE_DENIED_BODY"
+    },
+    {
+      "symbol": "RNAQU",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
@@ -424,4 +424,5 @@
     "US market holiday handling is approximate; stale bars are rejected",
     "Do not trade based solely on this screen"
   ]
+} ]
 }

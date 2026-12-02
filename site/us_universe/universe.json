@@ -1,10 +1,10 @@
 {
-  "snapshot_utc": "2026-12-02T09:00:12.736593+00:00",
+  "snapshot_utc": "2026-12-02T18:24:50.576634+00:00",
   "source_urls": {
     "NASDAQ": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
     "OTHER": "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt"
   },
-  "count": 6207,
+  "count": 6210,
   "point_in_time_history": false,
   "coverage": "Current NASDAQ and other-exchange listed issues; preliminary stock filtering",
   "limitations": [
@@ -1250,6 +1250,13 @@
       "name": "Argan, Inc. Common Stock",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
+      "security_classification": "PROVISIONAL"
+    },
+    {
+      "symbol": "AGXI",
+      "name": "Ace Green Holdings, Inc. - Common stock",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
     },
     {
@@ -27118,6 +27125,13 @@
       "security_classification": "PROVISIONAL"
     },
     {
+      "symbol": "NLST",
+      "name": "Netlist, Inc. - Common Stock",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
+      "security_classification": "PROVISIONAL"
+    },
+    {
       "symbol": "NLY",
       "name": "Annaly Capital Management Inc. Common Stock",
       "exchange_source": "OTHER",
@@ -32533,6 +32547,13 @@
       "name": "Ferrari N.V. Common Shares",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
+      "security_classification": "PROVISIONAL"
+    },
+    {
+      "symbol": "RACV",
+      "name": "Research Alliance Corporation V - Ordinary Shares",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
     },
     {

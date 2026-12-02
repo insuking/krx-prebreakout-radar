@@ -1,52 +1,24 @@
 {
-  "generated_utc": "2026-11-18T04:39:22.413402+00:00",
-  "universe_snapshot_utc": "2026-11-18T04:39:07.812446+00:00",
+  "generated_utc": "2026-12-02T18:25:08.520011+00:00",
+  "universe_snapshot_utc": "2026-12-02T18:24:50.576634+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6227,
+  "universe_count": 6210,
   "batch_offset": 3200,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-17",
+  "last_completed_session_estimate": "2026-12-01",
   "candidates": [],
   "failures": [
     {
-      "symbol": "LANV",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "LASE",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LASR",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LATA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "LATAU",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LAUR",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LAW",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LAWR",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "LAZ",
@@ -405,15 +377,43 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "LAR",
+      "symbol": "LLYVK",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LMAT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LMB",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LMND",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LMNR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LMRI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LMT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LAUR",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "LARK",
+      "symbol": "LAWR",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "LAND",
+      "symbol": "LAW",
       "error": "SOURCE_DENIED_BODY"
     }
   ],

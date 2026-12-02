@@ -1,32 +1,24 @@
 {
-  "generated_utc": "2026-11-18T04:39:21.329728+00:00",
-  "universe_snapshot_utc": "2026-11-18T04:39:07.812446+00:00",
+  "generated_utc": "2026-12-02T18:25:07.400086+00:00",
+  "universe_snapshot_utc": "2026-12-02T18:24:50.576634+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6227,
+  "universe_count": 6210,
   "batch_offset": 1600,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-17",
+  "last_completed_session_estimate": "2026-12-01",
   "candidates": [],
   "failures": [
     {
       "symbol": "DHCNI",
       "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "DHF",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "DHI",
-      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "DHR",
@@ -361,10 +353,6 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "DSGR",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "DSGX",
       "error": "SOURCE_DENIED_SKIPPED"
     },
@@ -405,15 +393,27 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "DHC",
+      "symbol": "DT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "DTB",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "DTCX",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "DHI",
+      "error": "SOURCE_DENIED_BODY"
+    },
+    {
+      "symbol": "DHF",
       "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "DHCNL",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "DH",
       "error": "SOURCE_DENIED_BODY"
     }
   ],

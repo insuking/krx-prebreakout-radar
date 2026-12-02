@@ -1,68 +1,24 @@
 {
-  "generated_utc": "2026-11-18T04:39:22.983438+00:00",
-  "universe_snapshot_utc": "2026-11-18T04:39:07.812446+00:00",
+  "generated_utc": "2026-12-02T18:25:09.112092+00:00",
+  "universe_snapshot_utc": "2026-12-02T18:24:50.576634+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6227,
+  "universe_count": 6210,
   "batch_offset": 4000,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-17",
+  "last_completed_session_estimate": "2026-12-01",
   "candidates": [],
   "failures": [
     {
-      "symbol": "NVA",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "NVCR",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NVCT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NVDA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NVEC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NVG",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NVGS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NVMI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NVNO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NVO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "NVR",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NVRI",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "NVS",
@@ -277,6 +233,10 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
+      "symbol": "OBMT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
       "symbol": "OBT",
       "error": "SOURCE_DENIED_SKIPPED"
     },
@@ -405,15 +365,55 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "NVAX",
+      "symbol": "OGE",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "OGEN",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "OGG",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "OGI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "OGN",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "OGS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "OHAC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "OHACU",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "OHI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "OI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NVO",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "NUWE",
+      "symbol": "NVNO",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "NUW",
+      "symbol": "NVRI",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
@@ -424,4 +424,5 @@
     "US market holiday handling is approximate; stale bars are rejected",
     "Do not trade based solely on this screen"
   ]
+} ]
 }
