@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-02T00:57:15.031220+09:00",
+  "run_at_kst": "2026-12-03T06:27:00.324757+09:00",
   "market_open_window": false,
   "mode": "public_quote_observation_only",
   "message": "Public quote observations are not verified real-time trades. BUY disabled.",
@@ -8,17 +8,17 @@
       "code": "031330",
       "name": "에스에이엠티",
       "group": "A",
-      "base_date": "2026-12-01",
-      "base_close": "7410",
-      "checked_at": "2026-12-02T00:57:15.031220+09:00",
+      "base_date": "2026-12-02",
+      "base_close": "7350",
+      "checked_at": "2026-12-03T06:27:00.324757+09:00",
       "status": "WATCH",
       "verified_gates": 0,
       "required_gates": 5,
       "errors": [
         "실시간성/거래일 확인 불가: 매수 신호 불허"
       ],
-      "public_display_price": 7410.0,
-      "quote_timestamp": "2026-12-01T20:20:24+09:00",
+      "public_display_price": 7350.0,
+      "quote_timestamp": "2026-12-02T20:20:23+09:00",
       "quote_source": "Naver mobile public endpoint (may be delayed)",
       "price_vs_previous_close_pct": 0.0,
       "gates": {
@@ -30,20 +30,20 @@
       }
     },
     {
-      "code": "032820",
-      "name": "우리기술",
+      "code": "012030",
+      "name": "DB",
       "group": "A",
-      "base_date": "2026-12-01",
-      "base_close": "9350",
-      "checked_at": "2026-12-02T00:57:15.031220+09:00",
+      "base_date": "2026-12-02",
+      "base_close": "2595",
+      "checked_at": "2026-12-03T06:27:00.324757+09:00",
       "status": "WATCH",
       "verified_gates": 0,
       "required_gates": 5,
       "errors": [
         "실시간성/거래일 확인 불가: 매수 신호 불허"
       ],
-      "public_display_price": 9350.0,
-      "quote_timestamp": "2026-12-01T20:20:26+09:00",
+      "public_display_price": 2595.0,
+      "quote_timestamp": "2026-12-02T20:20:21+09:00",
       "quote_source": "Naver mobile public endpoint (may be delayed)",
       "price_vs_previous_close_pct": 0.0,
       "gates": {
@@ -55,20 +55,20 @@
       }
     },
     {
-      "code": "038500",
-      "name": "삼표시멘트",
+      "code": "086790",
+      "name": "하나금융지주",
       "group": "A",
-      "base_date": "2026-12-01",
-      "base_close": "5860",
-      "checked_at": "2026-12-02T00:57:15.031220+09:00",
+      "base_date": "2026-12-02",
+      "base_close": "121500",
+      "checked_at": "2026-12-03T06:27:00.324757+09:00",
       "status": "WATCH",
       "verified_gates": 0,
       "required_gates": 5,
       "errors": [
         "실시간성/거래일 확인 불가: 매수 신호 불허"
       ],
-      "public_display_price": 5860.0,
-      "quote_timestamp": "2026-12-01T20:20:26+09:00",
+      "public_display_price": 121500.0,
+      "quote_timestamp": "2026-12-02T20:20:24+09:00",
       "quote_source": "Naver mobile public endpoint (may be delayed)",
       "price_vs_previous_close_pct": 0.0,
       "gates": {
@@ -80,20 +80,20 @@
       }
     },
     {
-      "code": "108490",
-      "name": "로보티즈",
+      "code": "179290",
+      "name": "엠아이텍",
       "group": "B",
-      "base_date": "2026-12-01",
-      "base_close": "304500",
-      "checked_at": "2026-12-02T00:57:15.031220+09:00",
+      "base_date": "2026-12-02",
+      "base_close": "3930",
+      "checked_at": "2026-12-03T06:27:00.324757+09:00",
       "status": "WATCH",
       "verified_gates": 0,
       "required_gates": 5,
       "errors": [
         "실시간성/거래일 확인 불가: 매수 신호 불허"
       ],
-      "public_display_price": 304500.0,
-      "quote_timestamp": "2026-12-01T20:20:25+09:00",
+      "public_display_price": 3930.0,
+      "quote_timestamp": "2026-12-02T20:20:23+09:00",
       "quote_source": "Naver mobile public endpoint (may be delayed)",
       "price_vs_previous_close_pct": 0.0,
       "gates": {
@@ -105,20 +105,20 @@
       }
     },
     {
-      "code": "058610",
-      "name": "에스피지",
+      "code": "125490",
+      "name": "한라캐스트",
       "group": "B",
-      "base_date": "2026-12-01",
-      "base_close": "101300",
-      "checked_at": "2026-12-02T00:57:15.031220+09:00",
+      "base_date": "2026-12-02",
+      "base_close": "13460",
+      "checked_at": "2026-12-03T06:27:00.324757+09:00",
       "status": "WATCH",
       "verified_gates": 0,
       "required_gates": 5,
       "errors": [
         "실시간성/거래일 확인 불가: 매수 신호 불허"
       ],
-      "public_display_price": 101300.0,
-      "quote_timestamp": "2026-12-01T20:20:26+09:00",
+      "public_display_price": 13460.0,
+      "quote_timestamp": "2026-12-02T20:20:25+09:00",
       "quote_source": "Naver mobile public endpoint (may be delayed)",
       "price_vs_previous_close_pct": 0.0,
       "gates": {
@@ -130,20 +130,20 @@
       }
     },
     {
-      "code": "358570",
-      "name": "지아이이노베이션",
+      "code": "448900",
+      "name": "한국피아이엠",
       "group": "B",
-      "base_date": "2026-12-01",
-      "base_close": "9590",
-      "checked_at": "2026-12-02T00:57:15.031220+09:00",
+      "base_date": "2026-12-02",
+      "base_close": "60800",
+      "checked_at": "2026-12-03T06:27:00.324757+09:00",
       "status": "WATCH",
       "verified_gates": 0,
       "required_gates": 5,
       "errors": [
         "실시간성/거래일 확인 불가: 매수 신호 불허"
       ],
-      "public_display_price": 9590.0,
-      "quote_timestamp": "2026-12-01T20:20:25+09:00",
+      "public_display_price": 60800.0,
+      "quote_timestamp": "2026-12-02T20:20:23+09:00",
       "quote_source": "Naver mobile public endpoint (may be delayed)",
       "price_vs_previous_close_pct": 0.0,
       "gates": {
