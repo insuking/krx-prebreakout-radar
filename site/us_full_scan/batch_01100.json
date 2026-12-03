@@ -1,36 +1,24 @@
 {
-  "generated_utc": "2026-11-27T05:16:17.914300+00:00",
-  "universe_snapshot_utc": "2026-11-27T05:16:05.297912+00:00",
+  "generated_utc": "2026-12-03T22:14:53.773345+00:00",
+  "universe_snapshot_utc": "2026-12-03T22:14:41.712550+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6220,
+  "universe_count": 6209,
   "batch_offset": 1100,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-26",
+  "last_completed_session_estimate": "2026-12-02",
   "candidates": [],
   "failures": [
     {
-      "symbol": "CDNS",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "CDT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CDTG",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "CDW",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "CDXS",
@@ -405,7 +393,19 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "CDRE",
+      "symbol": "CIGI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CIGL",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CII",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CDT",
       "error": "SOURCE_DENIED_BODY"
     },
     {
@@ -413,7 +413,7 @@
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "CDP",
+      "symbol": "CDTG",
       "error": "SOURCE_DENIED_BODY"
     }
   ],

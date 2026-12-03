@@ -1,56 +1,24 @@
 {
-  "generated_utc": "2026-11-27T05:16:19.622264+00:00",
-  "universe_snapshot_utc": "2026-11-27T05:16:05.297912+00:00",
+  "generated_utc": "2026-12-03T22:14:55.177228+00:00",
+  "universe_snapshot_utc": "2026-12-03T22:14:41.712550+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6220,
+  "universe_count": 6209,
   "batch_offset": 3500,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-26",
+  "last_completed_session_estimate": "2026-12-02",
   "candidates": [],
   "failures": [
     {
-      "symbol": "MEVO",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "MF",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "MFA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "MFA$B",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "MFAN",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "MFAO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "MFC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "MFG",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "MFI",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "MFIC",
@@ -405,15 +373,47 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "METCI",
+      "symbol": "MMU",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MMYT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MNDO",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MNDR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MNDY",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MNKD",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MNOV",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MNPR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MFC",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "MEVOU",
+      "symbol": "MFI",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "METCZ",
+      "symbol": "MFAO",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
@@ -424,5 +424,4 @@
     "US market holiday handling is approximate; stale bars are rejected",
     "Do not trade based solely on this screen"
   ]
-}]
 }

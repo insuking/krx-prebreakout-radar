@@ -1,68 +1,24 @@
 {
-  "generated_utc": "2026-11-21T04:12:17.104607+00:00",
-  "universe_snapshot_utc": "2026-11-21T04:11:59.148274+00:00",
+  "generated_utc": "2026-12-03T22:14:58.202144+00:00",
+  "universe_snapshot_utc": "2026-12-03T22:14:41.712550+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6224,
+  "universe_count": 6209,
   "batch_offset": 4900,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-20",
+  "last_completed_session_estimate": "2026-12-02",
   "candidates": [],
   "failures": [
     {
-      "symbol": "RYTM",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "RYZ",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "RZAI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "RZC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "RZLT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "RZLV",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "S",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SAAQ",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SAAQU",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "SABA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SABR",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "SABS",
@@ -82,10 +38,6 @@
     },
     {
       "symbol": "SAFT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SAFX",
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
@@ -405,15 +357,63 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "RYOJ",
+      "symbol": "SDHC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SDHI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SDHIR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SDHIU",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SDHY",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SDOT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SDRL",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SEAL$A",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SEAL$B",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SEAT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SEB",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SECZ",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SAAQU",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "RYN",
+      "symbol": "SABR",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "RYM",
+      "symbol": "SAAQ",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
@@ -423,7 +423,5 @@
     "Heuristic scores are NOT calibrated probabilities",
     "US market holiday handling is approximate; stale bars are rejected",
     "Do not trade based solely on this screen"
-  ]
-} screen"
   ]
 }

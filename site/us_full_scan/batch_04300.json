@@ -1,56 +1,24 @@
 {
-  "generated_utc": "2026-11-27T05:16:20.197880+00:00",
-  "universe_snapshot_utc": "2026-11-27T05:16:05.297912+00:00",
+  "generated_utc": "2026-12-03T22:14:55.668568+00:00",
+  "universe_snapshot_utc": "2026-12-03T22:14:41.712550+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6220,
+  "universe_count": 6209,
   "batch_offset": 4300,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-26",
+  "last_completed_session_estimate": "2026-12-02",
   "candidates": [],
   "failures": [
     {
-      "symbol": "PCF",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "PCN",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PCOR",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PCQ",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PCSA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "PCT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PCTTU",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PCTY",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PCVX",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "PCYO",
@@ -405,15 +373,47 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "PCM",
+      "symbol": "PINS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PIPR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PJT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PK",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PKBK",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PKE",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PKG",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PKOH",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PCTTU",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "PCG",
+      "symbol": "PCVX",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "PCB",
+      "symbol": "PCTY",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
@@ -421,7 +421,7 @@
     "Current listings only; not point-in-time delisted universe",
     "Stooq data license, completeness and adjustment basis not independently validated",
     "Heuristic scores are NOT calibrated probabilities",
-    "US market holiliday handling is approximate; stale bars are rejected",
+    "US market holiday handling is approximate; stale bars are rejected",
     "Do not trade based solely on this screen"
   ]
 }
