@@ -1,10 +1,10 @@
 {
-  "snapshot_utc": "2026-12-02T18:24:50.576634+00:00",
+  "snapshot_utc": "2026-12-03T13:23:44.135804+00:00",
   "source_urls": {
     "NASDAQ": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
     "OTHER": "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt"
   },
-  "count": 6210,
+  "count": 6209,
   "point_in_time_history": false,
   "coverage": "Current NASDAQ and other-exchange listed issues; preliminary stock filtering",
   "limitations": [
@@ -5818,7 +5818,7 @@
     },
     {
       "symbol": "BN",
-      "name": "Brookfield Corporation Class A Limited Voting Shares",
+      "name": "Brookfield Corporation Ltd. Class A Limited Voting Shares",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
       "security_classification": "PROVISIONAL"
@@ -5882,13 +5882,6 @@
     {
       "symbol": "BNS",
       "name": "Bank Nova Scotia Halifax Pfd 3 Ordinary Shares",
-      "exchange_source": "OTHER",
-      "listing_exchange": "N",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "BNT",
-      "name": "Brookfield Wealth Solutions Ltd. Class A Exchangeable Limited Voting Shares",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
       "security_classification": "PROVISIONAL"
@@ -12805,6 +12798,13 @@
     {
       "symbol": "ELPW",
       "name": "Elong Power Holding Limited - Class A Ordinary Shares",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
+      "security_classification": "PROVISIONAL"
+    },
+    {
+      "symbol": "ELRY",
+      "name": "Elroy Air, Inc. - Common Stock",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
@@ -20496,20 +20496,6 @@
       "security_classification": "PROVISIONAL"
     },
     {
-      "symbol": "IPXG",
-      "name": "Inection Point Acquisition Corp. VII  - Class A Ordinary Shares",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "IPXGU",
-      "name": "Inection Point Acquisition Corp. VII  - Unit",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
       "symbol": "IQI",
       "name": "Invesco Quality Municipal Income Trust Common Stock",
       "exchange_source": "OTHER",
@@ -26894,6 +26880,13 @@
       "security_classification": "PROVISIONAL"
     },
     {
+      "symbol": "NG",
+      "name": "NovaGold Corp Voting Common Stock",
+      "exchange_source": "OTHER",
+      "listing_exchange": "N",
+      "security_classification": "PROVISIONAL"
+    },
+    {
       "symbol": "NGEN",
       "name": "NervGen Pharma Corp. - Common stock",
       "exchange_source": "NASDAQ",
@@ -28001,7 +27994,7 @@
     },
     {
       "symbol": "NVGS",
-      "name": "Navigator Holdings Ltd. Ordinary Shares (Marshall Islands)",
+      "name": "Navigator Gas plc Ordinary Shares",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
       "security_classification": "PROVISIONAL"
@@ -30018,6 +30011,13 @@
     {
       "symbol": "PBR",
       "name": "Petroleo Brasileiro S.A. Petrobras ADS",
+      "exchange_source": "OTHER",
+      "listing_exchange": "N",
+      "security_classification": "PROVISIONAL"
+    },
+    {
+      "symbol": "PBT",
+      "name": "PBT Land and Minerals, Inc. Class A Common Stock",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
       "security_classification": "PROVISIONAL"
@@ -35763,13 +35763,6 @@
       "security_classification": "PROVISIONAL"
     },
     {
-      "symbol": "SLE",
-      "name": "Super League Enterprise, Inc. - Common Stock",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
       "symbol": "SLF",
       "name": "Sun Life Financial Inc. Common Stock",
       "exchange_source": "OTHER",
@@ -37317,6 +37310,13 @@
       "security_classification": "PROVISIONAL"
     },
     {
+      "symbol": "SUPA",
+      "name": "Superplanet, Inc. - Common Stock",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
+      "security_classification": "PROVISIONAL"
+    },
+    {
       "symbol": "SUPN",
       "name": "Supernus, Inc. - Common Stock",
       "exchange_source": "NASDAQ",
@@ -38068,13 +38068,6 @@
     {
       "symbol": "TEAM",
       "name": "Atlassian Corporation  - Class A Common Stock",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "TECH",
-      "name": "Bio-Techne Corp - Common Stock",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
