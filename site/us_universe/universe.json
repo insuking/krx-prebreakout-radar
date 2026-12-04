@@ -1,10 +1,10 @@
 {
-  "snapshot_utc": "2026-12-04T11:38:20.010550+00:00",
+  "snapshot_utc": "2026-12-04T19:42:47.226878+00:00",
   "source_urls": {
     "NASDAQ": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
     "OTHER": "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt"
   },
-  "count": 6207,
+  "count": 6208,
   "point_in_time_history": false,
   "coverage": "Current NASDAQ and other-exchange listed issues; preliminary stock filtering",
   "limitations": [
@@ -14191,6 +14191,13 @@
     {
       "symbol": "FBLG",
       "name": "FibroBiologics, Inc. - Common Stock",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
+      "security_classification": "PROVISIONAL"
+    },
+    {
+      "symbol": "FBLLU",
+      "name": "Football Manager SPAC Inc. - Units",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
