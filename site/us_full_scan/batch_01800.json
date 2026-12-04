@@ -1,52 +1,24 @@
 {
-  "generated_utc": "2026-11-24T07:02:19.524021+00:00",
-  "universe_snapshot_utc": "2026-11-24T07:02:04.122534+00:00",
+  "generated_utc": "2026-12-04T11:38:45.361168+00:00",
+  "universe_snapshot_utc": "2026-12-04T11:38:20.010550+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6222,
+  "universe_count": 6207,
   "batch_offset": 1800,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-23",
+  "last_completed_session_estimate": "2026-12-03",
   "candidates": [],
   "failures": [
     {
-      "symbol": "EGY",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "EH",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "EHC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "EHGO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "EHI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "EHLD",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "EHTH",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "EIC",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "EIG",
@@ -134,6 +106,10 @@
     },
     {
       "symbol": "ELPW",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "ELRY",
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
@@ -405,15 +381,39 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "EGP",
+      "symbol": "EQ",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "EQBK",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "EQH",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "EQIX",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "EQNR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "EQPT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "EHLD",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "EGO",
+      "symbol": "EHTH",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "EGHT",
+      "symbol": "EHI",
       "error": "SOURCE_DENIED_BODY"
     }
   ],

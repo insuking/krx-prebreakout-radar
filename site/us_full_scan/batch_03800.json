@@ -1,108 +1,48 @@
 {
-  "generated_utc": "2026-11-20T04:11:51.808796+00:00",
-  "universe_snapshot_utc": "2026-11-20T04:11:36.833568+00:00",
+  "generated_utc": "2026-12-04T11:38:35.844244+00:00",
+  "universe_snapshot_utc": "2026-12-04T11:38:20.010550+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6225,
+  "universe_count": 6207,
   "batch_offset": 3800,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-19",
+  "last_completed_session_estimate": "2026-12-03",
   "candidates": [],
   "failures": [
     {
-      "symbol": "NCOOU",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "NCTY",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NCV",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NCV$A",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NCZ",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NCZ$A",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NDAQ",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NDLS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NDMO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NDRA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NDSN",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NE",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NEA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NECB",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NEE",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "NEE$N",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "UNSUPPORTED_SYMBOL_FORMAT"
     },
     {
       "symbol": "NEE$S",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "UNSUPPORTED_SYMBOL_FORMAT"
     },
     {
       "symbol": "NEE$T",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "UNSUPPORTED_SYMBOL_FORMAT"
     },
     {
       "symbol": "NEE$U",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "UNSUPPORTED_SYMBOL_FORMAT"
     },
     {
       "symbol": "NEE$V",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "UNSUPPORTED_SYMBOL_FORMAT"
     },
     {
       "symbol": "NEE$W",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "UNSUPPORTED_SYMBOL_FORMAT"
     },
     {
-      "symbol": "NEGG",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "symbol": "NECB",
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "NEM",
@@ -349,248 +289,132 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "NLY",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NLY$F",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NMAD",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NMAI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NMAX",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NMCO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NMFC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NMFCZ",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NMG",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NMI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NMIH",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NML",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NMM",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NMP",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NCRA",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "NCT",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "NCPL",
-      "error": "SOURCE_DENIED_BODY"
-    }
-  ],
-  "warnings": [
-    "Current listings only; not point-in-time delisted universe",
-    "Stooq data license, completeness and adjustment basis not independently validated",
-    "Heuristic scores are NOT calibrated probabilities",
-    "US market holiday handling is approximate; stale bars are rejected",
-    "Do not trade based solely on this screen"
-  ]
-}}n"
-  ]
-}ConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "NIM",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "NINE",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "NIQ",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "NIVF",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "NIXX",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "NJR",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "NKE",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "NKLR",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "NKSH",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "NKTR",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "NKTX",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "NKX",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "NL",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "NLY$F",
-      "error": "UNSUPPORTED_SYMBOL_FORMAT"
-    },
-    {
-      "symbol": "NLOP",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
       "symbol": "NLST",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "NLY",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NLY$F",
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "NMAD",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "NMAI",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "NMAX",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "NMCO",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "NMFC",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "NMG",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "NMFCZ",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "NMIH",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "symbol": "NMG",
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "NMI",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NMIH",
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "NML",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "NMM",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "NMP",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "NMPAR",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "NMRA",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "NMPAU",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "NMS",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "symbol": "NMRA",
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "NMRK",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NMS",
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "NMT",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "NMTC",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "NMZ",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "NN",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "NNBR",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "NNE",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "NNI",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NNN",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NNNN",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NEA",
+      "error": "SOURCE_DENIED_BODY"
+    },
+    {
+      "symbol": "NEE",
+      "error": "SOURCE_DENIED_BODY"
+    },
+    {
+      "symbol": "NEGG",
+      "error": "SOURCE_DENIED_BODY"
     }
   ],
   "warnings": [

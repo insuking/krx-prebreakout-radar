@@ -1,108 +1,24 @@
 {
-  "generated_utc": "2026-11-13T03:32:22.998964+00:00",
-  "universe_snapshot_utc": "2026-11-13T03:32:02.411040+00:00",
+  "generated_utc": "2026-12-04T11:38:37.118576+00:00",
+  "universe_snapshot_utc": "2026-12-04T11:38:20.010550+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6226,
+  "universe_count": 6207,
   "batch_offset": 5400,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-12",
+  "last_completed_session_estimate": "2026-12-03",
   "candidates": [],
   "failures": [
     {
-      "symbol": "TACT",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "TAOX",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TAP",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TAP.A",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TARA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TARS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TASK",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TATT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TAVI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TAVIR",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TAVIU",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TAYD",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TBB",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TBBB",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TBBK",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TBCH",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TBCV",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TBCVU",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TBI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TBLA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TBLD",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "TBN",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "TCBK",
@@ -226,10 +142,6 @@
     },
     {
       "symbol": "TEAM",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TECH",
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
@@ -405,202 +317,104 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "TAOP",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "TALO",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "TANH",
-      "error": "SOURCE_DENIED_BODY"
-    }
-  ],
-  "warnings": [
-    "Current listings only; not point-in-time delisted universe",
-    "Stooq data license, completeness and adjustment basis not independently validated",
-    "Heuristic scores are NOT calibrated probabilities",
-    "US market holiday handling is approximate; stale bars are rejected",
-    "Do not trade based solely on this screen"
-  ]
-}rt=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "TFII",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "TFPM",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "TFSL",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "TG",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "TFX",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "TGB",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "TGE",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "TGHL",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "TGL",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "TGEN",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "TGLS",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "TGS",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "TGT",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "TGTX",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "THEO",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "TH",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "THC",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "THCH",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "THFF",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "THG",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "THH",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "THEOU",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "THQ",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "THO",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
       "symbol": "THRM",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "THM",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "TIGO",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "THRY",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "THW",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "TIC",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "TIL",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "TILE",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "symbol": "TIGO",
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "TII",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "TIL",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "TILE",
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "TIPT",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "TISI",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "TITN",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "TJGC",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "TJX",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
-    },
-    {
-      "symbol": "TKO",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "TK",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "TKC",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "TKNO",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "TLAC",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "symbol": "TKO",
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "TKR",
-      "error": "HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s="
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "TLAC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "TLACU",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "TLF",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "TLIH",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "TBLD",
+      "error": "SOURCE_DENIED_BODY"
+    },
+    {
+      "symbol": "TBLA",
+      "error": "SOURCE_DENIED_BODY"
+    },
+    {
+      "symbol": "TBI",
+      "error": "SOURCE_DENIED_BODY"
     }
   ],
   "warnings": [

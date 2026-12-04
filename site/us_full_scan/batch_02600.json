@@ -1,56 +1,24 @@
 {
-  "generated_utc": "2026-11-24T07:02:20.354128+00:00",
-  "universe_snapshot_utc": "2026-11-24T07:02:04.122534+00:00",
+  "generated_utc": "2026-12-04T11:38:46.001116+00:00",
+  "universe_snapshot_utc": "2026-12-04T11:38:20.010550+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6222,
+  "universe_count": 6207,
   "batch_offset": 2600,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-23",
+  "last_completed_session_estimate": "2026-12-03",
   "candidates": [],
   "failures": [
     {
-      "symbol": "HDB",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "HE",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "HEI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "HEI.A",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "HELE",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "HELP",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "HEQ",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "HERZ",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "HESM",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "HFBL",
@@ -405,15 +373,47 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "HDRN",
+      "symbol": "HSDT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "HSHP",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "HSIC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "HSLV",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "HST",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "HSTM",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "HSY",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "HTB",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "HELP",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "HDSN",
+      "symbol": "HESM",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "HD",
+      "symbol": "HERZ",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
@@ -424,5 +424,4 @@
     "US market holiday handling is approximate; stale bars are rejected",
     "Do not trade based solely on this screen"
   ]
-}
 }

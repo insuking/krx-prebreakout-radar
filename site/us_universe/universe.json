@@ -1,10 +1,10 @@
 {
-  "snapshot_utc": "2026-12-03T22:14:41.712550+00:00",
+  "snapshot_utc": "2026-12-04T11:38:20.010550+00:00",
   "source_urls": {
     "NASDAQ": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
     "OTHER": "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt"
   },
-  "count": 6209,
+  "count": 6207,
   "point_in_time_history": false,
   "coverage": "Current NASDAQ and other-exchange listed issues; preliminary stock filtering",
   "limitations": [
@@ -7525,13 +7525,6 @@
       "security_classification": "PROVISIONAL"
     },
     {
-      "symbol": "CCHH",
-      "name": "CCH Holdings Ltd - Class A Ordinary Shares",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
       "symbol": "CCI",
       "name": "Crown Castle Inc. Common Stock",
       "exchange_source": "OTHER",
@@ -12615,7 +12608,7 @@
     },
     {
       "symbol": "EHGO",
-      "name": "Eshallgo Inc. - Class A Ordinary Shares",
+      "name": "Eshallgo International Inc - Class A Ordinary Shares",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
@@ -14401,6 +14394,13 @@
     {
       "symbol": "FDUS",
       "name": "Fidus Investment Corporation - Closed End Fund",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
+      "security_classification": "PROVISIONAL"
+    },
+    {
+      "symbol": "FDVS",
+      "name": "Foodverse Holding Limited - Class A Ordinary Shares",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
@@ -17278,13 +17278,6 @@
     {
       "symbol": "GPK",
       "name": "Graphic Packaging Holding Company",
-      "exchange_source": "OTHER",
-      "listing_exchange": "N",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "GPMT",
-      "name": "Granite Point Mortgage Trust Inc. Common Stock",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
       "security_classification": "PROVISIONAL"
@@ -27762,6 +27755,13 @@
       "security_classification": "PROVISIONAL"
     },
     {
+      "symbol": "NTH",
+      "name": "Nth Cycle Holdings, Inc. Common Stock",
+      "exchange_source": "OTHER",
+      "listing_exchange": "N",
+      "security_classification": "PROVISIONAL"
+    },
+    {
       "symbol": "NTHI",
       "name": "NeOnc Technologies Holdings, Inc. - Common Stock",
       "exchange_source": "NASDAQ",
@@ -29542,13 +29542,6 @@
     {
       "symbol": "OXLCL",
       "name": "Oxford Lane Capital Corp. - 6.75% Notes due 2031",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "OXLCZ",
-      "name": "Oxford Lane Capital Corp. - 5.00% Notes due 2027",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
@@ -35578,13 +35571,6 @@
       "name": "SiriusXM Holdings Inc. - Common Stock",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "SITC",
-      "name": "SITE Centers Corp. Common Stock",
-      "exchange_source": "OTHER",
-      "listing_exchange": "N",
       "security_classification": "PROVISIONAL"
     },
     {
