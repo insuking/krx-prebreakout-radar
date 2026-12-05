@@ -1,5 +1,5 @@
 {
-  "snapshot_utc": "2026-12-04T19:42:47.226878+00:00",
+  "snapshot_utc": "2026-12-05T04:38:35.885720+00:00",
   "source_urls": {
     "NASDAQ": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
     "OTHER": "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt"
@@ -1297,13 +1297,6 @@
     {
       "symbol": "AHRT",
       "name": "AH Realty Trust, Inc. Common Stock",
-      "exchange_source": "OTHER",
-      "listing_exchange": "N",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "AHT",
-      "name": "Ashford Hospitality Trust Inc Common Stock",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
       "security_classification": "PROVISIONAL"
@@ -21085,7 +21078,7 @@
     },
     {
       "symbol": "JGH",
-      "name": "Nuveen Global High Income Fund Common Shares of Beneficial Interest",
+      "name": "Nuveen Global Credit Income Fund Common Shares of Beneficial Interest",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
       "security_classification": "PROVISIONAL"
@@ -26230,7 +26223,7 @@
     },
     {
       "symbol": "NAD",
-      "name": "Nuveen Quality Municipal Income Fund Common Stock",
+      "name": "Nuveen Municipal Income Fund Shares of Beneficial Interest",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
       "security_classification": "PROVISIONAL"
@@ -26622,7 +26615,7 @@
     },
     {
       "symbol": "NEA",
-      "name": "Nuveen AMT-Free Quality Municipal Income Fund Common Shares of Beneficial Interest Par Value $.01",
+      "name": "Nuveen AMT-Free Municipal Income Fund Common Shares of Beneficial Interest",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
       "security_classification": "PROVISIONAL"
@@ -27189,7 +27182,7 @@
     },
     {
       "symbol": "NMI",
-      "name": "Nuveen Municipal Income Fund, Inc. Common Stock",
+      "name": "Nuveen Municipal High Income Fund, Inc. Common Stock",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
       "security_classification": "PROVISIONAL"
@@ -27476,7 +27469,7 @@
     },
     {
       "symbol": "NPCT",
-      "name": "Nuveen Core Plus Impact Fund Common Shares of Beneficial Interest",
+      "name": "Nuveen Credit and Impact Bond Fund Common Shares of Beneficial Interest",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
       "security_classification": "PROVISIONAL"
@@ -29124,6 +29117,13 @@
       "name": "RiverNorth/DoubleLine Strategic Opportunity Fund, Inc. Common Stock",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
+      "security_classification": "PROVISIONAL"
+    },
+    {
+      "symbol": "OPRA",
+      "name": "Opera Limited - Ordinary Shares",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
     },
     {

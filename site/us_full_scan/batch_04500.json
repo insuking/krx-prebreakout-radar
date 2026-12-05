@@ -1,84 +1,24 @@
 {
-  "generated_utc": "2026-11-13T03:32:23.452360+00:00",
-  "universe_snapshot_utc": "2026-11-13T03:32:02.411040+00:00",
+  "generated_utc": "2026-12-05T04:38:52.306137+00:00",
+  "universe_snapshot_utc": "2026-12-05T04:38:35.885720+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6226,
+  "universe_count": 6208,
   "batch_offset": 4500,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-12",
+  "last_completed_session_estimate": "2026-12-04",
   "candidates": [],
   "failures": [
     {
-      "symbol": "POWW",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "PPHC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PPIH",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PPL",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PPLC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PPLI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PPSI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PPT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PPTA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PR",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PRAA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PRAX",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "PRCH",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PRCT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PRDO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PRE",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "PRFX",
@@ -233,7 +173,19 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "PSG",
+      "symbol": "PSEC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PSF",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PSFE",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PSHG",
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
@@ -250,10 +202,6 @@
     },
     {
       "symbol": "PSN",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PSNL",
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
@@ -405,15 +353,67 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "PPHC",
+      "symbol": "PXED",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PXLW",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PXS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PYPD",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PYPL",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PYT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PYXS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PZG",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PZZA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "Q",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "QADR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "QADRU",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "QBTS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PRE",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "PPL",
+      "symbol": "PRDO",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "PPIH",
+      "symbol": "PRCT",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
@@ -424,5 +424,4 @@
     "US market holiday handling is approximate; stale bars are rejected",
     "Do not trade based solely on this screen"
   ]
-}}  ]
-}}
+}

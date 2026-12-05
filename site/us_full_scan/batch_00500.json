@@ -1,32 +1,24 @@
 {
-  "generated_utc": "2026-11-26T05:19:38.521347+00:00",
-  "universe_snapshot_utc": "2026-11-26T05:19:26.380764+00:00",
+  "generated_utc": "2026-12-05T04:38:49.367511+00:00",
+  "universe_snapshot_utc": "2026-12-05T04:38:35.885720+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6220,
+  "universe_count": 6208,
   "batch_offset": 500,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-25",
+  "last_completed_session_estimate": "2026-12-04",
   "candidates": [],
   "failures": [
     {
       "symbol": "ATLX",
       "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "ATMU",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "ATNI",
-      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "ATNM",
@@ -405,15 +397,23 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "ATLO",
+      "symbol": "BACC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "BACCR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "ATMU",
+      "error": "SOURCE_DENIED_BODY"
+    },
+    {
+      "symbol": "ATNI",
       "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "ATLQU",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "ATLQ",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
