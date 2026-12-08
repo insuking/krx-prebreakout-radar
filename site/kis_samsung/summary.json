@@ -3,9 +3,9 @@
   "name": "삼성전자",
   "source": "KIS FHKST01010900",
   "market": "KRX",
-  "asof": "2026-12-07",
-  "updated_at_kst": "2026-12-08T07:10:01.826853+09:00",
-  "observations": 65,
+  "asof": "2026-12-08",
+  "updated_at_kst": "2026-12-09T05:55:47.347951+09:00",
+  "observations": 66,
   "units": {
     "foreign_net_shares": "shares",
     "institution_net_shares": "shares",
