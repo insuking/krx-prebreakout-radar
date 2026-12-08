@@ -1,76 +1,26 @@
 {
-  "run_at_kst": "2026-12-07T16:56:40.635350+09:00",
+  "run_at_kst": "2026-12-08T19:52:00.714920+09:00",
   "market_open_window": false,
   "mode": "public_quote_observation_only",
   "message": "Public quote observations are not verified real-time trades. BUY disabled.",
   "results": [
     {
-      "code": "032940",
-      "name": "원익",
+      "code": "060250",
+      "name": "NHN KCP",
       "group": "A",
-      "base_date": "2026-12-07",
-      "base_close": "7150",
-      "checked_at": "2026-12-07T16:56:40.635350+09:00",
+      "base_date": "2026-12-08",
+      "base_close": "12870",
+      "checked_at": "2026-12-08T19:52:00.714920+09:00",
       "status": "WATCH",
       "verified_gates": 0,
       "required_gates": 5,
       "errors": [
         "실시간성/거래일 확인 불가: 매수 신호 불허"
       ],
-      "public_display_price": 7150.0,
-      "quote_timestamp": "2026-12-07T16:56:20+09:00",
+      "public_display_price": 12880.0,
+      "quote_timestamp": "2026-12-08T19:51:24+09:00",
       "quote_source": "Naver mobile public endpoint (may be delayed)",
-      "price_vs_previous_close_pct": 0.0,
-      "gates": {
-        "quote_freshness": "UNVERIFIED",
-        "opening_support": "UNVERIFIED",
-        "vwap": "UNVERIFIED",
-        "intraday_rvol": "UNVERIFIED",
-        "investor_flow_and_relative_strength": "UNVERIFIED"
-      }
-    },
-    {
-      "code": "018880",
-      "name": "한온시스템",
-      "group": "A",
-      "base_date": "2026-12-07",
-      "base_close": "3545",
-      "checked_at": "2026-12-07T16:56:40.635350+09:00",
-      "status": "WATCH",
-      "verified_gates": 0,
-      "required_gates": 5,
-      "errors": [
-        "실시간성/거래일 확인 불가: 매수 신호 불허"
-      ],
-      "public_display_price": 3530.0,
-      "quote_timestamp": "2026-12-07T16:56:21+09:00",
-      "quote_source": "Naver mobile public endpoint (may be delayed)",
-      "price_vs_previous_close_pct": -0.42,
-      "gates": {
-        "quote_freshness": "UNVERIFIED",
-        "opening_support": "UNVERIFIED",
-        "vwap": "UNVERIFIED",
-        "intraday_rvol": "UNVERIFIED",
-        "investor_flow_and_relative_strength": "UNVERIFIED"
-      }
-    },
-    {
-      "code": "214180",
-      "name": "헥토이노베이션",
-      "group": "A",
-      "base_date": "2026-12-07",
-      "base_close": "16290",
-      "checked_at": "2026-12-07T16:56:40.635350+09:00",
-      "status": "WATCH",
-      "verified_gates": 0,
-      "required_gates": 5,
-      "errors": [
-        "실시간성/거래일 확인 불가: 매수 신호 불허"
-      ],
-      "public_display_price": 16570.0,
-      "quote_timestamp": "2026-12-07T16:54:39+09:00",
-      "quote_source": "Naver mobile public endpoint (may be delayed)",
-      "price_vs_previous_close_pct": 1.72,
+      "price_vs_previous_close_pct": 0.08,
       "gates": {
         "quote_freshness": "UNVERIFIED",
         "opening_support": "UNVERIFIED",
@@ -82,20 +32,45 @@
     {
       "code": "013580",
       "name": "계룡건설",
-      "group": "B",
-      "base_date": "2026-12-07",
-      "base_close": "29100",
-      "checked_at": "2026-12-07T16:56:40.635350+09:00",
+      "group": "A",
+      "base_date": "2026-12-08",
+      "base_close": "30450",
+      "checked_at": "2026-12-08T19:52:00.714920+09:00",
       "status": "WATCH",
       "verified_gates": 0,
       "required_gates": 5,
       "errors": [
         "실시간성/거래일 확인 불가: 매수 신호 불허"
       ],
-      "public_display_price": 29100.0,
-      "quote_timestamp": "2026-12-07T16:56:22+09:00",
+      "public_display_price": 30650.0,
+      "quote_timestamp": "2026-12-08T19:51:24+09:00",
       "quote_source": "Naver mobile public endpoint (may be delayed)",
-      "price_vs_previous_close_pct": 0.0,
+      "price_vs_previous_close_pct": 0.66,
+      "gates": {
+        "quote_freshness": "UNVERIFIED",
+        "opening_support": "UNVERIFIED",
+        "vwap": "UNVERIFIED",
+        "intraday_rvol": "UNVERIFIED",
+        "investor_flow_and_relative_strength": "UNVERIFIED"
+      }
+    },
+    {
+      "code": "000640",
+      "name": "동아제약",
+      "group": "A",
+      "base_date": "2026-12-08",
+      "base_close": "105600",
+      "checked_at": "2026-12-08T19:52:00.714920+09:00",
+      "status": "WATCH",
+      "verified_gates": 0,
+      "required_gates": 5,
+      "errors": [
+        "실시간성/거래일 확인 불가: 매수 신호 불허"
+      ],
+      "public_display_price": 104300.0,
+      "quote_timestamp": "2026-12-08T19:51:24+09:00",
+      "quote_source": "Naver mobile public endpoint (may be delayed)",
+      "price_vs_previous_close_pct": -1.23,
       "gates": {
         "quote_freshness": "UNVERIFIED",
         "opening_support": "UNVERIFIED",
@@ -108,19 +83,19 @@
       "code": "059210",
       "name": "메타바이오메드",
       "group": "B",
-      "base_date": "2026-12-07",
-      "base_close": "4580",
-      "checked_at": "2026-12-07T16:56:40.635350+09:00",
+      "base_date": "2026-12-08",
+      "base_close": "4560",
+      "checked_at": "2026-12-08T19:52:00.714920+09:00",
       "status": "WATCH",
       "verified_gates": 0,
       "required_gates": 5,
       "errors": [
         "실시간성/거래일 확인 불가: 매수 신호 불허"
       ],
-      "public_display_price": 4595.0,
-      "quote_timestamp": "2026-12-07T16:56:23+09:00",
+      "public_display_price": 4605.0,
+      "quote_timestamp": "2026-12-08T19:51:24+09:00",
       "quote_source": "Naver mobile public endpoint (may be delayed)",
-      "price_vs_previous_close_pct": 0.33,
+      "price_vs_previous_close_pct": 0.99,
       "gates": {
         "quote_freshness": "UNVERIFIED",
         "opening_support": "UNVERIFIED",
@@ -130,22 +105,47 @@
       }
     },
     {
-      "code": "140430",
-      "name": "카티스",
+      "code": "487570",
+      "name": "HS효성",
       "group": "B",
-      "base_date": "2026-12-07",
-      "base_close": "3250",
-      "checked_at": "2026-12-07T16:56:40.635350+09:00",
+      "base_date": "2026-12-08",
+      "base_close": "50700",
+      "checked_at": "2026-12-08T19:52:00.714920+09:00",
       "status": "WATCH",
       "verified_gates": 0,
       "required_gates": 5,
       "errors": [
         "실시간성/거래일 확인 불가: 매수 신호 불허"
       ],
-      "public_display_price": 3265.0,
-      "quote_timestamp": "2026-12-07T16:56:24+09:00",
+      "public_display_price": 51400.0,
+      "quote_timestamp": "2026-12-08T19:51:22+09:00",
       "quote_source": "Naver mobile public endpoint (may be delayed)",
-      "price_vs_previous_close_pct": 0.46,
+      "price_vs_previous_close_pct": 1.38,
+      "gates": {
+        "quote_freshness": "UNVERIFIED",
+        "opening_support": "UNVERIFIED",
+        "vwap": "UNVERIFIED",
+        "intraday_rvol": "UNVERIFIED",
+        "investor_flow_and_relative_strength": "UNVERIFIED"
+      }
+    },
+    {
+      "code": "004960",
+      "name": "한신공영",
+      "group": "B",
+      "base_date": "2026-12-08",
+      "base_close": "12540",
+      "checked_at": "2026-12-08T19:52:00.714920+09:00",
+      "status": "WATCH",
+      "verified_gates": 0,
+      "required_gates": 5,
+      "errors": [
+        "실시간성/거래일 확인 불가: 매수 신호 불허"
+      ],
+      "public_display_price": 12600.0,
+      "quote_timestamp": "2026-12-08T19:51:24+09:00",
+      "quote_source": "Naver mobile public endpoint (may be delayed)",
+      "price_vs_previous_close_pct": 0.48,
       "gates": {
         "quote_freshness": "UNVERIFIED",
         "opening_support": "UNVERIFIED",
