@@ -1,76 +1,24 @@
 {
-  "generated_utc": "2026-11-28T04:54:04.483051+00:00",
-  "universe_snapshot_utc": "2026-11-28T04:53:48.732218+00:00",
+  "generated_utc": "2026-12-08T08:28:49.589660+00:00",
+  "universe_snapshot_utc": "2026-12-08T08:28:37.092926+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6217,
+  "universe_count": 6203,
   "batch_offset": 3100,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-27",
+  "last_completed_session_estimate": "2026-12-07",
   "candidates": [],
   "failures": [
     {
-      "symbol": "KIM",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "KITT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "KKR",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "KKRS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "KKRT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "KLAC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "KLAR",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "KLC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "KLIC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "KLRA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "KLRS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "KLTR",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "KLXE",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "KMB",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "KMDA",
@@ -405,15 +353,67 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "KIDZ",
+      "symbol": "LARK",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LASE",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LASR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LATA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LATAU",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LAUR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LAW",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LAWR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LAZ",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LB",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LBGJ",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LBRT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LBRX",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "KLTR",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "KINS",
+      "symbol": "KMB",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "KIO",
+      "symbol": "KLRS",
       "error": "SOURCE_DENIED_BODY"
     }
   ],

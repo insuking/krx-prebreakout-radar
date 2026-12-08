@@ -1,60 +1,24 @@
 {
-  "generated_utc": "2026-11-28T04:54:03.019968+00:00",
-  "universe_snapshot_utc": "2026-11-28T04:53:48.732218+00:00",
+  "generated_utc": "2026-12-08T08:28:48.292928+00:00",
+  "universe_snapshot_utc": "2026-12-08T08:28:37.092926+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6217,
+  "universe_count": 6203,
   "batch_offset": 1500,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-27",
+  "last_completed_session_estimate": "2026-12-07",
   "candidates": [],
   "failures": [
     {
-      "symbol": "CW",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "CWCO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CWD",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CWEN",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CWH",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CWK",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CWST",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CWT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CX",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "CXAI",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "CXDO",
@@ -405,15 +369,51 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "CVV",
+      "symbol": "DH",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "DHC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "DHCNI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "DHCNL",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "DHF",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "DHI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "DHR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "DHT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "DHX",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CX",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "CWBC",
+      "symbol": "CWT",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "CVX",
+      "symbol": "CWST",
       "error": "SOURCE_DENIED_BODY"
     }
   ],

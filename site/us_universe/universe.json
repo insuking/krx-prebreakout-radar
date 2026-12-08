@@ -1,10 +1,10 @@
 {
-  "snapshot_utc": "2026-12-05T19:14:44.647597+00:00",
+  "snapshot_utc": "2026-12-08T08:28:37.092926+00:00",
   "source_urls": {
     "NASDAQ": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
     "OTHER": "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt"
   },
-  "count": 6208,
+  "count": 6203,
   "point_in_time_history": false,
   "coverage": "Current NASDAQ and other-exchange listed issues; preliminary stock filtering",
   "limitations": [
@@ -1047,27 +1047,6 @@
       "name": "American Financial Group, Inc. 4.500% Subordinated Debentures due 2060",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "AFJK",
-      "name": "Aimei Health Technology Co., Ltd - Ordinary Share",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "AFJKR",
-      "name": "Aimei Health Technology Co., Ltd - Right",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "AFJKU",
-      "name": "Aimei Health Technology Co., Ltd - Unit",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
     },
     {
@@ -4960,13 +4939,6 @@
       "name": "Bread Financial Holdings, Inc. Common Stock",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "BFLR",
-      "name": "BlueFlare, Inc. - Common Stock",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
     },
     {
@@ -15624,13 +15596,6 @@
       "security_classification": "PROVISIONAL"
     },
     {
-      "symbol": "FTHM",
-      "name": "Fathom Holdings Inc. - Common Stock",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
       "symbol": "FTHY",
       "name": "First Trust High Yield Opportunities 2027 Term Fund Common Stock",
       "exchange_source": "OTHER",
@@ -20916,13 +20881,6 @@
       "security_classification": "PROVISIONAL"
     },
     {
-      "symbol": "JBDI",
-      "name": "JBDI Holdings Limited - Class A Ordinary Shares",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
       "symbol": "JBGS",
       "name": "JBG SMITH Properties Common Shares ",
       "exchange_source": "OTHER",
@@ -22065,7 +22023,7 @@
     },
     {
       "symbol": "KRSA",
-      "name": "Korsana Biosciences, Inc. - Common Stock",
+      "name": "Korsana Biosciences, Inc. - Ordinary Shares",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
@@ -28889,15 +28847,15 @@
       "security_classification": "PROVISIONAL"
     },
     {
-      "symbol": "OMH",
-      "name": "Ohmyhome Limited - Class A Ordinary Shares",
+      "symbol": "OMSE",
+      "name": "OMS Energy Technologies Inc. - Ordinary Shares",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
     },
     {
-      "symbol": "OMSE",
-      "name": "OMS Energy Technologies Inc. - Ordinary Shares",
+      "symbol": "OMSW",
+      "name": "Ohmyswift Limited - Class A Ordinary Shares",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
@@ -38255,13 +38213,6 @@
       "security_classification": "PROVISIONAL"
     },
     {
-      "symbol": "TGL",
-      "name": "Treasure Global Inc. - Common Stock",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
       "symbol": "TGLS",
       "name": "Tecnoglass Holdings Inc. Common Stock",
       "exchange_source": "OTHER",
@@ -39335,6 +39286,13 @@
     {
       "symbol": "TSEM",
       "name": "Tower Semiconductor Ltd. - Ordinary Shares",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
+      "security_classification": "PROVISIONAL"
+    },
+    {
+      "symbol": "TSGB",
+      "name": "Treasure Global Inc. - Common Stock",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
@@ -43458,6 +43416,13 @@
     {
       "symbol": "ZYME",
       "name": "Zymeworks Inc. - Common Stock",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
+      "security_classification": "PROVISIONAL"
+    },
+    {
+      "symbol": "ZYMX",
+      "name": "JBDI Holdings Limited - Class A Ordinary Shares",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"

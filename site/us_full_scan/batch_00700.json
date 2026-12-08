@@ -1,48 +1,24 @@
 {
-  "generated_utc": "2026-11-28T04:54:02.256512+00:00",
-  "universe_snapshot_utc": "2026-11-28T04:53:48.732218+00:00",
+  "generated_utc": "2026-12-08T08:28:47.629081+00:00",
+  "universe_snapshot_utc": "2026-12-08T08:28:37.092926+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6217,
+  "universe_count": 6203,
   "batch_offset": 700,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-27",
+  "last_completed_session_estimate": "2026-12-07",
   "candidates": [],
   "failures": [
     {
-      "symbol": "BETA",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "BF.A",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "BF.B",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "BFAM",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "BFC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "BFH",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "BFLR",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "BFLY",
@@ -405,15 +381,39 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "BETR",
+      "symbol": "BLNK",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "BLRK",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "BLRKU",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "BLSH",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "BLSM",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "BLUW",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "BFAM",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "BESS",
+      "symbol": "BF.B",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "BEPJ",
+      "symbol": "BFC",
       "error": "SOURCE_DENIED_BODY"
     }
   ],

@@ -1,84 +1,24 @@
 {
-  "generated_utc": "2026-11-28T04:54:06.733151+00:00",
-  "universe_snapshot_utc": "2026-11-28T04:53:48.732218+00:00",
+  "generated_utc": "2026-12-08T08:28:51.469268+00:00",
+  "universe_snapshot_utc": "2026-12-08T08:28:37.092926+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6217,
+  "universe_count": 6203,
   "batch_offset": 5500,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-27",
+  "last_completed_session_estimate": "2026-12-07",
   "candidates": [],
   "failures": [
     {
-      "symbol": "TKO",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "TKR",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TLAC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TLACU",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TLF",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TLIH",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TLK",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TLN",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TLNC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TLNCU",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TLPH",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TLRY",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TLS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "TLSA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TLSI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TLYS",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "TM",
@@ -405,15 +345,75 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "TK",
+      "symbol": "TROW",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "TROX",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "TRP",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "TRS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "TRSG",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "TRST",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "TRT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "TRTN$A",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "TRTN$B",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "TRTN$C",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "TRTN$D",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "TRTN$E",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "TRTN$F",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "TRTN$G",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "TRTX",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "TLS",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "TKNO",
+      "symbol": "TLSI",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "TKC",
+      "symbol": "TLYS",
       "error": "SOURCE_DENIED_BODY"
     }
   ],

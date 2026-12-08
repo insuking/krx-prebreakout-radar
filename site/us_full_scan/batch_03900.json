@@ -1,72 +1,24 @@
 {
-  "generated_utc": "2026-11-28T04:54:05.209652+00:00",
-  "universe_snapshot_utc": "2026-11-28T04:53:48.732218+00:00",
+  "generated_utc": "2026-12-08T08:28:50.254299+00:00",
+  "universe_snapshot_utc": "2026-12-08T08:28:37.092926+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6217,
+  "universe_count": 6203,
   "batch_offset": 3900,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-27",
+  "last_completed_session_estimate": "2026-12-07",
   "candidates": [],
   "failures": [
     {
-      "symbol": "NN",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "NNN",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NNNN",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NNOX",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NNVC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NNY",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NOA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NOC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NODK",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NOEM",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "NOEMR",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NOEMU",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NOG",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "NOMA",
@@ -281,6 +233,10 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
+      "symbol": "NTH",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
       "symbol": "NTHI",
       "error": "SOURCE_DENIED_SKIPPED"
     },
@@ -405,15 +361,59 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "NNE",
+      "symbol": "NVEC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NVG",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NVGS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NVMI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NVNO",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NVO",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NVR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NVRI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NVS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NVST",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NVT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NOEMU",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "NNBR",
+      "symbol": "NOEM",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "NNI",
+      "symbol": "NOG",
       "error": "SOURCE_DENIED_BODY"
     }
   ],

@@ -1,68 +1,24 @@
 {
-  "generated_utc": "2026-11-28T04:54:05.957391+00:00",
-  "universe_snapshot_utc": "2026-11-28T04:53:48.732218+00:00",
+  "generated_utc": "2026-12-08T08:28:50.761711+00:00",
+  "universe_snapshot_utc": "2026-12-08T08:28:37.092926+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6217,
+  "universe_count": 6203,
   "batch_offset": 4700,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-27",
+  "last_completed_session_estimate": "2026-12-07",
   "candidates": [],
   "failures": [
     {
-      "symbol": "RDNW",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "RDY",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "RDZN",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "REA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "REAL",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "REAX",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "REBN",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "RECT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "REED",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "REF",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "REFI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "REFR",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "REG",
@@ -405,15 +361,59 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "RDVT",
+      "symbol": "RMSG",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "RMT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "RMTI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "RMTX",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "RNA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "RNAC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "RNAQ",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "RNAQU",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "RNAZ",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "RNG",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "RNGR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "REF",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "RDW",
+      "symbol": "REFR",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "RDWR",
+      "symbol": "REFI",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
