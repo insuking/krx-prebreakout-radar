@@ -1,10 +1,10 @@
 {
-  "snapshot_utc": "2026-12-08T08:28:37.092926+00:00",
+  "snapshot_utc": "2026-12-08T22:23:47.977998+00:00",
   "source_urls": {
     "NASDAQ": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
     "OTHER": "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt"
   },
-  "count": 6203,
+  "count": 6204,
   "point_in_time_history": false,
   "coverage": "Current NASDAQ and other-exchange listed issues; preliminary stock filtering",
   "limitations": [
@@ -33338,6 +33338,13 @@
       "name": "Rithm Capital Corp. Common Stock",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
+      "security_classification": "PROVISIONAL"
+    },
+    {
+      "symbol": "RITR",
+      "name": "Reitar Logtech Holdings Limited - Class A Ordinary Shares",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
     },
     {
