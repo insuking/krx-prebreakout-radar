@@ -1,112 +1,24 @@
 {
-  "generated_utc": "2026-11-24T07:02:23.349136+00:00",
-  "universe_snapshot_utc": "2026-11-24T07:02:04.122534+00:00",
+  "generated_utc": "2026-12-09T07:50:20.880858+00:00",
+  "universe_snapshot_utc": "2026-12-09T07:50:05.991386+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6222,
+  "universe_count": 6200,
   "batch_offset": 5800,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-23",
+  "last_completed_session_estimate": "2026-12-08",
   "candidates": [],
   "failures": [
     {
-      "symbol": "VBF",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "VBIO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VCEL",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VCIG",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VCTR",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VCV",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VCX",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VCYT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VECA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VECA.U",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VECO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VEEA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VEEE",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VEEV",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VEL",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VELO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VENU",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VERA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VERI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "VERU",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VERX",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VESI",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "VET",
@@ -405,15 +317,103 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "VATE",
+      "symbol": "VRCA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VRDN",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VREX",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VRM",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VRNS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VRRM",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VRSA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VRSK",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VRSN",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VRT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VRTS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VRTX",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VRXA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VSAT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VSEC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VSECU",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VSH",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VSNT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VST",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VSTM",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VSTS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VERX",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "VALU",
+      "symbol": "VERI",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "VANI",
+      "symbol": "VESI",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
@@ -424,5 +424,4 @@
     "US market holiday handling is approximate; stale bars are rejected",
     "Do not trade based solely on this screen"
   ]
-}]
 }

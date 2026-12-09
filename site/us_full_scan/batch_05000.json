@@ -1,100 +1,24 @@
 {
-  "generated_utc": "2026-11-24T07:02:22.516429+00:00",
-  "universe_snapshot_utc": "2026-11-24T07:02:04.122534+00:00",
+  "generated_utc": "2026-12-09T07:50:20.302737+00:00",
+  "universe_snapshot_utc": "2026-12-09T07:50:05.991386+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6222,
+  "universe_count": 6200,
   "batch_offset": 5000,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-23",
+  "last_completed_session_estimate": "2026-12-08",
   "candidates": [],
   "failures": [
     {
-      "symbol": "SDOT",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "SEAL$A",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SEAL$B",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SEAT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SEB",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SECZ",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SEDG",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SEED",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SEER",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SEG",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SEGG",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SEI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SEIC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SELF",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SENEA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SENEB",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "SENS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SEPN",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SER",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SERA",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "SERV",
@@ -365,10 +289,6 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "SITC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "SITE",
       "error": "SOURCE_DENIED_SKIPPED"
     },
@@ -405,15 +325,95 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "SDRL",
+      "symbol": "SKT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SKWD",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SKY",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SKYA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SKYD",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SKYE",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SKYH",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SKYQ",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SKYW",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SKYX",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SLAB",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SLB",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SLBT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SLDB",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SLDE",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SLDP",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SLF",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SLG",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SLG$I",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SLGB",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SEPN",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "SDHIU",
+      "symbol": "SER",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "SDHY",
+      "symbol": "SERA",
       "error": "SOURCE_DENIED_BODY"
     }
   ],

@@ -1,40 +1,24 @@
 {
-  "generated_utc": "2026-11-24T07:02:17.918078+00:00",
-  "universe_snapshot_utc": "2026-11-24T07:02:04.122534+00:00",
+  "generated_utc": "2026-12-09T07:50:16.747188+00:00",
+  "universe_snapshot_utc": "2026-12-09T07:50:05.991386+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6222,
+  "universe_count": 6200,
   "batch_offset": 200,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-23",
+  "last_completed_session_estimate": "2026-12-08",
   "candidates": [],
   "failures": [
     {
-      "symbol": "AIN",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "AIOK",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "AIOS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "AIOT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "AIP",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "AIR",
@@ -405,15 +389,31 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "AIO",
+      "symbol": "AMD",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "AME",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "AMG",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "AMGN",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "AIP",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "AIM",
+      "symbol": "AIOT",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "AIMD",
+      "symbol": "AIOK",
       "error": "SOURCE_DENIED_BODY"
     }
   ],

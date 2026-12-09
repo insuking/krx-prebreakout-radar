@@ -1,60 +1,28 @@
 {
-  "generated_utc": "2026-12-04T11:38:46.001116+00:00",
-  "universe_snapshot_utc": "2026-12-04T11:38:20.010550+00:00",
+  "generated_utc": "2026-12-09T07:50:18.468996+00:00",
+  "universe_snapshot_utc": "2026-12-09T07:50:05.991386+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6207,
+  "universe_count": 6200,
   "batch_offset": 2600,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-12-03",
+  "last_completed_session_estimate": "2026-12-08",
   "candidates": [],
   "failures": [
     {
-      "symbol": "HEQ",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "HFBL",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "HFFG",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "HFRO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "HFRO$A",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "HFRO$B",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "HFWA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "HG",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "HGBL",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "UNSUPPORTED_SYMBOL_FORMAT"
     },
     {
       "symbol": "HGLB",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "HGTY",
@@ -405,15 +373,47 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "HELP",
+      "symbol": "HTCO",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "HTCR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "HTD",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "HTFC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "HTFL",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "HTGC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "HTH",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "HTLD",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "HFWA",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "HESM",
+      "symbol": "HGBL",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "HERZ",
+      "symbol": "HG",
       "error": "SOURCE_DENIED_BODY"
     }
   ],

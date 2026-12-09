@@ -1,10 +1,10 @@
 {
-  "snapshot_utc": "2026-12-08T22:23:47.977998+00:00",
+  "snapshot_utc": "2026-12-09T07:50:05.991386+00:00",
   "source_urls": {
     "NASDAQ": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
     "OTHER": "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt"
   },
-  "count": 6204,
+  "count": 6200,
   "point_in_time_history": false,
   "coverage": "Current NASDAQ and other-exchange listed issues; preliminary stock filtering",
   "limitations": [
@@ -3276,27 +3276,6 @@
       "security_classification": "PROVISIONAL"
     },
     {
-      "symbol": "ASPC",
-      "name": "A SPAC III Acquisition Corp. - Class A Ordinary Shares",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "ASPCR",
-      "name": "A SPAC III Acquisition Corp. - Right",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "ASPCU",
-      "name": "A SPAC III Acquisition Corp. - Unit",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
       "symbol": "ASPE",
       "name": "Aspen Neuroscience, Inc. - Common Stock",
       "exchange_source": "NASDAQ",
@@ -5573,7 +5552,7 @@
     },
     {
       "symbol": "BLNK",
-      "name": "Blink Charging Co. - Common Stock",
+      "name": "Blink Energy Co. - Common Stock",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
@@ -20867,13 +20846,6 @@
       "security_classification": "PROVISIONAL"
     },
     {
-      "symbol": "JATT",
-      "name": "JATT II Acquisition Corp - Ordinary Shares",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
       "symbol": "JAZZ",
       "name": "Jazz Pharmaceuticals plc - Ordinary Shares",
       "exchange_source": "NASDAQ",
@@ -22229,13 +22201,6 @@
       "name": "Loews Corporation Common Stock",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "LAB",
-      "name": "Standard BioTools Inc. - Common Stock",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
     },
     {
@@ -39027,6 +38992,13 @@
     {
       "symbol": "TRIP",
       "name": "TripAdvisor, Inc. - Common Stock",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
+      "security_classification": "PROVISIONAL"
+    },
+    {
+      "symbol": "TRLN",
+      "name": "Treeline Biosciences, Inc.  - Common Stock",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"

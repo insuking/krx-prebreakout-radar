@@ -1,116 +1,24 @@
 {
-  "generated_utc": "2026-11-24T07:02:21.205205+00:00",
-  "universe_snapshot_utc": "2026-11-24T07:02:04.122534+00:00",
+  "generated_utc": "2026-12-09T07:50:19.090971+00:00",
+  "universe_snapshot_utc": "2026-12-09T07:50:05.991386+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6222,
+  "universe_count": 6200,
   "batch_offset": 3400,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-23",
+  "last_completed_session_estimate": "2026-12-08",
   "candidates": [],
   "failures": [
     {
-      "symbol": "MAA",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "MAC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "MAGH",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "MAGN",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "MAIA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "MAIN",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "MAIR",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "MAKO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "MAMA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "MAMO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "MAN",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "MANE",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "MANH",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "MANU",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "MAR",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "MARA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "MARPS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "MAS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "MASK",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "MASS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "MAT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "MATH",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "MATV",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "MATW",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "MATX",
@@ -405,15 +313,107 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "M",
+      "symbol": "META",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "METC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "METCB",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "METCI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "METCZ",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MEVO",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MEVOU",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MF",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MFA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MFA$B",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MFAN",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MFAO",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MFC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MFG",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MFI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MFIC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MFICL",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MFIN",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MFM",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MFP",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MG",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MGA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MGEE",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MATW",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "MA",
+      "symbol": "MATH",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "MAAS",
+      "symbol": "MAT",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
@@ -423,7 +423,5 @@
     "Heuristic scores are NOT calibrated probabilities",
     "US market holiday handling is approximate; stale bars are rejected",
     "Do not trade based solely on this screen"
-  ]
-}"
   ]
 }

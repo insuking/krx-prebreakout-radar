@@ -1,64 +1,24 @@
 {
-  "generated_utc": "2026-11-24T07:02:18.691152+00:00",
-  "universe_snapshot_utc": "2026-11-24T07:02:04.122534+00:00",
+  "generated_utc": "2026-12-09T07:50:17.386605+00:00",
+  "universe_snapshot_utc": "2026-12-09T07:50:05.991386+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6222,
+  "universe_count": 6200,
   "batch_offset": 1000,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-23",
+  "last_completed_session_estimate": "2026-12-08",
   "candidates": [],
   "failures": [
     {
-      "symbol": "CAH",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "CAIIU",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CAKE",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CAL",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CALC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CALM",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CALX",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CALY",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CAMP",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CAMT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "CANG",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "CAPL",
@@ -305,10 +265,6 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "CCHH",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "CCI",
       "error": "SOURCE_DENIED_SKIPPED"
     },
@@ -405,15 +361,59 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "CAG",
+      "symbol": "CDP",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CDRE",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CDRO",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CDT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CDTG",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CDW",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CDXS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CDZI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CE",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CECO",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CEE",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CAMT",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "CAII",
+      "symbol": "CAMP",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "CAI",
+      "symbol": "CALY",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
@@ -424,4 +424,4 @@
     "US market holiday handling is approximate; stale bars are rejected",
     "Do not trade based solely on this screen"
   ]
-}}
+}
