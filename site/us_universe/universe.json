@@ -1,10 +1,10 @@
 {
-  "snapshot_utc": "2026-12-10T01:29:59.890873+00:00",
+  "snapshot_utc": "2026-12-10T11:27:22.306778+00:00",
   "source_urls": {
     "NASDAQ": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
     "OTHER": "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt"
   },
-  "count": 6202,
+  "count": 6201,
   "point_in_time_history": false,
   "coverage": "Current NASDAQ and other-exchange listed issues; preliminary stock filtering",
   "limitations": [
@@ -2475,6 +2475,13 @@
       "name": "abrdn Total Dynamic Dividend Fund Common Shares of Beneficial Interest",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
+      "security_classification": "PROVISIONAL"
+    },
+    {
+      "symbol": "AOMC",
+      "name": "American Ocean Minerals Corporation - Common Stock",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
     },
     {
@@ -26152,6 +26159,13 @@
       "security_classification": "PROVISIONAL"
     },
     {
+      "symbol": "NACB",
+      "name": "National Capital Bancorp, Inc. - Common Stock",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
+      "security_classification": "PROVISIONAL"
+    },
+    {
       "symbol": "NAD",
       "name": "Nuveen Municipal Income Fund Shares of Beneficial Interest",
       "exchange_source": "OTHER",
@@ -28800,13 +28814,6 @@
     {
       "symbol": "OMER",
       "name": "Omeros Corporation - Common Stock",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "OMEX",
-      "name": "Odyssey Marine Exploration, Inc. - Common Stock",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
@@ -33768,13 +33775,6 @@
       "security_classification": "PROVISIONAL"
     },
     {
-      "symbol": "RPID",
-      "name": "Rapid Micro Biosystems, Inc. - Class A Common Stock",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
       "symbol": "RPM",
       "name": "RPM International Inc. Common Stock",
       "exchange_source": "OTHER",
@@ -38182,13 +38182,6 @@
       "name": "Tecogen Inc. Common Stock",
       "exchange_source": "OTHER",
       "listing_exchange": "A",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "TGHL",
-      "name": "The GrowHub Limited - Class A Ordinary Shares",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
     },
     {

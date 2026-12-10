@@ -1,76 +1,24 @@
 {
-  "generated_utc": "2026-11-25T05:37:01.872772+00:00",
-  "universe_snapshot_utc": "2026-11-25T05:36:47.750528+00:00",
+  "generated_utc": "2026-12-10T11:27:37.049779+00:00",
+  "universe_snapshot_utc": "2026-12-10T11:27:22.306778+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6221,
+  "universe_count": 6201,
   "batch_offset": 2800,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-24",
+  "last_completed_session_estimate": "2026-12-09",
   "candidates": [],
   "failures": [
     {
-      "symbol": "IDYA",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "IEAGU",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "IEP",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "IESC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "IEX",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "IFBD",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "IFF",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "IFN",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "IFRX",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "IFS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "IGA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "IGAC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "IGACU",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "IGC",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "IGD",
@@ -405,15 +353,67 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "IDXX",
+      "symbol": "INTT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "INTU",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "INTZ",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "INUV",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "INV",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "INVA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "INVE",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "INVH",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "INVX",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "INVZ",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "IOND",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "IONQ",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "IONS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "IGAC",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "IE",
+      "symbol": "IGACU",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "IEAG",
+      "symbol": "IGA",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
@@ -424,4 +424,4 @@
     "US market holiday handling is approximate; stale bars are rejected",
     "Do not trade based solely on this screen"
   ]
-}}
+}

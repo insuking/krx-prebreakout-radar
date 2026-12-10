@@ -1,132 +1,24 @@
 {
-  "generated_utc": "2026-11-17T05:11:52.754899+00:00",
-  "universe_snapshot_utc": "2026-11-17T05:11:35.049027+00:00",
+  "generated_utc": "2026-12-10T11:27:39.106455+00:00",
+  "universe_snapshot_utc": "2026-12-10T11:27:22.306778+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6228,
+  "universe_count": 6201,
   "batch_offset": 5200,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-16",
+  "last_completed_session_estimate": "2026-12-09",
   "candidates": [],
   "failures": [
     {
-      "symbol": "SOJF",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "SOMN",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SON",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SONM",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SONO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SOPH",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SOR",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SORA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SORN",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SORNU",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SOS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SOTK",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SOUL",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SOUL.U",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SOUN",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SOWG",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SPAI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SPB",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SPCB",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SPCE",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SPCX",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SPE",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SPEG",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SPEGU",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "SPFI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SPG",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SPGI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SPH",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "SPHL",
@@ -357,14 +249,6 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "SST",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SSTI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "SSTK",
       "error": "SOURCE_DENIED_SKIPPED"
     },
@@ -405,15 +289,131 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "SOLV",
+      "symbol": "STEM",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "STEP",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "STEW",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "STEX",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "STFS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "STGW",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "STHO",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "STI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "STIM",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "STK",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "STKE",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "STKS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "STLA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "STLD",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "STLN",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "STM",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "STN",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "STNE",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "STNG",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "STOK",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "STRA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "STRL",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "STRO",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "STRR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "STRT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "STRW",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "STRZ",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "STT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "STTK",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SPG",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "SOLS",
+      "symbol": "SPGI",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "SOJE",
+      "symbol": "SPH",
       "error": "SOURCE_DENIED_BODY"
     }
   ],

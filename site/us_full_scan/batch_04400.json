@@ -1,96 +1,24 @@
 {
-  "generated_utc": "2026-11-25T05:37:03.460985+00:00",
-  "universe_snapshot_utc": "2026-11-25T05:36:47.750528+00:00",
+  "generated_utc": "2026-12-10T11:27:38.364263+00:00",
+  "universe_snapshot_utc": "2026-12-10T11:27:22.306778+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6221,
+  "universe_count": 6201,
   "batch_offset": 4400,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-24",
+  "last_completed_session_estimate": "2026-12-09",
   "candidates": [],
   "failures": [
     {
-      "symbol": "PIPR",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "PK",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PKBK",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PKE",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PKG",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PKOH",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PL",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PLAB",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PLAG",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PLAY",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PLBC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PLBL",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PLBY",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PLCI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PLCIR",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "PLCIU",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PLD",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PLG",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PLGO",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "PLMK",
@@ -369,6 +297,10 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
+      "symbol": "POWB",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
       "symbol": "POWI",
       "error": "SOURCE_DENIED_SKIPPED"
     },
@@ -405,15 +337,83 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "PJT",
+      "symbol": "PPLC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PPLI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PPSI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PPT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PPTA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PRAA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PRAX",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PRCH",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PRCT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PRDO",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PRE",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PRFX",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PRG",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PRGO",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PRGS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PRH",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PLG",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "PINS",
+      "symbol": "PLGO",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "PINE",
+      "symbol": "PLD",
       "error": "SOURCE_DENIED_BODY"
     }
   ],

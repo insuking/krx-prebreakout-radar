@@ -1,68 +1,24 @@
 {
-  "generated_utc": "2026-11-25T05:37:01.076755+00:00",
-  "universe_snapshot_utc": "2026-11-25T05:36:47.750528+00:00",
+  "generated_utc": "2026-12-10T11:27:36.389446+00:00",
+  "universe_snapshot_utc": "2026-12-10T11:27:22.306778+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6221,
+  "universe_count": 6201,
   "batch_offset": 2000,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-24",
+  "last_completed_session_estimate": "2026-12-09",
   "candidates": [],
   "failures": [
     {
-      "symbol": "EXTR",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "EYPT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "EZGO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "EZPW",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "F",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "F$B",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "F$C",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "F$D",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "FA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "FABC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "FAC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "FACT",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "FACTU",
@@ -126,6 +82,10 @@
     },
     {
       "symbol": "FBLG",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "FBLLU",
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
@@ -242,6 +202,10 @@
     },
     {
       "symbol": "FDUS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "FDVS",
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
@@ -405,15 +369,51 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "EYE",
+      "symbol": "FIGR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "FIGS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "FIGX",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "FIGXU",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "FINS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "FINW",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "FIP",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "FIRY",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "FIS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "FABC",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "EXYN",
+      "symbol": "FAC",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "EXR",
+      "symbol": "FA",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
@@ -424,5 +424,4 @@
     "US market holiday handling is approximate; stale bars are rejected",
     "Do not trade based solely on this screen"
   ]
-}]
 }
