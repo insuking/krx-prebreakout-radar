@@ -1,10 +1,10 @@
 {
-  "snapshot_utc": "2026-12-09T07:50:05.991386+00:00",
+  "snapshot_utc": "2026-12-10T01:29:59.890873+00:00",
   "source_urls": {
     "NASDAQ": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
     "OTHER": "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt"
   },
-  "count": 6200,
+  "count": 6202,
   "point_in_time_history": false,
   "coverage": "Current NASDAQ and other-exchange listed issues; preliminary stock filtering",
   "limitations": [
@@ -5086,6 +5086,13 @@
       "name": "Biglari Holdings Inc. Class A Common Stock",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
+      "security_classification": "PROVISIONAL"
+    },
+    {
+      "symbol": "BHAI",
+      "name": "BHAV Acquisition Corp II - Class A Ordinary Shares",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
     },
     {
@@ -38502,6 +38509,13 @@
     {
       "symbol": "TLSI",
       "name": "TriSalus Life Sciences, Inc. - Common Stock",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
+      "security_classification": "PROVISIONAL"
+    },
+    {
+      "symbol": "TLWR",
+      "name": "Talawar Tx Inc. - Common stock",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
