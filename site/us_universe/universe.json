@@ -1,10 +1,10 @@
 {
-  "snapshot_utc": "2026-12-10T11:27:22.306778+00:00",
+  "snapshot_utc": "2026-12-11T04:23:55.911880+00:00",
   "source_urls": {
     "NASDAQ": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
     "OTHER": "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt"
   },
-  "count": 6201,
+  "count": 6196,
   "point_in_time_history": false,
   "coverage": "Current NASDAQ and other-exchange listed issues; preliminary stock filtering",
   "limitations": [
@@ -1703,27 +1703,6 @@
     {
       "symbol": "ALHC",
       "name": "Alignment Healthcare, Inc. - Common Stock",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "ALIS",
-      "name": "Calisa Acquisition Corp - Ordinary shares",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "ALISR",
-      "name": "Calisa Acquisition Corp - Right",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "ALISU",
-      "name": "Calisa Acquisition Corp - Units",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
@@ -6605,13 +6584,6 @@
       "name": "Burlington Stores, Inc. Common Stock",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "BURU",
-      "name": "Nuburu, Inc. Common Stock",
-      "exchange_source": "OTHER",
-      "listing_exchange": "A",
       "security_classification": "PROVISIONAL"
     },
     {
@@ -17759,6 +17731,13 @@
       "security_classification": "PROVISIONAL"
     },
     {
+      "symbol": "GVAI",
+      "name": "Goodvision AI Holding Limited - Class A Ordinary shares",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
+      "security_classification": "PROVISIONAL"
+    },
+    {
       "symbol": "GVH",
       "name": "Globavend Holdings Limited - Ord Shares",
       "exchange_source": "NASDAQ",
@@ -20248,13 +20227,6 @@
       "name": "Inuvo, Inc.",
       "exchange_source": "OTHER",
       "listing_exchange": "A",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "INV",
-      "name": "Innventure, Inc. - Common Stock",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
     },
     {
@@ -32914,13 +32886,6 @@
       "security_classification": "PROVISIONAL"
     },
     {
-      "symbol": "REFR",
-      "name": "Research Frontiers Incorporated - Common Stock",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
       "symbol": "REG",
       "name": "Regency Centers Corporation - Common Stock",
       "exchange_source": "NASDAQ",
@@ -34168,7 +34133,7 @@
     },
     {
       "symbol": "RYET",
-      "name": "Ruanyun Edai Technology Inc. - Ordinary shares",
+      "name": "Ruanyun Edai Technology Inc. - Class A Ordinary Shares",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
