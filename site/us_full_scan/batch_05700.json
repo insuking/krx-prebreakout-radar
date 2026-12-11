@@ -1,80 +1,24 @@
 {
-  "generated_utc": "2026-12-03T22:14:58.751758+00:00",
-  "universe_snapshot_utc": "2026-12-03T22:14:41.712550+00:00",
+  "generated_utc": "2026-12-11T12:13:46.857907+00:00",
+  "universe_snapshot_utc": "2026-12-11T12:13:27.335224+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6209,
+  "universe_count": 6196,
   "batch_offset": 5700,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-12-02",
+  "last_completed_session_estimate": "2026-12-10",
   "candidates": [],
   "failures": [
     {
-      "symbol": "UFI",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "UFPI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "UFPT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "UG",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "UGI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "UHAL",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "UHAL.B",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "UHS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "UHT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "UI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "UIS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "UK",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "ULBI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "ULCC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "ULH",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "ULS",
@@ -405,15 +349,71 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "UFCS",
+      "symbol": "VECA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VECA.U",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VECO",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VEEA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VEEE",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VEEV",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VEL",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VELO",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VENU",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VERA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VERI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VERU",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VERX",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VESI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "ULH",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "UFG",
+      "symbol": "ULCC",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "UEIC",
+      "symbol": "UK",
       "error": "SOURCE_DENIED_BODY"
     }
   ],

@@ -1,84 +1,24 @@
 {
-  "generated_utc": "2026-12-01T12:02:25.042636+00:00",
-  "universe_snapshot_utc": "2026-12-01T12:02:12.335566+00:00",
+  "generated_utc": "2026-12-11T12:13:45.703570+00:00",
+  "universe_snapshot_utc": "2026-12-11T12:13:27.335224+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6214,
+  "universe_count": 6196,
   "batch_offset": 4100,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-30",
+  "last_completed_session_estimate": "2026-12-10",
   "candidates": [],
   "failures": [
     {
-      "symbol": "OIA",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "OII",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "OIM",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "OIMAU",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "OIO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "OIS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "OKE",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "OKLO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "OKTA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "OKUR",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "OKYO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "OLB",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "OLED",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "OLLI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "OLMA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "OLN",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "OLOX",
@@ -109,19 +49,15 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "OMEX",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "OMF",
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "OMH",
+      "symbol": "OMSE",
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "OMSE",
+      "symbol": "OMSW",
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
@@ -246,6 +182,10 @@
     },
     {
       "symbol": "OPP",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "OPRA",
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
@@ -405,15 +345,75 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "OI",
+      "symbol": "OTAI.U",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "OTEX",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "OTF",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "OTGA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "OTGAU",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "OTIS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "OTLK",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "OTTR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "OUST",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "OUT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "OVBC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "OVID",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "OVLY",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "OVV",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "OWL",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "OLMA",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "OHI",
+      "symbol": "OLED",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "OIG",
+      "symbol": "OLLI",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
@@ -424,7 +424,4 @@
     "US market holiday handling is approximate; stale bars are rejected",
     "Do not trade based solely on this screen"
   ]
-}  ]
-}
-  ]
-}
+}}

@@ -1,96 +1,24 @@
 {
-  "generated_utc": "2026-12-01T12:02:24.596427+00:00",
-  "universe_snapshot_utc": "2026-12-01T12:02:12.335566+00:00",
+  "generated_utc": "2026-12-11T12:13:45.027256+00:00",
+  "universe_snapshot_utc": "2026-12-11T12:13:27.335224+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6214,
+  "universe_count": 6196,
   "batch_offset": 3300,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-30",
+  "last_completed_session_estimate": "2026-12-10",
   "candidates": [],
   "failures": [
     {
-      "symbol": "LMRI",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "LNG",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LNKS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LNN",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LNSR",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LNT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LNTH",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LNZA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LOAN",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LOAR",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LOB",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LOBO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LOCL",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LOCO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LODE",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LOGI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LOMA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "LONA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LOOP",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "LOPE",
@@ -405,15 +333,87 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "LND",
+      "symbol": "MAIA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MAIN",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MAIR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MAKO",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MAMA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MAMO",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MAN",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MANE",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MANH",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MANU",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MAR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MARA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MARPS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MAS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MASK",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MASS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MAT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MATH",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LOGI",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "LMT",
+      "symbol": "LOMA",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "LNC",
+      "symbol": "LOOP",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
@@ -424,5 +424,4 @@
     "US market holiday handling is approximate; stale bars are rejected",
     "Do not trade based solely on this screen"
   ]
-}} ]
-}
+}}

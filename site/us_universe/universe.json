@@ -1,5 +1,5 @@
 {
-  "snapshot_utc": "2026-12-11T04:23:55.911880+00:00",
+  "snapshot_utc": "2026-12-11T12:13:27.335224+00:00",
   "source_urls": {
     "NASDAQ": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
     "OTHER": "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt"

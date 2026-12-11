@@ -1,80 +1,24 @@
 {
-  "generated_utc": "2026-12-03T22:14:58.202144+00:00",
-  "universe_snapshot_utc": "2026-12-03T22:14:41.712550+00:00",
+  "generated_utc": "2026-12-11T12:13:46.167315+00:00",
+  "universe_snapshot_utc": "2026-12-11T12:13:27.335224+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6209,
+  "universe_count": 6196,
   "batch_offset": 4900,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-12-02",
+  "last_completed_session_estimate": "2026-12-10",
   "candidates": [],
   "failures": [
     {
-      "symbol": "SABA",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "SABS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SAC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SACH",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SAFE",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SAFT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SAGT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SAGU",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SAH",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SAIA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SAIC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SAIH",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SAIL",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "SAIQ",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SAJ",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "SAM",
@@ -405,15 +349,71 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "SAAQU",
+      "symbol": "SEDG",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SEED",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SEER",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SEG",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SEGG",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SEI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SEIC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SELF",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SENEA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SENEB",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SENS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SEPN",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SER",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SERA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SAJ",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "SABR",
+      "symbol": "SAIL",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "SAAQ",
+      "symbol": "SAIH",
       "error": "SOURCE_DENIED_BODY"
     }
   ],

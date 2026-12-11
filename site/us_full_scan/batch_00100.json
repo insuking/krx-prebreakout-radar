@@ -1,23 +1,23 @@
 {
-  "generated_utc": "2026-12-01T12:02:22.670158+00:00",
-  "universe_snapshot_utc": "2026-12-01T12:02:12.335566+00:00",
+  "generated_utc": "2026-12-11T12:13:42.674689+00:00",
+  "universe_snapshot_utc": "2026-12-11T12:13:27.335224+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6214,
+  "universe_count": 6196,
   "batch_offset": 100,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-30",
+  "last_completed_session_estimate": "2026-12-10",
   "candidates": [],
   "failures": [
     {
-      "symbol": "ADNT",
+      "symbol": "ADP",
       "error": "SOURCE_DENIED_BODY"
     },
     {
@@ -141,10 +141,6 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "AES",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "AESI",
       "error": "SOURCE_DENIED_SKIPPED"
     },
@@ -198,18 +194,6 @@
     },
     {
       "symbol": "AFGE",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "AFJK",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "AFJKR",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "AFJKU",
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
@@ -317,6 +301,10 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
+      "symbol": "AGXI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
       "symbol": "AGYS",
       "error": "SOURCE_DENIED_SKIPPED"
     },
@@ -338,10 +326,6 @@
     },
     {
       "symbol": "AHRT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "AHT",
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
@@ -405,15 +389,31 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
+      "symbol": "AIM",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "AIMD",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "AIN",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "AIO",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
       "symbol": "ADPT",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "ADP",
+      "symbol": "ADMA",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "ADMA",
+      "symbol": "ADNT",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
@@ -424,4 +424,4 @@
     "US market holiday handling is approximate; stale bars are rejected",
     "Do not trade based solely on this screen"
   ]
-}}
+}
