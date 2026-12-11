@@ -1,24 +1,24 @@
 {
-  "run_at_kst": "2026-12-10T23:21:04.426621+09:00",
+  "run_at_kst": "2026-12-11T23:56:32.941548+09:00",
   "market_open_window": false,
   "mode": "public_quote_observation_only",
   "message": "Public quote observations are not verified real-time trades. BUY disabled.",
   "results": [
     {
-      "code": "001680",
-      "name": "대상",
+      "code": "020560",
+      "name": "아시아나항공",
       "group": "A",
-      "base_date": "2026-12-10",
-      "base_close": "16750",
-      "checked_at": "2026-12-10T23:21:04.426621+09:00",
+      "base_date": "2026-12-11",
+      "base_close": "8610",
+      "checked_at": "2026-12-11T23:56:32.941548+09:00",
       "status": "WATCH",
       "verified_gates": 0,
       "required_gates": 5,
       "errors": [
         "실시간성/거래일 확인 불가: 매수 신호 불허"
       ],
-      "public_display_price": 16750.0,
-      "quote_timestamp": "2026-12-10T20:20:20+09:00",
+      "public_display_price": 8610.0,
+      "quote_timestamp": "2026-12-11T20:20:21+09:00",
       "quote_source": "Naver mobile public endpoint (may be delayed)",
       "price_vs_previous_close_pct": 0.0,
       "gates": {
@@ -33,17 +33,17 @@
       "code": "011210",
       "name": "현대위아",
       "group": "A",
-      "base_date": "2026-12-10",
-      "base_close": "51900",
-      "checked_at": "2026-12-10T23:21:04.426621+09:00",
+      "base_date": "2026-12-11",
+      "base_close": "51000",
+      "checked_at": "2026-12-11T23:56:32.941548+09:00",
       "status": "WATCH",
       "verified_gates": 0,
       "required_gates": 5,
       "errors": [
         "실시간성/거래일 확인 불가: 매수 신호 불허"
       ],
-      "public_display_price": 51900.0,
-      "quote_timestamp": "2026-12-10T20:20:22+09:00",
+      "public_display_price": 51000.0,
+      "quote_timestamp": "2026-12-11T20:20:23+09:00",
       "quote_source": "Naver mobile public endpoint (may be delayed)",
       "price_vs_previous_close_pct": 0.0,
       "gates": {
@@ -55,20 +55,20 @@
       }
     },
     {
-      "code": "004990",
-      "name": "롯데지주",
+      "code": "058730",
+      "name": "다스코",
       "group": "A",
-      "base_date": "2026-12-10",
-      "base_close": "27800",
-      "checked_at": "2026-12-10T23:21:04.426621+09:00",
+      "base_date": "2026-12-11",
+      "base_close": "2945",
+      "checked_at": "2026-12-11T23:56:32.941548+09:00",
       "status": "WATCH",
       "verified_gates": 0,
       "required_gates": 5,
       "errors": [
         "실시간성/거래일 확인 불가: 매수 신호 불허"
       ],
-      "public_display_price": 27800.0,
-      "quote_timestamp": "2026-12-10T20:20:23+09:00",
+      "public_display_price": 2945.0,
+      "quote_timestamp": "2026-12-11T20:20:23+09:00",
       "quote_source": "Naver mobile public endpoint (may be delayed)",
       "price_vs_previous_close_pct": 0.0,
       "gates": {
@@ -80,45 +80,20 @@
       }
     },
     {
-      "code": "012800",
-      "name": "대창",
+      "code": "001680",
+      "name": "대상",
       "group": "B",
-      "base_date": "2026-12-10",
-      "base_close": "1004",
-      "checked_at": "2026-12-10T23:21:04.426621+09:00",
+      "base_date": "2026-12-11",
+      "base_close": "16590",
+      "checked_at": "2026-12-11T23:56:32.941548+09:00",
       "status": "WATCH",
       "verified_gates": 0,
       "required_gates": 5,
       "errors": [
         "실시간성/거래일 확인 불가: 매수 신호 불허"
       ],
-      "public_display_price": 1004.0,
-      "quote_timestamp": "2026-12-10T20:20:21+09:00",
-      "quote_source": "Naver mobile public endpoint (may be delayed)",
-      "price_vs_previous_close_pct": 0.0,
-      "gates": {
-        "quote_freshness": "UNVERIFIED",
-        "opening_support": "UNVERIFIED",
-        "vwap": "UNVERIFIED",
-        "intraday_rvol": "UNVERIFIED",
-        "investor_flow_and_relative_strength": "UNVERIFIED"
-      }
-    },
-    {
-      "code": "019170",
-      "name": "신풍제약",
-      "group": "B",
-      "base_date": "2026-12-10",
-      "base_close": "8320",
-      "checked_at": "2026-12-10T23:21:04.426621+09:00",
-      "status": "WATCH",
-      "verified_gates": 0,
-      "required_gates": 5,
-      "errors": [
-        "실시간성/거래일 확인 불가: 매수 신호 불허"
-      ],
-      "public_display_price": 8320.0,
-      "quote_timestamp": "2026-12-10T20:20:22+09:00",
+      "public_display_price": 16590.0,
+      "quote_timestamp": "2026-12-11T20:20:22+09:00",
       "quote_source": "Naver mobile public endpoint (may be delayed)",
       "price_vs_previous_close_pct": 0.0,
       "gates": {
@@ -133,17 +108,42 @@
       "code": "004960",
       "name": "한신공영",
       "group": "B",
-      "base_date": "2026-12-10",
-      "base_close": "13030",
-      "checked_at": "2026-12-10T23:21:04.426621+09:00",
+      "base_date": "2026-12-11",
+      "base_close": "12710",
+      "checked_at": "2026-12-11T23:56:32.941548+09:00",
       "status": "WATCH",
       "verified_gates": 0,
       "required_gates": 5,
       "errors": [
         "실시간성/거래일 확인 불가: 매수 신호 불허"
       ],
-      "public_display_price": 13030.0,
-      "quote_timestamp": "2026-12-10T20:20:23+09:00",
+      "public_display_price": 12710.0,
+      "quote_timestamp": "2026-12-11T20:20:23+09:00",
+      "quote_source": "Naver mobile public endpoint (may be delayed)",
+      "price_vs_previous_close_pct": 0.0,
+      "gates": {
+        "quote_freshness": "UNVERIFIED",
+        "opening_support": "UNVERIFIED",
+        "vwap": "UNVERIFIED",
+        "intraday_rvol": "UNVERIFIED",
+        "investor_flow_and_relative_strength": "UNVERIFIED"
+      }
+    },
+    {
+      "code": "455900",
+      "name": "엔젤로보틱스",
+      "group": "B",
+      "base_date": "2026-12-11",
+      "base_close": "22100",
+      "checked_at": "2026-12-11T23:56:32.941548+09:00",
+      "status": "WATCH",
+      "verified_gates": 0,
+      "required_gates": 5,
+      "errors": [
+        "실시간성/거래일 확인 불가: 매수 신호 불허"
+      ],
+      "public_display_price": 22100.0,
+      "quote_timestamp": "2026-12-11T20:20:22+09:00",
       "quote_source": "Naver mobile public endpoint (may be delayed)",
       "price_vs_previous_close_pct": 0.0,
       "gates": {
