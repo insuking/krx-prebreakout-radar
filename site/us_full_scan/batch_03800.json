@@ -1,72 +1,24 @@
 {
-  "generated_utc": "2026-12-04T11:38:35.844244+00:00",
-  "universe_snapshot_utc": "2026-12-04T11:38:20.010550+00:00",
+  "generated_utc": "2026-12-12T12:25:36.491861+00:00",
+  "universe_snapshot_utc": "2026-12-12T12:25:21.016546+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6207,
+  "universe_count": 6196,
   "batch_offset": 3800,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-12-03",
+  "last_completed_session_estimate": "2026-12-11",
   "candidates": [],
   "failures": [
     {
-      "symbol": "NEE$N",
-      "error": "UNSUPPORTED_SYMBOL_FORMAT"
-    },
-    {
-      "symbol": "NEE$S",
-      "error": "UNSUPPORTED_SYMBOL_FORMAT"
-    },
-    {
-      "symbol": "NEE$T",
-      "error": "UNSUPPORTED_SYMBOL_FORMAT"
-    },
-    {
-      "symbol": "NEE$U",
-      "error": "UNSUPPORTED_SYMBOL_FORMAT"
-    },
-    {
-      "symbol": "NEE$V",
-      "error": "UNSUPPORTED_SYMBOL_FORMAT"
-    },
-    {
-      "symbol": "NEE$W",
-      "error": "UNSUPPORTED_SYMBOL_FORMAT"
-    },
-    {
-      "symbol": "NECB",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "NEM",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NEN",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NEO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NEOG",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NEON",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "NEOV",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "NEPH",
@@ -405,15 +357,63 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "NEA",
+      "symbol": "NNOX",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NNVC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NNY",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NOA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NOC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NODK",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NOEM",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NOEMR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NOEMU",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NOG",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NOMA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NOMD",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NEO",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "NEE",
+      "symbol": "NEON",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "NEGG",
+      "symbol": "NEOG",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
