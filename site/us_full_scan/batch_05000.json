@@ -1,52 +1,24 @@
 {
-  "generated_utc": "2026-12-09T07:50:20.302737+00:00",
-  "universe_snapshot_utc": "2026-12-09T07:50:05.991386+00:00",
+  "generated_utc": "2026-12-15T16:57:07.553817+00:00",
+  "universe_snapshot_utc": "2026-12-15T16:56:52.387592+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6200,
+  "universe_count": 6192,
   "batch_offset": 5000,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-12-08",
+  "last_completed_session_estimate": "2026-12-14",
   "candidates": [],
   "failures": [
     {
-      "symbol": "SENS",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "SERV",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SES",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SEV",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "SEVN",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SEZL",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SF",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SFB",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "SFBC",
@@ -405,15 +377,43 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "SEPN",
+      "symbol": "SLGL",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SLGN",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SLI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SLM",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SLMT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SLN",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SLND",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SEZL",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "SER",
+      "symbol": "SFB",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "SERA",
+      "symbol": "SF",
       "error": "SOURCE_DENIED_BODY"
     }
   ],

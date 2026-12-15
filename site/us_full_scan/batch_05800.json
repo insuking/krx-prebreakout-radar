@@ -1,52 +1,24 @@
 {
-  "generated_utc": "2026-12-09T07:50:20.880858+00:00",
-  "universe_snapshot_utc": "2026-12-09T07:50:05.991386+00:00",
+  "generated_utc": "2026-12-15T16:57:08.149947+00:00",
+  "universe_snapshot_utc": "2026-12-15T16:56:52.387592+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6200,
+  "universe_count": 6192,
   "batch_offset": 5800,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-12-08",
+  "last_completed_session_estimate": "2026-12-14",
   "candidates": [],
   "failures": [
     {
-      "symbol": "VERU",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "VET",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VFC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VFF",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VFS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VG",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "VGAS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VGI",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "VGM",
@@ -405,15 +377,43 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "VERX",
+      "symbol": "VSXY",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VTEX",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VTGN",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VTIX",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VTN",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VTOL",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VTR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VG",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "VERI",
+      "symbol": "VFS",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "VESI",
+      "symbol": "VGI",
       "error": "SOURCE_DENIED_BODY"
     }
   ],

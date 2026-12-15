@@ -1,19 +1,19 @@
 {
-  "generated_utc": "2026-12-09T07:50:18.468996+00:00",
-  "universe_snapshot_utc": "2026-12-09T07:50:05.991386+00:00",
+  "generated_utc": "2026-12-15T16:57:05.929789+00:00",
+  "universe_snapshot_utc": "2026-12-15T16:56:52.387592+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6200,
+  "universe_count": 6192,
   "batch_offset": 2600,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-12-08",
+  "last_completed_session_estimate": "2026-12-14",
   "candidates": [],
   "failures": [
     {
@@ -21,7 +21,11 @@
       "error": "UNSUPPORTED_SYMBOL_FORMAT"
     },
     {
-      "symbol": "HGLB",
+      "symbol": "HFRO$A",
+      "error": "UNSUPPORTED_SYMBOL_FORMAT"
+    },
+    {
+      "symbol": "HFWA",
       "error": "SOURCE_DENIED_BODY"
     },
     {
@@ -401,19 +405,15 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "HTLD",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "HFWA",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
       "symbol": "HGBL",
       "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "HG",
+      "error": "SOURCE_DENIED_BODY"
+    },
+    {
+      "symbol": "HGLB",
       "error": "SOURCE_DENIED_BODY"
     }
   ],

@@ -1,10 +1,10 @@
 {
-  "snapshot_utc": "2026-12-13T02:53:08.965963+00:00",
+  "snapshot_utc": "2026-12-15T16:56:52.387592+00:00",
   "source_urls": {
     "NASDAQ": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
     "OTHER": "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt"
   },
-  "count": 6196,
+  "count": 6192,
   "point_in_time_history": false,
   "coverage": "Current NASDAQ and other-exchange listed issues; preliminary stock filtering",
   "limitations": [
@@ -142,6 +142,13 @@
     {
       "symbol": "AARD",
       "name": "Aardvark Therapeutics, Inc. - Common Stock",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
+      "security_classification": "PROVISIONAL"
+    },
+    {
+      "symbol": "AASE",
+      "name": "Agassi Sports Entertainment Corp. - Common stock",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
@@ -3817,6 +3824,13 @@
     {
       "symbol": "AVR",
       "name": "Anteris Technologies Global Corp. - Common Stock",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
+      "security_classification": "PROVISIONAL"
+    },
+    {
+      "symbol": "AVRX",
+      "name": "Avere Therapeutics, Inc. - Common Stock",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
@@ -11683,13 +11697,6 @@
       "security_classification": "PROVISIONAL"
     },
     {
-      "symbol": "DRMA",
-      "name": "Dermata Therapeutics, Inc. - Common Stock",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
       "symbol": "DRS",
       "name": "Leonardo DRS, Inc. - Common Stock",
       "exchange_source": "NASDAQ",
@@ -14126,6 +14133,13 @@
       "security_classification": "PROVISIONAL"
     },
     {
+      "symbol": "FBLL",
+      "name": "Football Manager SPAC Inc. - Class A ordinary shares",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
+      "security_classification": "PROVISIONAL"
+    },
+    {
       "symbol": "FBLLU",
       "name": "Football Manager SPAC Inc. - Units",
       "exchange_source": "NASDAQ",
@@ -15008,6 +15022,13 @@
       "security_classification": "PROVISIONAL"
     },
     {
+      "symbol": "FMND",
+      "name": "Formind Group Inc. - Class A Ordinary Shares",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
+      "security_classification": "PROVISIONAL"
+    },
+    {
       "symbol": "FMST",
       "name": "Foremost Clean Energy Ltd. - Common Shares",
       "exchange_source": "NASDAQ",
@@ -15649,13 +15670,6 @@
       "name": "H. B. Fuller Company Common Stock",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "FULC",
-      "name": "Fulcrum Therapeutics, Inc. - Common Stock",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
     },
     {
@@ -20780,20 +20794,6 @@
       "name": "Jack In The Box Inc. - Common Stock",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "JACS",
-      "name": "Jackson Acquisition Company II Class A Ordinary Shares",
-      "exchange_source": "OTHER",
-      "listing_exchange": "N",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "JACS.U",
-      "name": "Jackson Acquisition Company II Units, each consisting of one Class A ordinary share and one right to acquire one-tenth (1/10) of one Class A ordinary share",
-      "exchange_source": "OTHER",
-      "listing_exchange": "N",
       "security_classification": "PROVISIONAL"
     },
     {
@@ -28175,13 +28175,6 @@
       "security_classification": "PROVISIONAL"
     },
     {
-      "symbol": "NXTC",
-      "name": "NextCure, Inc. - Common Stock",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
       "symbol": "NXTS",
       "name": "Nexentis Technologies Inc. - Common Stock",
       "exchange_source": "NASDAQ",
@@ -28578,13 +28571,6 @@
       "name": "Organigram Global Inc. - Common Shares",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "OGN",
-      "name": "Organon & Co. Common Stock ",
-      "exchange_source": "OTHER",
-      "listing_exchange": "N",
       "security_classification": "PROVISIONAL"
     },
     {
@@ -34132,13 +34118,6 @@
       "security_classification": "PROVISIONAL"
     },
     {
-      "symbol": "RYET",
-      "name": "Ruanyun Edai Technology Inc. - Class A Ordinary Shares",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
       "symbol": "RYM",
       "name": "RYTHM, Inc. - Common Stock",
       "exchange_source": "NASDAQ",
@@ -35784,6 +35763,13 @@
       "security_classification": "PROVISIONAL"
     },
     {
+      "symbol": "SLTE",
+      "name": "Slate Medicines, Inc. - Common Stock",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
+      "security_classification": "PROVISIONAL"
+    },
+    {
       "symbol": "SLVM",
       "name": "Sylvamo Corporation Common Stock",
       "exchange_source": "OTHER",
@@ -36871,13 +36857,6 @@
     {
       "symbol": "STE",
       "name": "STERIS plc (Ireland) Ordinary Shares",
-      "exchange_source": "OTHER",
-      "listing_exchange": "N",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "STEM",
-      "name": "Stem, Inc. Class A Common Stock",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
       "security_classification": "PROVISIONAL"
@@ -41778,13 +41757,6 @@
     {
       "symbol": "WHF",
       "name": "WhiteHorse Finance, Inc. - Closed End Fund",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "WHFCL",
-      "name": "WhiteHorse Finance, Inc. - 7.875% Notes due 2028",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"

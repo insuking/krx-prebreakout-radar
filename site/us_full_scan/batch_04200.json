@@ -1,40 +1,24 @@
 {
-  "generated_utc": "2026-12-09T07:50:19.721774+00:00",
-  "universe_snapshot_utc": "2026-12-09T07:50:05.991386+00:00",
+  "generated_utc": "2026-12-15T16:57:07.025170+00:00",
+  "universe_snapshot_utc": "2026-12-15T16:56:52.387592+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6200,
+  "universe_count": 6192,
   "batch_offset": 4200,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-12-08",
+  "last_completed_session_estimate": "2026-12-14",
   "candidates": [],
   "failures": [
     {
-      "symbol": "OWLS",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "OXBR",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "OXLC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "OXLCG",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "OXLCI",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "OXLCL",
@@ -405,15 +389,31 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "OWLT",
+      "symbol": "PDM",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PDO",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PDS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PDSB",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "OXLCG",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "OVV",
+      "symbol": "OXBR",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "OWL",
+      "symbol": "OXLCI",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
