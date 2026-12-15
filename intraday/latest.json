@@ -1,51 +1,26 @@
 {
-  "run_at_kst": "2026-12-14T22:55:28.992040+09:00",
+  "run_at_kst": "2026-12-16T04:29:03.673462+09:00",
   "market_open_window": false,
   "mode": "public_quote_observation_only",
   "message": "Public quote observations are not verified real-time trades. BUY disabled.",
   "results": [
     {
-      "code": "011210",
-      "name": "현대위아",
-      "group": "A",
-      "base_date": "2026-12-14",
-      "base_close": "51300",
-      "checked_at": "2026-12-14T22:55:28.992040+09:00",
-      "status": "WATCH",
-      "verified_gates": 0,
-      "required_gates": 5,
-      "errors": [
-        "실시간성/거래일 확인 불가: 매수 신호 불허"
-      ],
-      "public_display_price": 51300.0,
-      "quote_timestamp": "2026-12-14T20:20:23+09:00",
-      "quote_source": "Naver mobile public endpoint (may be delayed)",
-      "price_vs_previous_close_pct": 0.0,
-      "gates": {
-        "quote_freshness": "UNVERIFIED",
-        "opening_support": "UNVERIFIED",
-        "vwap": "UNVERIFIED",
-        "intraday_rvol": "UNVERIFIED",
-        "investor_flow_and_relative_strength": "UNVERIFIED"
-      }
-    },
-    {
       "code": "012330",
       "name": "현대모비스",
       "group": "A",
-      "base_date": "2026-12-14",
-      "base_close": "388000",
-      "checked_at": "2026-12-14T22:55:28.992040+09:00",
+      "base_date": "2026-12-15",
+      "base_close": "392500",
+      "checked_at": "2026-12-16T04:29:03.673462+09:00",
       "status": "WATCH",
       "verified_gates": 0,
       "required_gates": 5,
       "errors": [
         "실시간성/거래일 확인 불가: 매수 신호 불허"
       ],
-      "public_display_price": 390500.0,
-      "quote_timestamp": "2026-12-14T20:20:23+09:00",
+      "public_display_price": 392500.0,
+      "quote_timestamp": "2026-12-15T20:20:23+09:00",
       "quote_source": "Naver mobile public endpoint (may be delayed)",
-      "price_vs_previous_close_pct": 0.64,
+      "price_vs_previous_close_pct": 0.0,
       "gates": {
         "quote_freshness": "UNVERIFIED",
         "opening_support": "UNVERIFIED",
@@ -55,20 +30,20 @@
       }
     },
     {
-      "code": "122870",
-      "name": "와이지엔터테인먼트",
+      "code": "163730",
+      "name": "핑거",
       "group": "A",
-      "base_date": "2026-12-14",
-      "base_close": "49600",
-      "checked_at": "2026-12-14T22:55:28.992040+09:00",
+      "base_date": "2026-12-15",
+      "base_close": "10010",
+      "checked_at": "2026-12-16T04:29:03.673462+09:00",
       "status": "WATCH",
       "verified_gates": 0,
       "required_gates": 5,
       "errors": [
         "실시간성/거래일 확인 불가: 매수 신호 불허"
       ],
-      "public_display_price": 49600.0,
-      "quote_timestamp": "2026-12-14T20:20:21+09:00",
+      "public_display_price": 10010.0,
+      "quote_timestamp": "2026-12-15T20:20:19+09:00",
       "quote_source": "Naver mobile public endpoint (may be delayed)",
       "price_vs_previous_close_pct": 0.0,
       "gates": {
@@ -80,20 +55,20 @@
       }
     },
     {
-      "code": "004960",
-      "name": "한신공영",
-      "group": "B",
-      "base_date": "2026-12-14",
-      "base_close": "12810",
-      "checked_at": "2026-12-14T22:55:28.992040+09:00",
+      "code": "140410",
+      "name": "메지온",
+      "group": "A",
+      "base_date": "2026-12-15",
+      "base_close": "65200",
+      "checked_at": "2026-12-16T04:29:03.673462+09:00",
       "status": "WATCH",
       "verified_gates": 0,
       "required_gates": 5,
       "errors": [
         "실시간성/거래일 확인 불가: 매수 신호 불허"
       ],
-      "public_display_price": 12810.0,
-      "quote_timestamp": "2026-12-14T20:20:23+09:00",
+      "public_display_price": 65200.0,
+      "quote_timestamp": "2026-12-15T20:20:21+09:00",
       "quote_source": "Naver mobile public endpoint (may be delayed)",
       "price_vs_previous_close_pct": 0.0,
       "gates": {
@@ -105,22 +80,22 @@
       }
     },
     {
-      "code": "001680",
-      "name": "대상",
+      "code": "011500",
+      "name": "한농화성",
       "group": "B",
-      "base_date": "2026-12-14",
-      "base_close": "16900",
-      "checked_at": "2026-12-14T22:55:28.992040+09:00",
+      "base_date": "2026-12-15",
+      "base_close": "13450",
+      "checked_at": "2026-12-16T04:29:03.673462+09:00",
       "status": "WATCH",
       "verified_gates": 0,
       "required_gates": 5,
       "errors": [
         "실시간성/거래일 확인 불가: 매수 신호 불허"
       ],
-      "public_display_price": 16890.0,
-      "quote_timestamp": "2026-12-14T20:20:21+09:00",
+      "public_display_price": 13450.0,
+      "quote_timestamp": "2026-12-15T20:20:25+09:00",
       "quote_source": "Naver mobile public endpoint (may be delayed)",
-      "price_vs_previous_close_pct": -0.06,
+      "price_vs_previous_close_pct": 0.0,
       "gates": {
         "quote_freshness": "UNVERIFIED",
         "opening_support": "UNVERIFIED",
@@ -130,20 +105,45 @@
       }
     },
     {
-      "code": "437730",
-      "name": "삼현",
+      "code": "117730",
+      "name": "티로보틱스",
       "group": "B",
-      "base_date": "2026-12-14",
-      "base_close": "83200",
-      "checked_at": "2026-12-14T22:55:28.992040+09:00",
+      "base_date": "2026-12-15",
+      "base_close": "15420",
+      "checked_at": "2026-12-16T04:29:03.673462+09:00",
       "status": "WATCH",
       "verified_gates": 0,
       "required_gates": 5,
       "errors": [
         "실시간성/거래일 확인 불가: 매수 신호 불허"
       ],
-      "public_display_price": 83200.0,
-      "quote_timestamp": "2026-12-14T20:20:21+09:00",
+      "public_display_price": 15420.0,
+      "quote_timestamp": "2026-12-15T20:20:21+09:00",
+      "quote_source": "Naver mobile public endpoint (may be delayed)",
+      "price_vs_previous_close_pct": 0.0,
+      "gates": {
+        "quote_freshness": "UNVERIFIED",
+        "opening_support": "UNVERIFIED",
+        "vwap": "UNVERIFIED",
+        "intraday_rvol": "UNVERIFIED",
+        "investor_flow_and_relative_strength": "UNVERIFIED"
+      }
+    },
+    {
+      "code": "032680",
+      "name": "소프트센",
+      "group": "B",
+      "base_date": "2026-12-15",
+      "base_close": "997",
+      "checked_at": "2026-12-16T04:29:03.673462+09:00",
+      "status": "WATCH",
+      "verified_gates": 0,
+      "required_gates": 5,
+      "errors": [
+        "실시간성/거래일 확인 불가: 매수 신호 불허"
+      ],
+      "public_display_price": 997.0,
+      "quote_timestamp": "2026-12-15T20:20:23+09:00",
       "quote_source": "Naver mobile public endpoint (may be delayed)",
       "price_vs_previous_close_pct": 0.0,
       "gates": {
