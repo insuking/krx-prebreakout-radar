@@ -1,10 +1,10 @@
 {
-  "snapshot_utc": "2026-12-16T10:15:56.111713+00:00",
+  "snapshot_utc": "2026-12-16T20:16:51.743210+00:00",
   "source_urls": {
     "NASDAQ": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
     "OTHER": "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt"
   },
-  "count": 6192,
+  "count": 6193,
   "point_in_time_history": false,
   "coverage": "Current NASDAQ and other-exchange listed issues; preliminary stock filtering",
   "limitations": [
@@ -22864,6 +22864,13 @@
     {
       "symbol": "LIQT",
       "name": "LiqTech International, Inc. - Common Stock",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
+      "security_classification": "PROVISIONAL"
+    },
+    {
+      "symbol": "LIS",
+      "name": "LIS Technologies Inc. - Common Stock",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
