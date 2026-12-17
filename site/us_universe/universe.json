@@ -1,5 +1,5 @@
 {
-  "snapshot_utc": "2026-12-16T20:16:51.743210+00:00",
+  "snapshot_utc": "2026-12-17T03:26:21.309705+00:00",
   "source_urls": {
     "NASDAQ": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
     "OTHER": "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt"
@@ -37493,7 +37493,7 @@
     },
     {
       "symbol": "SYY",
-      "name": "Sysco Corporation Common Stock",
+      "name": "Sysco Holdings Corporation Common Stock",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
       "security_classification": "PROVISIONAL"
