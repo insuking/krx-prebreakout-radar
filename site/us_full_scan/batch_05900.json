@@ -1,140 +1,24 @@
 {
-  "generated_utc": "2026-11-27T05:16:21.487904+00:00",
-  "universe_snapshot_utc": "2026-11-27T05:16:05.297912+00:00",
+  "generated_utc": "2026-12-18T02:37:50.963728+00:00",
+  "universe_snapshot_utc": "2026-12-18T02:37:36.097446+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6220,
+  "universe_count": 6191,
   "batch_offset": 5900,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-26",
+  "last_completed_session_estimate": "2026-12-17",
   "candidates": [],
   "failures": [
     {
-      "symbol": "VRRM",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "VRSA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VRSK",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VRSN",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VRT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VRTS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VRTX",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VRXA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VSAT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VSEC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VSECU",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VSH",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VSNT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VST",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VSTM",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VSTS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VSXY",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VTEX",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VTGN",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VTIX",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VTN",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VTOL",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VTR",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VTRS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VTS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VTSI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VTVT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "VUZI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "VVOS",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "VVR",
@@ -373,10 +257,6 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "WHFCL",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "WHG",
       "error": "SOURCE_DENIED_SKIPPED"
     },
@@ -405,15 +285,135 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "VRNS",
+      "symbol": "WIMI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "WINA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "WING",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "WIT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "WIW",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "WIX",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "WK",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "WKC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "WKHS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "WKSP",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "WLCO",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "WLCOU",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "WLDN",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "WLDS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "WLFC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "WLII",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "WLIIU",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "WLK",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "WLKP",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "WLTH",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "WLY",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "WLYB",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "WM",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "WMB",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "WMG",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "WMK",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "WMS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "WMT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "WNC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "WNEB",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "VTS",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "VREX",
+      "symbol": "VTVT",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "VRM",
+      "symbol": "VTSI",
       "error": "SOURCE_DENIED_BODY"
     }
   ],

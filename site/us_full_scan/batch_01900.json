@@ -1,88 +1,24 @@
 {
-  "generated_utc": "2026-11-27T05:16:18.486965+00:00",
-  "universe_snapshot_utc": "2026-11-27T05:16:05.297912+00:00",
+  "generated_utc": "2026-12-18T02:37:48.357863+00:00",
+  "universe_snapshot_utc": "2026-12-18T02:37:36.097446+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6220,
+  "universe_count": 6191,
   "batch_offset": 1900,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-11-26",
+  "last_completed_session_estimate": "2026-12-17",
   "candidates": [],
   "failures": [
     {
-      "symbol": "EQIX",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "EQNR",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "EQPT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "EQS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "EQT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "EQX",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "ERAS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "ERC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "ERH",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "ERIE",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "ERII",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "ERNA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "ERO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "EROC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "EROK",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "ES",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "ESAB",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "ESBA",
@@ -405,15 +341,79 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "EQH",
+      "symbol": "EXPO",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "EXR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "EXTR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "EXYN",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "EYE",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "EYPT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "EZGO",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "EZPW",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "F",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "F$B",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "F$C",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "F$D",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "FA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "FABC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "FAC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "FACT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "EROC",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "EQ",
+      "symbol": "EROK",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "EQBK",
+      "symbol": "ES",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
@@ -424,4 +424,4 @@
     "US market holiday handling is approximate; stale bars are rejected",
     "Do not trade based solely on this screen"
   ]
-}}
+}

@@ -1,104 +1,40 @@
 {
-  "generated_utc": "2026-12-03T22:14:55.668568+00:00",
-  "universe_snapshot_utc": "2026-12-03T22:14:41.712550+00:00",
+  "generated_utc": "2026-12-18T02:37:49.866321+00:00",
+  "universe_snapshot_utc": "2026-12-18T02:37:36.097446+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6209,
+  "universe_count": 6191,
   "batch_offset": 4300,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-12-02",
+  "last_completed_session_estimate": "2026-12-17",
   "candidates": [],
   "failures": [
     {
-      "symbol": "PCT",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "PCYO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PD",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PDCC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PDEX",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PDFS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PDI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PDLB",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PDM",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PDO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PDS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PDSB",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PDT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PDX",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PDYN",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PEB",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "PEB$E",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "UNSUPPORTED_SYMBOL_FORMAT"
     },
     {
       "symbol": "PEB$F",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "UNSUPPORTED_SYMBOL_FORMAT"
     },
     {
       "symbol": "PEB$G",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "UNSUPPORTED_SYMBOL_FORMAT"
     },
     {
       "symbol": "PEB$H",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "UNSUPPORTED_SYMBOL_FORMAT"
     },
     {
-      "symbol": "PEBK",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "symbol": "PDYN",
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "PEBO",
@@ -405,15 +341,79 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "PCTTU",
+      "symbol": "PL",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PLAB",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PLAG",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PLAY",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PLBC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PLBL",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PLBY",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PLCI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PLCIR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PLCIU",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PLD",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PLG",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PLGO",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PLMK",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PLMKU",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PLMR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PEB",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "PCVX",
+      "symbol": "PDX",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "PCTY",
+      "symbol": "PEBK",
       "error": "SOURCE_DENIED_BODY"
     }
   ],

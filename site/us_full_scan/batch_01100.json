@@ -1,64 +1,24 @@
 {
-  "generated_utc": "2026-12-03T22:14:53.773345+00:00",
-  "universe_snapshot_utc": "2026-12-03T22:14:41.712550+00:00",
+  "generated_utc": "2026-12-18T02:37:47.917541+00:00",
+  "universe_snapshot_utc": "2026-12-18T02:37:36.097446+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6209,
+  "universe_count": 6191,
   "batch_offset": 1100,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-12-02",
+  "last_completed_session_estimate": "2026-12-17",
   "candidates": [],
   "failures": [
     {
-      "symbol": "CDW",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "CDXS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CDZI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CE",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CECO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CEE",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CEG",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CELC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "CELH",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CELU",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CELZ",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "CENN",
@@ -405,15 +365,55 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "CDT",
+      "symbol": "CIIT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CIK",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CIM",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CIMN",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CIMO",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CIMP",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CINF",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CING",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CINT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CION",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CELU",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "CDRO",
+      "symbol": "CELC",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "CDTG",
+      "symbol": "CELZ",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
@@ -424,4 +424,4 @@
     "US market holiday handling is approximate; stale bars are rejected",
     "Do not trade based solely on this screen"
   ]
-}}
+}

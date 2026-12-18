@@ -1,10 +1,10 @@
 {
-  "snapshot_utc": "2026-12-17T17:12:45.330979+00:00",
+  "snapshot_utc": "2026-12-18T02:37:36.097446+00:00",
   "source_urls": {
     "NASDAQ": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
     "OTHER": "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt"
   },
-  "count": 6193,
+  "count": 6191,
   "point_in_time_history": false,
   "coverage": "Current NASDAQ and other-exchange listed issues; preliminary stock filtering",
   "limitations": [
@@ -4050,13 +4050,6 @@
       "name": "Acuity Inc. Common Stock",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "AYTU",
-      "name": "Aytu BioPharma, Inc.  - Common Stock",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
     },
     {
@@ -20475,13 +20468,6 @@
       "security_classification": "PROVISIONAL"
     },
     {
-      "symbol": "IRDM",
-      "name": "Iridium Communications Inc - Common Stock",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
       "symbol": "IREN",
       "name": "IREN Limited - Ordinary Shares",
       "exchange_source": "NASDAQ",
@@ -20966,7 +20952,7 @@
     },
     {
       "symbol": "JEM",
-      "name": "707 Cayman Holdings Limited - Ordinary Shares",
+      "name": "707 Cayman Holdings Limited - Class A Ordinary Shares",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
