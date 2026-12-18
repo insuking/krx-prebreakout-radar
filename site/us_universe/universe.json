@@ -1,10 +1,10 @@
 {
-  "snapshot_utc": "2026-12-18T02:37:36.097446+00:00",
+  "snapshot_utc": "2026-12-18T16:46:03.879647+00:00",
   "source_urls": {
     "NASDAQ": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
     "OTHER": "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt"
   },
-  "count": 6191,
+  "count": 6193,
   "point_in_time_history": false,
   "coverage": "Current NASDAQ and other-exchange listed issues; preliminary stock filtering",
   "limitations": [
@@ -14497,6 +14497,13 @@
       "security_classification": "PROVISIONAL"
     },
     {
+      "symbol": "FFM",
+      "name": "Fairmount Biotech Opportunities Corp. - Class A Ordinary Shares",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
+      "security_classification": "PROVISIONAL"
+    },
+    {
       "symbol": "FFR",
       "name": "FF EAI Robotics Ecosystem Inc. - Common Stock",
       "exchange_source": "NASDAQ",
@@ -22248,6 +22255,13 @@
     {
       "symbol": "LARK",
       "name": "Landmark Bancorp Inc. - Common Stock",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
+      "security_classification": "PROVISIONAL"
+    },
+    {
+      "symbol": "LARSU",
+      "name": "Laris Growth Acquisition Corp. - Units",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
