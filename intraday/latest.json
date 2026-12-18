@@ -1,26 +1,51 @@
 {
-  "run_at_kst": "2026-12-17T14:43:03.763057+09:00",
+  "run_at_kst": "2026-12-18T14:10:25.286238+09:00",
   "market_open_window": true,
   "mode": "public_quote_observation_only",
   "message": "Public quote observations are not verified real-time trades. BUY disabled.",
   "results": [
     {
-      "code": "092790",
-      "name": "넥스틸",
+      "code": "000370",
+      "name": "한화손해보험",
       "group": "A",
-      "base_date": "2026-12-17",
-      "base_close": "8660",
-      "checked_at": "2026-12-17T14:43:03.763057+09:00",
+      "base_date": "2026-12-18",
+      "base_close": "7300",
+      "checked_at": "2026-12-18T14:10:25.286238+09:00",
       "status": "WATCH",
       "verified_gates": 0,
       "required_gates": 5,
       "errors": [
         "실시간성/거래일 확인 불가: 매수 신호 불허"
       ],
-      "public_display_price": 8740.0,
-      "quote_timestamp": "2026-12-17T14:42:22+09:00",
+      "public_display_price": 7340.0,
+      "quote_timestamp": "2026-12-18T14:10:19+09:00",
       "quote_source": "Naver mobile public endpoint (may be delayed)",
-      "price_vs_previous_close_pct": 0.92,
+      "price_vs_previous_close_pct": 0.55,
+      "gates": {
+        "quote_freshness": "UNVERIFIED",
+        "opening_support": "UNVERIFIED",
+        "vwap": "UNVERIFIED",
+        "intraday_rvol": "UNVERIFIED",
+        "investor_flow_and_relative_strength": "UNVERIFIED"
+      }
+    },
+    {
+      "code": "183300",
+      "name": "코미코",
+      "group": "A",
+      "base_date": "2026-12-18",
+      "base_close": "17390",
+      "checked_at": "2026-12-18T14:10:25.286238+09:00",
+      "status": "WATCH",
+      "verified_gates": 0,
+      "required_gates": 5,
+      "errors": [
+        "실시간성/거래일 확인 불가: 매수 신호 불허"
+      ],
+      "public_display_price": 17390.0,
+      "quote_timestamp": "2026-12-18T14:09:58+09:00",
+      "quote_source": "Naver mobile public endpoint (may be delayed)",
+      "price_vs_previous_close_pct": 0.0,
       "gates": {
         "quote_freshness": "UNVERIFIED",
         "opening_support": "UNVERIFIED",
@@ -33,19 +58,19 @@
       "code": "036540",
       "name": "SFA반도체",
       "group": "A",
-      "base_date": "2026-12-17",
-      "base_close": "9790",
-      "checked_at": "2026-12-17T14:43:03.763057+09:00",
+      "base_date": "2026-12-18",
+      "base_close": "9650",
+      "checked_at": "2026-12-18T14:10:25.286238+09:00",
       "status": "WATCH",
       "verified_gates": 0,
       "required_gates": 5,
       "errors": [
         "실시간성/거래일 확인 불가: 매수 신호 불허"
       ],
-      "public_display_price": 9760.0,
-      "quote_timestamp": "2026-12-17T14:42:24+09:00",
+      "public_display_price": 9580.0,
+      "quote_timestamp": "2026-12-18T14:10:23+09:00",
       "quote_source": "Naver mobile public endpoint (may be delayed)",
-      "price_vs_previous_close_pct": -0.31,
+      "price_vs_previous_close_pct": -0.73,
       "gates": {
         "quote_freshness": "UNVERIFIED",
         "opening_support": "UNVERIFIED",
@@ -55,22 +80,47 @@
       }
     },
     {
-      "code": "131290",
-      "name": "티에스이",
-      "group": "A",
-      "base_date": "2026-12-17",
-      "base_close": "189200",
-      "checked_at": "2026-12-17T14:43:03.763057+09:00",
+      "code": "168360",
+      "name": "펨트론",
+      "group": "B",
+      "base_date": "2026-12-18",
+      "base_close": "8620",
+      "checked_at": "2026-12-18T14:10:25.286238+09:00",
       "status": "WATCH",
       "verified_gates": 0,
       "required_gates": 5,
       "errors": [
         "실시간성/거래일 확인 불가: 매수 신호 불허"
       ],
-      "public_display_price": 187300.0,
-      "quote_timestamp": "2026-12-17T14:42:23+09:00",
+      "public_display_price": 8620.0,
+      "quote_timestamp": "2026-12-18T14:10:22+09:00",
       "quote_source": "Naver mobile public endpoint (may be delayed)",
-      "price_vs_previous_close_pct": -1.0,
+      "price_vs_previous_close_pct": 0.0,
+      "gates": {
+        "quote_freshness": "UNVERIFIED",
+        "opening_support": "UNVERIFIED",
+        "vwap": "UNVERIFIED",
+        "intraday_rvol": "UNVERIFIED",
+        "investor_flow_and_relative_strength": "UNVERIFIED"
+      }
+    },
+    {
+      "code": "468670",
+      "name": "브릴스",
+      "group": "B",
+      "base_date": "2026-12-18",
+      "base_close": "18330",
+      "checked_at": "2026-12-18T14:10:25.286238+09:00",
+      "status": "WATCH",
+      "verified_gates": 0,
+      "required_gates": 5,
+      "errors": [
+        "실시간성/거래일 확인 불가: 매수 신호 불허"
+      ],
+      "public_display_price": 18130.0,
+      "quote_timestamp": "2026-12-18T14:10:19+09:00",
+      "quote_source": "Naver mobile public endpoint (may be delayed)",
+      "price_vs_previous_close_pct": -1.09,
       "gates": {
         "quote_freshness": "UNVERIFIED",
         "opening_support": "UNVERIFIED",
@@ -83,69 +133,19 @@
       "code": "281740",
       "name": "레이크머티리얼즈",
       "group": "B",
-      "base_date": "2026-12-17",
-      "base_close": "14130",
-      "checked_at": "2026-12-17T14:43:03.763057+09:00",
+      "base_date": "2026-12-18",
+      "base_close": "13990",
+      "checked_at": "2026-12-18T14:10:25.286238+09:00",
       "status": "WATCH",
       "verified_gates": 0,
       "required_gates": 5,
       "errors": [
         "실시간성/거래일 확인 불가: 매수 신호 불허"
       ],
-      "public_display_price": 14070.0,
-      "quote_timestamp": "2026-12-17T14:43:07+09:00",
+      "public_display_price": 14020.0,
+      "quote_timestamp": "2026-12-18T14:10:21+09:00",
       "quote_source": "Naver mobile public endpoint (may be delayed)",
-      "price_vs_previous_close_pct": -0.42,
-      "gates": {
-        "quote_freshness": "UNVERIFIED",
-        "opening_support": "UNVERIFIED",
-        "vwap": "UNVERIFIED",
-        "intraday_rvol": "UNVERIFIED",
-        "investor_flow_and_relative_strength": "UNVERIFIED"
-      }
-    },
-    {
-      "code": "125210",
-      "name": "아모그린텍",
-      "group": "B",
-      "base_date": "2026-12-17",
-      "base_close": "6680",
-      "checked_at": "2026-12-17T14:43:03.763057+09:00",
-      "status": "WATCH",
-      "verified_gates": 0,
-      "required_gates": 5,
-      "errors": [
-        "실시간성/거래일 확인 불가: 매수 신호 불허"
-      ],
-      "public_display_price": 6705.0,
-      "quote_timestamp": "2026-12-17T14:42:49+09:00",
-      "quote_source": "Naver mobile public endpoint (may be delayed)",
-      "price_vs_previous_close_pct": 0.37,
-      "gates": {
-        "quote_freshness": "UNVERIFIED",
-        "opening_support": "UNVERIFIED",
-        "vwap": "UNVERIFIED",
-        "intraday_rvol": "UNVERIFIED",
-        "investor_flow_and_relative_strength": "UNVERIFIED"
-      }
-    },
-    {
-      "code": "212560",
-      "name": "네오오토",
-      "group": "B",
-      "base_date": "2026-12-17",
-      "base_close": "15030",
-      "checked_at": "2026-12-17T14:43:03.763057+09:00",
-      "status": "WATCH",
-      "verified_gates": 0,
-      "required_gates": 5,
-      "errors": [
-        "실시간성/거래일 확인 불가: 매수 신호 불허"
-      ],
-      "public_display_price": 14730.0,
-      "quote_timestamp": "2026-12-17T14:43:09+09:00",
-      "quote_source": "Naver mobile public endpoint (may be delayed)",
-      "price_vs_previous_close_pct": -2.0,
+      "price_vs_previous_close_pct": 0.21,
       "gates": {
         "quote_freshness": "UNVERIFIED",
         "opening_support": "UNVERIFIED",
