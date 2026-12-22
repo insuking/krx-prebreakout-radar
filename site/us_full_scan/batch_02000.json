@@ -1,44 +1,24 @@
 {
-  "generated_utc": "2026-12-10T11:27:36.389446+00:00",
-  "universe_snapshot_utc": "2026-12-10T11:27:22.306778+00:00",
+  "generated_utc": "2026-12-22T04:04:55.261534+00:00",
+  "universe_snapshot_utc": "2026-12-22T04:04:36.749379+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6201,
+  "universe_count": 6189,
   "batch_offset": 2000,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-12-09",
+  "last_completed_session_estimate": "2026-12-21",
   "candidates": [],
   "failures": [
     {
-      "symbol": "FACT",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "FACTU",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "FAF",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "FAMI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "FANG",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "FAST",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "FATE",
@@ -82,6 +62,10 @@
     },
     {
       "symbol": "FBLG",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "FBLL",
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
@@ -293,6 +277,10 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
+      "symbol": "FFM",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
       "symbol": "FFR",
       "error": "SOURCE_DENIED_SKIPPED"
     },
@@ -405,15 +393,27 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "FABC",
+      "symbol": "FISI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "FISK",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "FISN",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "FAMI",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "FAC",
+      "symbol": "FANG",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "FA",
+      "symbol": "FAF",
       "error": "SOURCE_DENIED_BODY"
     }
   ],

@@ -1,56 +1,24 @@
 {
-  "generated_utc": "2026-12-10T11:27:38.364263+00:00",
-  "universe_snapshot_utc": "2026-12-10T11:27:22.306778+00:00",
+  "generated_utc": "2026-12-22T04:04:57.104571+00:00",
+  "universe_snapshot_utc": "2026-12-22T04:04:36.749379+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6201,
+  "universe_count": 6189,
   "batch_offset": 4400,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-12-09",
+  "last_completed_session_estimate": "2026-12-21",
   "candidates": [],
   "failures": [
     {
-      "symbol": "PLCIU",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "PLMK",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PLMKU",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PLMR",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PLNT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PLOW",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PLPC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "PLRX",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PLRZ",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "PLSE",
@@ -405,15 +373,47 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "PLG",
+      "symbol": "PRHI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PRHIZ",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PRI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PRIM",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PRK",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PRKS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PRLB",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PRLD",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PLRZ",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "PLGO",
+      "symbol": "PLPC",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "PLD",
+      "symbol": "PLOW",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
@@ -424,5 +424,5 @@
     "US market holiday handling is approximate; stale bars are rejected",
     "Do not trade based solely on this screen"
   ]
-} ]
+}} ]
 }

@@ -1,32 +1,24 @@
 {
-  "generated_utc": "2026-12-10T11:27:37.049779+00:00",
-  "universe_snapshot_utc": "2026-12-10T11:27:22.306778+00:00",
+  "generated_utc": "2026-12-22T04:04:55.899776+00:00",
+  "universe_snapshot_utc": "2026-12-22T04:04:36.749379+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6201,
+  "universe_count": 6189,
   "batch_offset": 2800,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-12-09",
+  "last_completed_session_estimate": "2026-12-21",
   "candidates": [],
   "failures": [
     {
-      "symbol": "IGC",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "IGD",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "IGI",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "IGIC",
@@ -369,10 +361,6 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "INV",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "INVA",
       "error": "SOURCE_DENIED_SKIPPED"
     },
@@ -405,7 +393,19 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "IGAC",
+      "symbol": "IOR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "IOSP",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "IOT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "IGC",
       "error": "SOURCE_DENIED_BODY"
     },
     {
@@ -413,7 +413,7 @@
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "IGA",
+      "symbol": "IGD",
       "error": "SOURCE_DENIED_BODY"
     }
   ],

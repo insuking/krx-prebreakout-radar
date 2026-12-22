@@ -1,68 +1,24 @@
 {
-  "generated_utc": "2026-12-10T11:27:39.731355+00:00",
-  "universe_snapshot_utc": "2026-12-10T11:27:22.306778+00:00",
+  "generated_utc": "2026-12-22T04:04:58.243049+00:00",
+  "universe_snapshot_utc": "2026-12-22T04:04:36.749379+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6201,
+  "universe_count": 6189,
   "batch_offset": 6000,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-12-09",
+  "last_completed_session_estimate": "2026-12-21",
   "candidates": [],
   "failures": [
     {
-      "symbol": "WM",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "WMG",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "WMK",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "WMS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "WMT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "WNC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "WNEB",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "WNW",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "WOK",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "WOLF",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "WOOF",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "WOR",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "WORX",
@@ -405,15 +361,59 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "WLY",
+      "symbol": "XNCR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "XNDU",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "XOM",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "XOS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "XP",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "XPEL",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "XPER",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "XPL",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "XPO",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "XPOF",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "XPRO",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "WOLF",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "WMB",
+      "symbol": "WOR",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "WLYB",
+      "symbol": "WOOF",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
