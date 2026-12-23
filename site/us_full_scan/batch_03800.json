@@ -1,44 +1,24 @@
 {
-  "generated_utc": "2026-12-12T12:25:36.491861+00:00",
-  "universe_snapshot_utc": "2026-12-12T12:25:21.016546+00:00",
+  "generated_utc": "2026-12-23T03:32:12.237373+00:00",
+  "universe_snapshot_utc": "2026-12-23T03:31:51.347857+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6196,
+  "universe_count": 6188,
   "batch_offset": 3800,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-12-11",
+  "last_completed_session_estimate": "2026-12-22",
   "candidates": [],
   "failures": [
     {
-      "symbol": "NEOV",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "NEPH",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NERV",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NESR",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "NET",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "NEU",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "NEUP",
@@ -405,15 +385,35 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "NEO",
+      "symbol": "NORD",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NOV",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NOVT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NOVTU",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NOW",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "NERV",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "NEON",
+      "symbol": "NESR",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "NEOG",
+      "symbol": "NET",
       "error": "SOURCE_DENIED_BODY"
     }
   ],

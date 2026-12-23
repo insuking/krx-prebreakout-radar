@@ -1,96 +1,24 @@
 {
-  "generated_utc": "2026-12-12T12:25:34.677480+00:00",
-  "universe_snapshot_utc": "2026-12-12T12:25:21.016546+00:00",
+  "generated_utc": "2026-12-23T03:32:10.238623+00:00",
+  "universe_snapshot_utc": "2026-12-23T03:31:51.347857+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6196,
+  "universe_count": 6188,
   "batch_offset": 1400,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-12-03",
+  "last_completed_session_estimate": "2026-12-22",
   "candidates": [],
   "failures": [
     {
-      "symbol": "CRM",
+      "symbol": "CRVL",
       "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "CRNC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CRNT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CRON",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CROX",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CRS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CRSP",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CRSR",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CRT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CRTO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CRUS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CRVL",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CRS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CRSP",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CRSR",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CRT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CRTO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CRUS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CRVL",
-      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "CRVO",
@@ -154,10 +82,6 @@
     },
     {
       "symbol": "CSR",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CSTE",
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
@@ -405,27 +329,102 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "CRI",
+      "symbol": "CVS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CVSA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CVU",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CVV",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CVX",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CW",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CWBC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CWCO",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CWD",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CWEN",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CWH",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CWK",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CWST",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CWT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CX",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CXAI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CXDO",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CXII",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CXIIU",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CRTO",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "CRH",
+      "symbol": "CRT",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "CRGY",
+      "symbol": "CRUS",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
   "warnings": [
-    "Culistings only; not point-in-time delisted universe",
+    "Current listings only; not point-in-time delisted universe",
     "Stooq data license, completeness and adjustment basis not independently validated",
     "Heuristic scores are NOT calibrated probabilities",
     "US market holiday handling is approximate; stale bars are rejected",
     "Do not trade based solely on this screen"
   ]
-}
-  ]
+}  ]
 }ries exceeded with url: /q/d/l/?s="
     },
     {

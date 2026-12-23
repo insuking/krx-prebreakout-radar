@@ -1,24 +1,32 @@
 {
-  "generated_utc": "2026-12-12T12:25:34.064126+00:00",
-  "universe_snapshot_utc": "2026-12-12T12:25:21.016546+00:00",
+  "generated_utc": "2026-12-23T03:32:09.619885+00:00",
+  "universe_snapshot_utc": "2026-12-23T03:31:51.347857+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6196,
+  "universe_count": 6188,
   "batch_offset": 600,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-12-11",
+  "last_completed_session_estimate": "2026-12-22",
   "candidates": [],
   "failures": [
     {
-      "symbol": "BANF",
+      "symbol": "BANC",
       "error": "SOURCE_DENIED_BODY"
+    },
+    {
+      "symbol": "BANF",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "BANFP",
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "BANL",
@@ -397,23 +405,15 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "BFH",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "BFLY",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "BANFP",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
       "symbol": "BAND",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "BANC",
+      "symbol": "BAM",
+      "error": "SOURCE_DENIED_BODY"
+    },
+    {
+      "symbol": "BALY",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
