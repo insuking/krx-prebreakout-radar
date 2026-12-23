@@ -1,7 +1,7 @@
 {
-  "window_start": "2026-11-22",
-  "window_end": "2026-12-22",
-  "generated_at_ny": "2026-12-22T13:06:43.610733-05:00",
+  "window_start": "2026-11-23",
+  "window_end": "2026-12-23",
+  "generated_at_ny": "2026-12-23T13:03:06.083303-05:00",
   "status": "NOT_VERIFIED",
   "verified_recommendations": [],
   "scope": "KIS pilot only; NOT full US market",
@@ -14,10 +14,10 @@
         "DELISTED_HISTORY_NOT_VERIFIED",
         "WALK_FORWARD_MODEL_NOT_VERIFIED"
       ],
-      "completed_bars": 20,
-      "latest_completed_bar": "2026-12-21",
-      "latest_close_usd": 342.01,
-      "return_in_window_pct": -2.025
+      "completed_bars": 21,
+      "latest_completed_bar": "2026-12-22",
+      "latest_close_usd": 341.54,
+      "return_in_window_pct": -2.16
     },
     {
       "symbol": "MSFT",
@@ -27,10 +27,10 @@
         "DELISTED_HISTORY_NOT_VERIFIED",
         "WALK_FORWARD_MODEL_NOT_VERIFIED"
       ],
-      "completed_bars": 20,
-      "latest_completed_bar": "2026-12-21",
-      "latest_close_usd": 458.76,
-      "return_in_window_pct": -6.851
+      "completed_bars": 21,
+      "latest_completed_bar": "2026-12-22",
+      "latest_close_usd": 458.91,
+      "return_in_window_pct": -6.82
     },
     {
       "symbol": "NVDA",
@@ -40,10 +40,10 @@
         "DELISTED_HISTORY_NOT_VERIFIED",
         "WALK_FORWARD_MODEL_NOT_VERIFIED"
       ],
-      "completed_bars": 20,
-      "latest_completed_bar": "2026-12-21",
-      "latest_close_usd": 141.44,
-      "return_in_window_pct": -14.168
+      "completed_bars": 21,
+      "latest_completed_bar": "2026-12-22",
+      "latest_close_usd": 134.93,
+      "return_in_window_pct": -18.118
     },
     {
       "symbol": "AMZN",
@@ -53,10 +53,10 @@
         "DELISTED_HISTORY_NOT_VERIFIED",
         "WALK_FORWARD_MODEL_NOT_VERIFIED"
       ],
-      "completed_bars": 20,
-      "latest_completed_bar": "2026-12-21",
-      "latest_close_usd": 269.62,
-      "return_in_window_pct": 5.572
+      "completed_bars": 21,
+      "latest_completed_bar": "2026-12-22",
+      "latest_close_usd": 272.83,
+      "return_in_window_pct": 6.829
     },
     {
       "symbol": "GOOGL",
@@ -66,10 +66,10 @@
         "DELISTED_HISTORY_NOT_VERIFIED",
         "WALK_FORWARD_MODEL_NOT_VERIFIED"
       ],
-      "completed_bars": 20,
-      "latest_completed_bar": "2026-12-21",
-      "latest_close_usd": 290.16,
-      "return_in_window_pct": 2.937
+      "completed_bars": 21,
+      "latest_completed_bar": "2026-12-22",
+      "latest_close_usd": 289.92,
+      "return_in_window_pct": 2.851
     },
     {
       "symbol": "META",
@@ -79,10 +79,10 @@
         "DELISTED_HISTORY_NOT_VERIFIED",
         "WALK_FORWARD_MODEL_NOT_VERIFIED"
       ],
-      "completed_bars": 20,
-      "latest_completed_bar": "2026-12-21",
-      "latest_close_usd": 722.49,
-      "return_in_window_pct": 20.991
+      "completed_bars": 21,
+      "latest_completed_bar": "2026-12-22",
+      "latest_close_usd": 732.04,
+      "return_in_window_pct": 22.59
     },
     {
       "symbol": "TSLA",
@@ -92,10 +92,10 @@
         "DELISTED_HISTORY_NOT_VERIFIED",
         "WALK_FORWARD_MODEL_NOT_VERIFIED"
       ],
-      "completed_bars": 20,
-      "latest_completed_bar": "2026-12-21",
-      "latest_close_usd": 391.54,
-      "return_in_window_pct": 1.577
+      "completed_bars": 21,
+      "latest_completed_bar": "2026-12-22",
+      "latest_close_usd": 392.16,
+      "return_in_window_pct": 1.738
     },
     {
       "symbol": "AMD",
@@ -105,10 +105,10 @@
         "DELISTED_HISTORY_NOT_VERIFIED",
         "WALK_FORWARD_MODEL_NOT_VERIFIED"
       ],
-      "completed_bars": 20,
-      "latest_completed_bar": "2026-12-21",
-      "latest_close_usd": 504.94,
-      "return_in_window_pct": 11.353
+      "completed_bars": 21,
+      "latest_completed_bar": "2026-12-22",
+      "latest_close_usd": 475.64,
+      "return_in_window_pct": 4.891
     },
     {
       "symbol": "AVGO",
@@ -118,10 +118,10 @@
         "DELISTED_HISTORY_NOT_VERIFIED",
         "WALK_FORWARD_MODEL_NOT_VERIFIED"
       ],
-      "completed_bars": 20,
-      "latest_completed_bar": "2026-12-21",
-      "latest_close_usd": 399.79,
-      "return_in_window_pct": 27.74
+      "completed_bars": 21,
+      "latest_completed_bar": "2026-12-22",
+      "latest_close_usd": 388.94,
+      "return_in_window_pct": 24.273
     },
     {
       "symbol": "PLTR",
@@ -131,10 +131,10 @@
         "DELISTED_HISTORY_NOT_VERIFIED",
         "WALK_FORWARD_MODEL_NOT_VERIFIED"
       ],
-      "completed_bars": 20,
-      "latest_completed_bar": "2026-12-21",
-      "latest_close_usd": 207.04,
-      "return_in_window_pct": 29.92
+      "completed_bars": 21,
+      "latest_completed_bar": "2026-12-22",
+      "latest_close_usd": 205.75,
+      "return_in_window_pct": 29.11
     },
     {
       "symbol": "NFLX",
@@ -144,10 +144,10 @@
         "DELISTED_HISTORY_NOT_VERIFIED",
         "WALK_FORWARD_MODEL_NOT_VERIFIED"
       ],
-      "completed_bars": 20,
-      "latest_completed_bar": "2026-12-21",
-      "latest_close_usd": 63.07,
-      "return_in_window_pct": 8.554
+      "completed_bars": 21,
+      "latest_completed_bar": "2026-12-22",
+      "latest_close_usd": 63.2,
+      "return_in_window_pct": 8.778
     },
     {
       "symbol": "COST",
@@ -157,10 +157,10 @@
         "DELISTED_HISTORY_NOT_VERIFIED",
         "WALK_FORWARD_MODEL_NOT_VERIFIED"
       ],
-      "completed_bars": 20,
-      "latest_completed_bar": "2026-12-21",
-      "latest_close_usd": 1030.56,
-      "return_in_window_pct": -3.497
+      "completed_bars": 21,
+      "latest_completed_bar": "2026-12-22",
+      "latest_close_usd": 1047.7,
+      "return_in_window_pct": -1.892
     },
     {
       "symbol": "AMAT",
@@ -170,10 +170,10 @@
         "DELISTED_HISTORY_NOT_VERIFIED",
         "WALK_FORWARD_MODEL_NOT_VERIFIED"
       ],
-      "completed_bars": 20,
-      "latest_completed_bar": "2026-12-21",
-      "latest_close_usd": 317.75,
-      "return_in_window_pct": -8.395
+      "completed_bars": 21,
+      "latest_completed_bar": "2026-12-22",
+      "latest_close_usd": 299.945,
+      "return_in_window_pct": -13.528
     },
     {
       "symbol": "MU",
@@ -183,10 +183,10 @@
         "DELISTED_HISTORY_NOT_VERIFIED",
         "WALK_FORWARD_MODEL_NOT_VERIFIED"
       ],
-      "completed_bars": 20,
-      "latest_completed_bar": "2026-12-21",
-      "latest_close_usd": 800.0,
-      "return_in_window_pct": 13.042
+      "completed_bars": 21,
+      "latest_completed_bar": "2026-12-22",
+      "latest_close_usd": 773.915,
+      "return_in_window_pct": 9.356
     },
     {
       "symbol": "QCOM",
@@ -196,10 +196,10 @@
         "DELISTED_HISTORY_NOT_VERIFIED",
         "WALK_FORWARD_MODEL_NOT_VERIFIED"
       ],
-      "completed_bars": 20,
-      "latest_completed_bar": "2026-12-21",
-      "latest_close_usd": 165.15,
-      "return_in_window_pct": 0.415
+      "completed_bars": 21,
+      "latest_completed_bar": "2026-12-22",
+      "latest_close_usd": 161.79,
+      "return_in_window_pct": -1.628
     },
     {
       "symbol": "JPM",
@@ -209,10 +209,10 @@
         "DELISTED_HISTORY_NOT_VERIFIED",
         "WALK_FORWARD_MODEL_NOT_VERIFIED"
       ],
-      "completed_bars": 20,
-      "latest_completed_bar": "2026-12-21",
-      "latest_close_usd": 305.93,
-      "return_in_window_pct": -3.388
+      "completed_bars": 21,
+      "latest_completed_bar": "2026-12-22",
+      "latest_close_usd": 307.5,
+      "return_in_window_pct": -2.893
     },
     {
       "symbol": "V",
@@ -222,10 +222,10 @@
         "DELISTED_HISTORY_NOT_VERIFIED",
         "WALK_FORWARD_MODEL_NOT_VERIFIED"
       ],
-      "completed_bars": 20,
-      "latest_completed_bar": "2026-12-21",
-      "latest_close_usd": 432.7,
-      "return_in_window_pct": 5.691
+      "completed_bars": 21,
+      "latest_completed_bar": "2026-12-22",
+      "latest_close_usd": 438.72,
+      "return_in_window_pct": 7.162
     },
     {
       "symbol": "MA",
@@ -235,10 +235,10 @@
         "DELISTED_HISTORY_NOT_VERIFIED",
         "WALK_FORWARD_MODEL_NOT_VERIFIED"
       ],
-      "completed_bars": 20,
-      "latest_completed_bar": "2026-12-21",
-      "latest_close_usd": 658.99,
-      "return_in_window_pct": 3.7
+      "completed_bars": 21,
+      "latest_completed_bar": "2026-12-22",
+      "latest_close_usd": 669.88,
+      "return_in_window_pct": 5.413
     },
     {
       "symbol": "UNH",
@@ -248,10 +248,10 @@
         "DELISTED_HISTORY_NOT_VERIFIED",
         "WALK_FORWARD_MODEL_NOT_VERIFIED"
       ],
-      "completed_bars": 20,
-      "latest_completed_bar": "2026-12-21",
-      "latest_close_usd": 348.73,
-      "return_in_window_pct": 4.433
+      "completed_bars": 21,
+      "latest_completed_bar": "2026-12-22",
+      "latest_close_usd": 344.11,
+      "return_in_window_pct": 3.049
     },
     {
       "symbol": "XOM",
@@ -261,10 +261,10 @@
         "DELISTED_HISTORY_NOT_VERIFIED",
         "WALK_FORWARD_MODEL_NOT_VERIFIED"
       ],
-      "completed_bars": 20,
-      "latest_completed_bar": "2026-12-21",
-      "latest_close_usd": 155.9,
-      "return_in_window_pct": -0.637
+      "completed_bars": 21,
+      "latest_completed_bar": "2026-12-22",
+      "latest_close_usd": 158.67,
+      "return_in_window_pct": 1.128
     },
     {
       "symbol": "GE",
@@ -274,10 +274,10 @@
         "DELISTED_HISTORY_NOT_VERIFIED",
         "WALK_FORWARD_MODEL_NOT_VERIFIED"
       ],
-      "completed_bars": 20,
-      "latest_completed_bar": "2026-12-21",
-      "latest_close_usd": 349.22,
-      "return_in_window_pct": 8.703
+      "completed_bars": 21,
+      "latest_completed_bar": "2026-12-22",
+      "latest_close_usd": 347.91,
+      "return_in_window_pct": 8.295
     },
     {
       "symbol": "CAT",
@@ -287,10 +287,10 @@
         "DELISTED_HISTORY_NOT_VERIFIED",
         "WALK_FORWARD_MODEL_NOT_VERIFIED"
       ],
-      "completed_bars": 20,
-      "latest_completed_bar": "2026-12-21",
-      "latest_close_usd": 581.44,
-      "return_in_window_pct": 6.288
+      "completed_bars": 21,
+      "latest_completed_bar": "2026-12-22",
+      "latest_close_usd": 574.32,
+      "return_in_window_pct": 4.987
     },
     {
       "symbol": "LLY",
@@ -300,10 +300,10 @@
         "DELISTED_HISTORY_NOT_VERIFIED",
         "WALK_FORWARD_MODEL_NOT_VERIFIED"
       ],
-      "completed_bars": 20,
-      "latest_completed_bar": "2026-12-21",
-      "latest_close_usd": 1314.47,
-      "return_in_window_pct": -3.674
+      "completed_bars": 21,
+      "latest_completed_bar": "2026-12-22",
+      "latest_close_usd": 1321.72,
+      "return_in_window_pct": -3.142
     }
   ],
   "issues": [],
