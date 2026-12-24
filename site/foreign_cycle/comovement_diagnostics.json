@@ -1,0 +1,143 @@
+{
+  "method": "daily rolling co-movement, not evidence of collusion",
+  "warnings": [
+    "Foreign and institutional net buys may reflect common macro news, benchmarks or index rebalancing.",
+    "Daily aggregated data cannot identify beneficial owners, order intent or non-public communications.",
+    "KRX '연기금 등' cannot be attributed solely to the National Pension Service.",
+    "All signals are exploratory, not trading instructions."
+  ],
+  "stocks": [
+    {
+      "code": "000270",
+      "asof": "2026-12-24",
+      "observations": 291,
+      "last_60d_joint_buy_days": 5,
+      "last_60d_joint_sell_days": 7,
+      "last_60d_opposite_direction_days": 27,
+      "last_60d_same_day_flow_correlation": -0.5203,
+      "last_60d_foreign_to_institution_1d_lag_corr": 0.0445,
+      "last_60d_institution_to_foreign_1d_lag_corr": -0.374,
+      "last_60d_foreign_flow_to_same_day_return_corr": 0.4171,
+      "interpretation": "OBSERVATIONAL_ONLY_NO_COORDINATION_INFERENCE"
+    },
+    {
+      "code": "000660",
+      "asof": "2026-12-24",
+      "observations": 291,
+      "last_60d_joint_buy_days": 4,
+      "last_60d_joint_sell_days": 23,
+      "last_60d_opposite_direction_days": 29,
+      "last_60d_same_day_flow_correlation": -0.4913,
+      "last_60d_foreign_to_institution_1d_lag_corr": -0.2898,
+      "last_60d_institution_to_foreign_1d_lag_corr": -0.1619,
+      "last_60d_foreign_flow_to_same_day_return_corr": 0.6526,
+      "interpretation": "OBSERVATIONAL_ONLY_NO_COORDINATION_INFERENCE"
+    },
+    {
+      "code": "005380",
+      "asof": "2026-12-24",
+      "observations": 291,
+      "last_60d_joint_buy_days": 14,
+      "last_60d_joint_sell_days": 12,
+      "last_60d_opposite_direction_days": 29,
+      "last_60d_same_day_flow_correlation": 0.0323,
+      "last_60d_foreign_to_institution_1d_lag_corr": 0.1886,
+      "last_60d_institution_to_foreign_1d_lag_corr": -0.066,
+      "last_60d_foreign_flow_to_same_day_return_corr": 0.6514,
+      "interpretation": "OBSERVATIONAL_ONLY_NO_COORDINATION_INFERENCE"
+    },
+    {
+      "code": "005930",
+      "asof": "2026-12-24",
+      "observations": 291,
+      "last_60d_joint_buy_days": 11,
+      "last_60d_joint_sell_days": 16,
+      "last_60d_opposite_direction_days": 28,
+      "last_60d_same_day_flow_correlation": -0.1294,
+      "last_60d_foreign_to_institution_1d_lag_corr": -0.0929,
+      "last_60d_institution_to_foreign_1d_lag_corr": 0.0322,
+      "last_60d_foreign_flow_to_same_day_return_corr": 0.6775,
+      "interpretation": "OBSERVATIONAL_ONLY_NO_COORDINATION_INFERENCE"
+    },
+    {
+      "code": "012450",
+      "asof": "2026-12-24",
+      "observations": 291,
+      "last_60d_joint_buy_days": 9,
+      "last_60d_joint_sell_days": 9,
+      "last_60d_opposite_direction_days": 36,
+      "last_60d_same_day_flow_correlation": -0.298,
+      "last_60d_foreign_to_institution_1d_lag_corr": 0.3382,
+      "last_60d_institution_to_foreign_1d_lag_corr": -0.0954,
+      "last_60d_foreign_flow_to_same_day_return_corr": 0.1454,
+      "interpretation": "OBSERVATIONAL_ONLY_NO_COORDINATION_INFERENCE"
+    },
+    {
+      "code": "035420",
+      "asof": "2026-12-24",
+      "observations": 291,
+      "last_60d_joint_buy_days": 19,
+      "last_60d_joint_sell_days": 20,
+      "last_60d_opposite_direction_days": 33,
+      "last_60d_same_day_flow_correlation": 0.4683,
+      "last_60d_foreign_to_institution_1d_lag_corr": 0.4984,
+      "last_60d_institution_to_foreign_1d_lag_corr": 0.1928,
+      "last_60d_foreign_flow_to_same_day_return_corr": 0.6415,
+      "interpretation": "OBSERVATIONAL_ONLY_NO_COORDINATION_INFERENCE"
+    },
+    {
+      "code": "055550",
+      "asof": "2026-12-24",
+      "observations": 291,
+      "last_60d_joint_buy_days": 6,
+      "last_60d_joint_sell_days": 5,
+      "last_60d_opposite_direction_days": 29,
+      "last_60d_same_day_flow_correlation": -0.9095,
+      "last_60d_foreign_to_institution_1d_lag_corr": -0.431,
+      "last_60d_institution_to_foreign_1d_lag_corr": -0.562,
+      "last_60d_foreign_flow_to_same_day_return_corr": 0.4588,
+      "interpretation": "OBSERVATIONAL_ONLY_NO_COORDINATION_INFERENCE"
+    },
+    {
+      "code": "068270",
+      "asof": "2026-12-24",
+      "observations": 291,
+      "last_60d_joint_buy_days": 15,
+      "last_60d_joint_sell_days": 3,
+      "last_60d_opposite_direction_days": 23,
+      "last_60d_same_day_flow_correlation": -0.2486,
+      "last_60d_foreign_to_institution_1d_lag_corr": -0.2202,
+      "last_60d_institution_to_foreign_1d_lag_corr": -0.4609,
+      "last_60d_foreign_flow_to_same_day_return_corr": 0.3661,
+      "interpretation": "OBSERVATIONAL_ONLY_NO_COORDINATION_INFERENCE"
+    },
+    {
+      "code": "105560",
+      "asof": "2026-12-24",
+      "observations": 291,
+      "last_60d_joint_buy_days": 6,
+      "last_60d_joint_sell_days": 7,
+      "last_60d_opposite_direction_days": 28,
+      "last_60d_same_day_flow_correlation": -0.8918,
+      "last_60d_foreign_to_institution_1d_lag_corr": -0.3407,
+      "last_60d_institution_to_foreign_1d_lag_corr": -0.3308,
+      "last_60d_foreign_flow_to_same_day_return_corr": 0.3982,
+      "interpretation": "OBSERVATIONAL_ONLY_NO_COORDINATION_INFERENCE"
+    },
+    {
+      "code": "373220",
+      "asof": "2026-12-24",
+      "observations": 291,
+      "last_60d_joint_buy_days": 9,
+      "last_60d_joint_sell_days": 3,
+      "last_60d_opposite_direction_days": 29,
+      "last_60d_same_day_flow_correlation": -0.3211,
+      "last_60d_foreign_to_institution_1d_lag_corr": -0.083,
+      "last_60d_institution_to_foreign_1d_lag_corr": -0.0578,
+      "last_60d_foreign_flow_to_same_day_return_corr": -0.3266,
+      "interpretation": "OBSERVATIONAL_ONLY_NO_COORDINATION_INFERENCE"
+    }
+  ],
+  "errors": [],
+  "status": "OK"
+}
