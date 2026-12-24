@@ -1,92 +1,32 @@
 {
-  "generated_utc": "2026-12-02T18:25:07.991241+00:00",
-  "universe_snapshot_utc": "2026-12-02T18:24:50.576634+00:00",
+  "generated_utc": "2026-12-24T03:37:00.181590+00:00",
+  "universe_snapshot_utc": "2026-12-24T03:36:42.348104+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6210,
+  "universe_count": 6184,
   "batch_offset": 2400,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-12-01",
+  "last_completed_session_estimate": "2026-12-23",
   "candidates": [],
   "failures": [
     {
-      "symbol": "GLND",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "GLOB",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "GLOO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "GLOP$A",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "GLOP$B",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "GLOP$C",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "GLP",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "GLPI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "GLQ",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "GLRE",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "GLSI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "GLU",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "GLU$A",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "UNSUPPORTED_SYMBOL_FORMAT"
     },
     {
       "symbol": "GLU$B",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "GLUE",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "UNSUPPORTED_SYMBOL_FORMAT"
     },
     {
       "symbol": "GLV",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "GLW",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "GLXG",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "GLXY",
@@ -273,10 +213,6 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "GPMT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "GPN",
       "error": "SOURCE_DENIED_SKIPPED"
     },
@@ -405,15 +341,79 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "GLO",
+      "symbol": "GS$D",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "GSAT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "GSBC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "GSBD",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "GSHD",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "GSHR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "GSHRU",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "GSIT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "GSIW",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "GSL",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "GSL$B",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "GSM",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "GSRF",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "GSRFU",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "GSRV",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "GSRVU",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "GLW",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "GLNG",
+      "symbol": "GLXG",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "GLIBK",
+      "symbol": "GLUE",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
@@ -425,7 +425,5 @@
     "Do not trade based solely on this screen"
   ]
 }
-  ]
-}"
   ]
 }

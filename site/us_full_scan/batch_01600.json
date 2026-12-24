@@ -1,100 +1,24 @@
 {
-  "generated_utc": "2026-12-02T18:25:07.400086+00:00",
-  "universe_snapshot_utc": "2026-12-02T18:24:50.576634+00:00",
+  "generated_utc": "2026-12-24T03:36:59.642747+00:00",
+  "universe_snapshot_utc": "2026-12-24T03:36:42.348104+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6210,
+  "universe_count": 6184,
   "batch_offset": 1600,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-12-01",
+  "last_completed_session_estimate": "2026-12-23",
   "candidates": [],
   "failures": [
     {
-      "symbol": "DHCNI",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "DHR",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "DHT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "DHX",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "DHY",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "DIBS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "DIN",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "DINO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "DIOD",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "DIS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "DIT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "DJCO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "DJT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "DK",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "DKI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "DKL",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "DKNG",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "DKS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "DLB",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "DLHC",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "DLNG",
@@ -321,10 +245,6 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "DRMA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "DRS",
       "error": "SOURCE_DENIED_SKIPPED"
     },
@@ -405,15 +325,95 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "DHI",
+      "symbol": "DTE",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "DTF",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "DTG",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "DTI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "DTIL",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "DTK",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "DTM",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "DTSQ",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "DTSQR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "DTSQU",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "DTSS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "DTST",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "DTW",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "DUK",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "DUKB",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "DUKR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "DUKU",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "DUO",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "DUOL",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "DUOT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "DKS",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "DHF",
+      "symbol": "DLB",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "DHCNL",
+      "symbol": "DKNG",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
@@ -424,4 +424,4 @@
     "US market holiday handling is approximate; stale bars are rejected",
     "Do not trade based solely on this screen"
   ]
-}}
+}

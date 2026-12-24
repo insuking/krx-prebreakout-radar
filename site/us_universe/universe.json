@@ -1,10 +1,10 @@
 {
-  "snapshot_utc": "2026-12-23T17:53:47.160342+00:00",
+  "snapshot_utc": "2026-12-24T03:36:42.348104+00:00",
   "source_urls": {
     "NASDAQ": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
     "OTHER": "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt"
   },
-  "count": 6188,
+  "count": 6184,
   "point_in_time_history": false,
   "coverage": "Current NASDAQ and other-exchange listed issues; preliminary stock filtering",
   "limitations": [
@@ -1415,7 +1415,7 @@
     },
     {
       "symbol": "AIN",
-      "name": "Albany International Corporation Common Stock",
+      "name": "Albany Innovative Materials, Inc. Class A Common Stock",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
       "security_classification": "PROVISIONAL"
@@ -4522,20 +4522,6 @@
       "security_classification": "PROVISIONAL"
     },
     {
-      "symbol": "BCCQ",
-      "name": "Bleichroeder Acquisition Corp. III - Class A Ordinary Shares",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "BCCQU",
-      "name": "Bleichroeder Acquisition Corp. III - Units",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
       "symbol": "BCDA",
       "name": "BioCardia, Inc. - Common Stock",
       "exchange_source": "NASDAQ",
@@ -4824,21 +4810,14 @@
     },
     {
       "symbol": "BEP",
-      "name": "Brookfield Renewable Partners L.P. Limited Partnership Units",
+      "name": "Brookfield Renewable Partners Inc. Class A Subordinate Voting Shares",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
       "security_classification": "PROVISIONAL"
     },
     {
-      "symbol": "BEP$A",
+      "symbol": "BEPF$A",
       "name": "Brookfield Renewable Partners L.P. 5.25% Class A Preferred Limited Partnership Units, Series 17",
-      "exchange_source": "OTHER",
-      "listing_exchange": "N",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "BEPC",
-      "name": "Brookfield Renewable Corporation Brookfield Renewable Corporation Class A Subordinate Voting Shares",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
       "security_classification": "PROVISIONAL"
@@ -6062,13 +6041,6 @@
       "security_classification": "PROVISIONAL"
     },
     {
-      "symbol": "BRAG",
-      "name": "Bragg Gaming Group Inc. - Common Shares",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
       "symbol": "BRAI",
       "name": "Braiin Limited - Common Stock",
       "exchange_source": "NASDAQ",
@@ -6871,13 +6843,6 @@
       "name": "Cabaletta Bio, Inc. - Common Stock",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "CABO",
-      "name": "Cable One, Inc. Common Stock",
-      "exchange_source": "OTHER",
-      "listing_exchange": "N",
       "security_classification": "PROVISIONAL"
     },
     {
@@ -20419,6 +20384,20 @@
       "security_classification": "PROVISIONAL"
     },
     {
+      "symbol": "IPXX",
+      "name": "Inflection Point Mach X Bleichroeder Corp - Class A Ordinary Shares",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
+      "security_classification": "PROVISIONAL"
+    },
+    {
+      "symbol": "IPXXU",
+      "name": "Inflection Point Mach X Bleichroeder Corp - Units",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
+      "security_classification": "PROVISIONAL"
+    },
+    {
       "symbol": "IQI",
       "name": "Invesco Quality Municipal Income Trust Common Stock",
       "exchange_source": "OTHER",
@@ -23466,13 +23445,6 @@
     {
       "symbol": "LVS",
       "name": "Las Vegas Sands Corp. Common Stock",
-      "exchange_source": "OTHER",
-      "listing_exchange": "N",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "LVWR",
-      "name": "LiveWire Group, Inc. Common Stock",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
       "security_classification": "PROVISIONAL"
@@ -28245,6 +28217,13 @@
       "security_classification": "PROVISIONAL"
     },
     {
+      "symbol": "OAKH",
+      "name": "Oak Hill Bio Inc. - Common Stock",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
+      "security_classification": "PROVISIONAL"
+    },
+    {
       "symbol": "OBA",
       "name": "Oxley Bridge Acquisition Limited - Class A Ordinary Shares",
       "exchange_source": "NASDAQ",
@@ -32400,13 +32379,6 @@
       "name": "Rithm Acquisition Corp. Class A Ordinary Shares",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "RACC",
-      "name": "Research Alliance Corporation III - Class A Ordinary Shares",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
     },
     {

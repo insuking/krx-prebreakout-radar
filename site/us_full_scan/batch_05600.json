@@ -1,124 +1,24 @@
 {
-  "generated_utc": "2026-12-02T18:25:10.240442+00:00",
-  "universe_snapshot_utc": "2026-12-02T18:24:50.576634+00:00",
+  "generated_utc": "2026-12-24T03:37:02.551877+00:00",
+  "universe_snapshot_utc": "2026-12-24T03:36:42.348104+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6210,
+  "universe_count": 6184,
   "batch_offset": 5600,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-12-01",
+  "last_completed_session_estimate": "2026-12-23",
   "candidates": [],
   "failures": [
     {
-      "symbol": "TRTN$B",
-      "error": "UNSUPPORTED_SYMBOL_FORMAT"
-    },
-    {
-      "symbol": "TRTN$C",
-      "error": "UNSUPPORTED_SYMBOL_FORMAT"
-    },
-    {
-      "symbol": "TRTN$E",
-      "error": "UNSUPPORTED_SYMBOL_FORMAT"
-    },
-    {
-      "symbol": "TRTN$F",
-      "error": "UNSUPPORTED_SYMBOL_FORMAT"
-    },
-    {
-      "symbol": "TRTN$D",
-      "error": "UNSUPPORTED_SYMBOL_FORMAT"
-    },
-    {
-      "symbol": "TRTN$A",
-      "error": "UNSUPPORTED_SYMBOL_FORMAT"
-    },
-    {
-      "symbol": "TRTN$G",
-      "error": "UNSUPPORTED_SYMBOL_FORMAT"
-    },
-    {
-      "symbol": "TRU",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "TRUP",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TRV",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TRVI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TRX",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TRXB",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TSAT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TSBK",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TSCO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TSEM",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TSHA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TSI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TSLA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TSLX",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TSM",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "TSN",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TSQ",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TSSI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "TT",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "TTAM",
@@ -405,15 +305,115 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "TRTX",
+      "symbol": "UEC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "UEIC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "UFCS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "UFG",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "UFI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "UFPI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "UFPT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "UG",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "UGI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "UHAL",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "UHAL.B",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "UHS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "UHT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "UI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "UIS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "UK",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "ULBI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "ULCC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "ULH",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "ULS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "ULTA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "UMAC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "UMBF",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "UMC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "UMH",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "TSQ",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "TRUG",
+      "symbol": "TSSI",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "TRT",
+      "symbol": "TT",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
@@ -423,5 +423,7 @@
     "Heuristic scores are NOT calibrated probabilities",
     "US market holiday handling is approximate; stale bars are rejected",
     "Do not trade based solely on this screen"
+  ]
+}   "Do not trade based solely on this screen"
   ]
 }

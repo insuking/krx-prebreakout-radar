@@ -1,120 +1,24 @@
 {
-  "generated_utc": "2026-12-02T18:25:08.520011+00:00",
-  "universe_snapshot_utc": "2026-12-02T18:24:50.576634+00:00",
+  "generated_utc": "2026-12-24T03:37:00.834155+00:00",
+  "universe_snapshot_utc": "2026-12-24T03:36:42.348104+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6210,
+  "universe_count": 6184,
   "batch_offset": 3200,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-12-01",
+  "last_completed_session_estimate": "2026-12-23",
   "candidates": [],
   "failures": [
     {
-      "symbol": "LATAU",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "LAZ",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LB",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LBGJ",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LBRT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LBRX",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LBTYA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LBTYB",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LBTYK",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LCCC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LCCCU",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LCFY",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LCID",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LCII",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LCLN",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LCNB",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LCTX",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LCU",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LCUT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LDI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LDOS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LDP",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "LE",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LEA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "LECO",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "LEDR",
@@ -337,6 +241,10 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
+      "symbol": "LIS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
       "symbol": "LITE",
       "error": "SOURCE_DENIED_SKIPPED"
     },
@@ -405,15 +313,107 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "LAUR",
+      "symbol": "LNC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LND",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LNG",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LNKS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LNN",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LNSR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LNT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LNTH",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LNZA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LOAN",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LOAR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LOB",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LOBO",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LOCL",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LOCO",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LODE",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LOGI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LOMA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LONA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LOOP",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LOPE",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LOVE",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LOVI",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "LECO",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "LAWR",
+      "symbol": "LEA",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "LAW",
+      "symbol": "LDP",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
@@ -423,5 +423,7 @@
     "Heuristic scores are NOT calibrated probabilities",
     "US market holiday handling is approximate; stale bars are rejected",
     "Do not trade based solely on this screen"
+  ]
+}
   ]
 }}
