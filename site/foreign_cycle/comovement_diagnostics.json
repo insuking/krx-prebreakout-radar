@@ -10,7 +10,7 @@
     {
       "code": "000270",
       "asof": "2026-12-24",
-      "observations": 291,
+      "observations": 290,
       "last_60d_joint_buy_days": 5,
       "last_60d_joint_sell_days": 7,
       "last_60d_opposite_direction_days": 27,
@@ -23,7 +23,7 @@
     {
       "code": "000660",
       "asof": "2026-12-24",
-      "observations": 291,
+      "observations": 290,
       "last_60d_joint_buy_days": 4,
       "last_60d_joint_sell_days": 23,
       "last_60d_opposite_direction_days": 29,
@@ -36,7 +36,7 @@
     {
       "code": "005380",
       "asof": "2026-12-24",
-      "observations": 291,
+      "observations": 290,
       "last_60d_joint_buy_days": 14,
       "last_60d_joint_sell_days": 12,
       "last_60d_opposite_direction_days": 29,
@@ -49,7 +49,7 @@
     {
       "code": "005930",
       "asof": "2026-12-24",
-      "observations": 291,
+      "observations": 290,
       "last_60d_joint_buy_days": 11,
       "last_60d_joint_sell_days": 16,
       "last_60d_opposite_direction_days": 28,
@@ -62,7 +62,7 @@
     {
       "code": "012450",
       "asof": "2026-12-24",
-      "observations": 291,
+      "observations": 290,
       "last_60d_joint_buy_days": 9,
       "last_60d_joint_sell_days": 9,
       "last_60d_opposite_direction_days": 36,
@@ -75,7 +75,7 @@
     {
       "code": "035420",
       "asof": "2026-12-24",
-      "observations": 291,
+      "observations": 290,
       "last_60d_joint_buy_days": 19,
       "last_60d_joint_sell_days": 20,
       "last_60d_opposite_direction_days": 33,
@@ -88,7 +88,7 @@
     {
       "code": "055550",
       "asof": "2026-12-24",
-      "observations": 291,
+      "observations": 290,
       "last_60d_joint_buy_days": 6,
       "last_60d_joint_sell_days": 5,
       "last_60d_opposite_direction_days": 29,
@@ -101,7 +101,7 @@
     {
       "code": "068270",
       "asof": "2026-12-24",
-      "observations": 291,
+      "observations": 290,
       "last_60d_joint_buy_days": 15,
       "last_60d_joint_sell_days": 3,
       "last_60d_opposite_direction_days": 23,
@@ -114,7 +114,7 @@
     {
       "code": "105560",
       "asof": "2026-12-24",
-      "observations": 291,
+      "observations": 290,
       "last_60d_joint_buy_days": 6,
       "last_60d_joint_sell_days": 7,
       "last_60d_opposite_direction_days": 28,
@@ -127,7 +127,7 @@
     {
       "code": "373220",
       "asof": "2026-12-24",
-      "observations": 291,
+      "observations": 290,
       "last_60d_joint_buy_days": 9,
       "last_60d_joint_sell_days": 3,
       "last_60d_opposite_direction_days": 29,
