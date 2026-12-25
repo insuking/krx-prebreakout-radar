@@ -1,48 +1,24 @@
 {
-  "generated_utc": "2026-12-22T04:04:55.899776+00:00",
-  "universe_snapshot_utc": "2026-12-22T04:04:36.749379+00:00",
+  "generated_utc": "2026-12-25T03:18:33.251132+00:00",
+  "universe_snapshot_utc": "2026-12-25T03:18:16.426162+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6189,
+  "universe_count": 6184,
   "batch_offset": 2800,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-12-21",
+  "last_completed_session_estimate": "2026-12-24",
   "candidates": [],
   "failures": [
     {
-      "symbol": "IGI",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "IGIC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "IGR",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "IHRT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "IHS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "IHT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "IIF",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "III",
@@ -405,15 +381,39 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "IGC",
+      "symbol": "IOTR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "IOVA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "IP",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "IPAR",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "IPDN",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "IPGP",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "IHT",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "IGACU",
+      "symbol": "IHRT",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "IGD",
+      "symbol": "IIF",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
@@ -424,4 +424,4 @@
     "US market holiday handling is approximate; stale bars are rejected",
     "Do not trade based solely on this screen"
   ]
-}}
+}
