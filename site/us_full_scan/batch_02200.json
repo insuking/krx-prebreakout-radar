@@ -1,32 +1,24 @@
 {
-  "generated_utc": "2026-12-23T03:32:10.855928+00:00",
-  "universe_snapshot_utc": "2026-12-23T03:31:51.347857+00:00",
+  "generated_utc": "2026-12-29T04:49:07.649888+00:00",
+  "universe_snapshot_utc": "2026-12-29T04:48:47.719681+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6188,
+  "universe_count": 6181,
   "batch_offset": 2200,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-12-22",
+  "last_completed_session_estimate": "2026-12-28",
   "candidates": [],
   "failures": [
     {
-      "symbol": "FSI",
+      "symbol": "FSLR",
       "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "FSM",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "FSP",
-      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "FSS",
@@ -186,10 +178,6 @@
     },
     {
       "symbol": "FVNNR",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "FVNNU",
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
@@ -405,15 +393,27 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "FSLR",
-      "error": "SOURCE_DENIED_BODY"
+      "symbol": "GDL",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "GDO",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "GDOT",
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "FSLY",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "FSK",
+      "symbol": "FSM",
+      "error": "SOURCE_DENIED_BODY"
+    },
+    {
+      "symbol": "FSP",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
@@ -424,4 +424,4 @@
     "US market holiday handling is approximate; stale bars are rejected",
     "Do not trade based solely on this screen"
   ]
-}}
+}

@@ -1,36 +1,24 @@
 {
-  "generated_utc": "2026-12-23T03:32:10.238623+00:00",
-  "universe_snapshot_utc": "2026-12-23T03:31:51.347857+00:00",
+  "generated_utc": "2026-12-29T04:49:06.852605+00:00",
+  "universe_snapshot_utc": "2026-12-29T04:48:47.719681+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6188,
+  "universe_count": 6181,
   "batch_offset": 1400,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-12-22",
+  "last_completed_session_estimate": "2026-12-28",
   "candidates": [],
   "failures": [
     {
-      "symbol": "CRVL",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "CRVO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "CRVS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "CRWD",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "CRWS",
@@ -405,15 +393,27 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "CRTO",
+      "symbol": "CXM",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CXT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CXW",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "CRVO",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "CRT",
+      "symbol": "CRVL",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "CRUS",
+      "symbol": "CRWD",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
@@ -424,6 +424,7 @@
     "US market holiday handling is approximate; stale bars are rejected",
     "Do not trade based solely on this screen"
   ]
+}
 }  ]
 }ries exceeded with url: /q/d/l/?s="
     },

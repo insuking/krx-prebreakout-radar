@@ -1,10 +1,10 @@
 {
-  "snapshot_utc": "2026-12-26T16:51:03.473748+00:00",
+  "snapshot_utc": "2026-12-29T04:48:47.719681+00:00",
   "source_urls": {
     "NASDAQ": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
     "OTHER": "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt"
   },
-  "count": 6184,
+  "count": 6181,
   "point_in_time_history": false,
   "coverage": "Current NASDAQ and other-exchange listed issues; preliminary stock filtering",
   "limitations": [
@@ -2051,6 +2051,13 @@
       "security_classification": "PROVISIONAL"
     },
     {
+      "symbol": "AMBX",
+      "name": "Ambros Therapeutics, Inc.  - Common Stock",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
+      "security_classification": "PROVISIONAL"
+    },
+    {
       "symbol": "AMC",
       "name": "AMC Entertainment Holdings, Inc. Class A Common Stock",
       "exchange_source": "OTHER",
@@ -3914,7 +3921,7 @@
     },
     {
       "symbol": "AWP",
-      "name": "abrdn Global Premier Properties Fund Common Shares of Beneficial Interest",
+      "name": "Aberdeen World Property Fund Common Shares of Beneficial Interest",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
       "security_classification": "PROVISIONAL"
@@ -3985,6 +3992,13 @@
     {
       "symbol": "AXINU",
       "name": "Axiom Intelligence Acquisition Corp 1 - Units",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
+      "security_classification": "PROVISIONAL"
+    },
+    {
+      "symbol": "AXMVV",
+      "name": "Axiom Solutions International, Inc. - Common Stock When Issued",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
@@ -12523,6 +12537,13 @@
       "security_classification": "PROVISIONAL"
     },
     {
+      "symbol": "EIGQ",
+      "name": "EigenQ Holdings, Inc. - Common Stock",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
+      "security_classification": "PROVISIONAL"
+    },
+    {
       "symbol": "EIIA",
       "name": "Eagle Point Institutional Income Fund 8.125% Series A Term Preferred Shares Due 2029",
       "exchange_source": "OTHER",
@@ -14070,13 +14091,6 @@
       "security_classification": "PROVISIONAL"
     },
     {
-      "symbol": "FBLG",
-      "name": "FibroBiologics, Inc. - Common Stock",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
       "symbol": "FBLL",
       "name": "Football Manager SPAC Inc. - Class A ordinary shares",
       "exchange_source": "NASDAQ",
@@ -14758,6 +14772,13 @@
     {
       "symbol": "FLEX",
       "name": "Flex Ltd. - Ordinary Shares",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
+      "security_classification": "PROVISIONAL"
+    },
+    {
+      "symbol": "FLEXV",
+      "name": "Flex Ltd. - Ex Distribution When Issued Ordinary Shares",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
@@ -15696,13 +15717,6 @@
     {
       "symbol": "FVNNR",
       "name": "Future Vision II Acquisition Corporation - Right",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "FVNNU",
-      "name": "Future Vision II Acquisition Corporation - Units",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
@@ -18578,13 +18592,6 @@
       "security_classification": "PROVISIONAL"
     },
     {
-      "symbol": "HOWL",
-      "name": "Werewolf Therapeutics, Inc. - Common Stock",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
       "symbol": "HP",
       "name": "Helmerich & Payne, Inc. Common Stock",
       "exchange_source": "OTHER",
@@ -18816,13 +18823,6 @@
       "security_classification": "PROVISIONAL"
     },
     {
-      "symbol": "HTCO",
-      "name": "High-Trend International Group - Class A Ordinary Shares",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
       "symbol": "HTCR",
       "name": "Heartcore Enterprises, Inc. - Common Stock",
       "exchange_source": "NASDAQ",
@@ -18862,6 +18862,13 @@
       "name": "Hilltop Holdings Inc.",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
+      "security_classification": "PROVISIONAL"
+    },
+    {
+      "symbol": "HTI",
+      "name": "High-Trend International Group - Class A Ordinary Shares",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
     },
     {
@@ -21317,6 +21324,13 @@
     {
       "symbol": "KBR",
       "name": "KBR, Inc. Common Stock",
+      "exchange_source": "OTHER",
+      "listing_exchange": "N",
+      "security_classification": "PROVISIONAL"
+    },
+    {
+      "symbol": "KBR.V",
+      "name": "KBR, Inc. Common Stock When-Issued",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
       "security_classification": "PROVISIONAL"
@@ -25778,6 +25792,13 @@
       "name": "Minerals Technologies Inc. Common Stock",
       "exchange_source": "OTHER",
       "listing_exchange": "N",
+      "security_classification": "PROVISIONAL"
+    },
+    {
+      "symbol": "MTXL",
+      "name": "Eos SENOLYTIX, Inc.  - Common Stock",
+      "exchange_source": "NASDAQ",
+      "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
     },
     {
@@ -31892,13 +31913,6 @@
       "security_classification": "PROVISIONAL"
     },
     {
-      "symbol": "PULM",
-      "name": "Pulmatrix, Inc. - Common Stock",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
       "symbol": "PUMP",
       "name": "ProPetro Holding Corp. Common Stock",
       "exchange_source": "OTHER",
@@ -33957,13 +33971,6 @@
       "security_classification": "PROVISIONAL"
     },
     {
-      "symbol": "RWAYL",
-      "name": "Runway Growth Finance Corp. - 7.50% Notes due 2027",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
       "symbol": "RWAYM",
       "name": "Runway Growth Finance Corp. - 7.75% Notes Due 2031",
       "exchange_source": "NASDAQ",
@@ -35561,7 +35568,7 @@
     },
     {
       "symbol": "SLBT",
-      "name": "SL Science Holding Limited - Ordinary Shares",
+      "name": "SL Science Holding Limited - Class A Ordinary Shares",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
@@ -35849,13 +35856,6 @@
     {
       "symbol": "SMTC",
       "name": "Semtech Corporation - Common Stock",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "SMTI",
-      "name": "Sanara MedTech Inc. - Common Stock",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
@@ -37165,20 +37165,6 @@
     {
       "symbol": "SVA",
       "name": "Sinovac Biotech, Ltd. - Ordinary Shares (Antigua/Barbudo)",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "SVAQ",
-      "name": "Silicon Valley Acquisition Corp. - Class A Ordinary Shares",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "SVAQU",
-      "name": "Silicon Valley Acquisition Corp. - Units",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
@@ -39606,6 +39592,13 @@
       "security_classification": "PROVISIONAL"
     },
     {
+      "symbol": "TZIC.V",
+      "name": "Trinzic, Inc. Common Stock When-Issued",
+      "exchange_source": "OTHER",
+      "listing_exchange": "N",
+      "security_classification": "PROVISIONAL"
+    },
+    {
       "symbol": "TZOO",
       "name": "Travelzoo - Common Stock",
       "exchange_source": "NASDAQ",
@@ -40021,13 +40014,6 @@
     {
       "symbol": "UPC",
       "name": "Universe Pharmaceuticals Inc - Class A Ordinary Shares",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "UPLD",
-      "name": "Upland Software, Inc. - Common Stock",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
@@ -41085,13 +41071,6 @@
     {
       "symbol": "VRM",
       "name": "Vroom, Inc. - Common Stock",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "VRNS",
-      "name": "Varonis Systems, Inc. - Common Stock",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
