@@ -1,26 +1,51 @@
 {
-  "run_at_kst": "2026-12-28T15:09:51.350931+09:00",
-  "market_open_window": true,
+  "run_at_kst": "2026-12-29T15:58:06.193124+09:00",
+  "market_open_window": false,
   "mode": "public_quote_observation_only",
   "message": "Public quote observations are not verified real-time trades. BUY disabled.",
   "results": [
     {
-      "code": "050890",
-      "name": "쏠리드",
+      "code": "204320",
+      "name": "HL만도",
       "group": "A",
-      "base_date": "2026-12-28",
-      "base_close": "11310",
-      "checked_at": "2026-12-28T15:09:51.350931+09:00",
+      "base_date": "2026-12-29",
+      "base_close": "47200",
+      "checked_at": "2026-12-29T15:58:06.193124+09:00",
       "status": "WATCH",
       "verified_gates": 0,
       "required_gates": 5,
       "errors": [
         "실시간성/거래일 확인 불가: 매수 신호 불허"
       ],
-      "public_display_price": 11100.0,
-      "quote_timestamp": "2026-12-28T15:09:22+09:00",
+      "public_display_price": 47400.0,
+      "quote_timestamp": "2026-12-29T15:57:23+09:00",
       "quote_source": "Naver mobile public endpoint (may be delayed)",
-      "price_vs_previous_close_pct": -1.86,
+      "price_vs_previous_close_pct": 0.42,
+      "gates": {
+        "quote_freshness": "UNVERIFIED",
+        "opening_support": "UNVERIFIED",
+        "vwap": "UNVERIFIED",
+        "intraday_rvol": "UNVERIFIED",
+        "investor_flow_and_relative_strength": "UNVERIFIED"
+      }
+    },
+    {
+      "code": "098070",
+      "name": "한텍",
+      "group": "A",
+      "base_date": "2026-12-29",
+      "base_close": "19000",
+      "checked_at": "2026-12-29T15:58:06.193124+09:00",
+      "status": "WATCH",
+      "verified_gates": 0,
+      "required_gates": 5,
+      "errors": [
+        "실시간성/거래일 확인 불가: 매수 신호 불허"
+      ],
+      "public_display_price": 18940.0,
+      "quote_timestamp": "2026-12-29T15:57:26+09:00",
+      "quote_source": "Naver mobile public endpoint (may be delayed)",
+      "price_vs_previous_close_pct": -0.32,
       "gates": {
         "quote_freshness": "UNVERIFIED",
         "opening_support": "UNVERIFIED",
@@ -33,69 +58,19 @@
       "code": "090460",
       "name": "비에이치",
       "group": "A",
-      "base_date": "2026-12-28",
-      "base_close": "19870",
-      "checked_at": "2026-12-28T15:09:51.350931+09:00",
+      "base_date": "2026-12-29",
+      "base_close": "19970",
+      "checked_at": "2026-12-29T15:58:06.193124+09:00",
       "status": "WATCH",
       "verified_gates": 0,
       "required_gates": 5,
       "errors": [
         "실시간성/거래일 확인 불가: 매수 신호 불허"
       ],
-      "public_display_price": 20050.0,
-      "quote_timestamp": "2026-12-28T15:09:23+09:00",
+      "public_display_price": 20100.0,
+      "quote_timestamp": "2026-12-29T15:57:24+09:00",
       "quote_source": "Naver mobile public endpoint (may be delayed)",
-      "price_vs_previous_close_pct": 0.91,
-      "gates": {
-        "quote_freshness": "UNVERIFIED",
-        "opening_support": "UNVERIFIED",
-        "vwap": "UNVERIFIED",
-        "intraday_rvol": "UNVERIFIED",
-        "investor_flow_and_relative_strength": "UNVERIFIED"
-      }
-    },
-    {
-      "code": "009520",
-      "name": "포스코엠텍",
-      "group": "A",
-      "base_date": "2026-12-28",
-      "base_close": "11950",
-      "checked_at": "2026-12-28T15:09:51.350931+09:00",
-      "status": "WATCH",
-      "verified_gates": 0,
-      "required_gates": 5,
-      "errors": [
-        "실시간성/거래일 확인 불가: 매수 신호 불허"
-      ],
-      "public_display_price": 11910.0,
-      "quote_timestamp": "2026-12-28T15:09:22+09:00",
-      "quote_source": "Naver mobile public endpoint (may be delayed)",
-      "price_vs_previous_close_pct": -0.33,
-      "gates": {
-        "quote_freshness": "UNVERIFIED",
-        "opening_support": "UNVERIFIED",
-        "vwap": "UNVERIFIED",
-        "intraday_rvol": "UNVERIFIED",
-        "investor_flow_and_relative_strength": "UNVERIFIED"
-      }
-    },
-    {
-      "code": "027360",
-      "name": "아주IB투자",
-      "group": "B",
-      "base_date": "2026-12-28",
-      "base_close": "5060",
-      "checked_at": "2026-12-28T15:09:51.350931+09:00",
-      "status": "WATCH",
-      "verified_gates": 0,
-      "required_gates": 5,
-      "errors": [
-        "실시간성/거래일 확인 불가: 매수 신호 불허"
-      ],
-      "public_display_price": 5020.0,
-      "quote_timestamp": "2026-12-28T15:09:22+09:00",
-      "quote_source": "Naver mobile public endpoint (may be delayed)",
-      "price_vs_previous_close_pct": -0.79,
+      "price_vs_previous_close_pct": 0.65,
       "gates": {
         "quote_freshness": "UNVERIFIED",
         "opening_support": "UNVERIFIED",
@@ -108,19 +83,19 @@
       "code": "130660",
       "name": "한전산업",
       "group": "B",
-      "base_date": "2026-12-28",
-      "base_close": "10010",
-      "checked_at": "2026-12-28T15:09:51.350931+09:00",
+      "base_date": "2026-12-29",
+      "base_close": "9920",
+      "checked_at": "2026-12-29T15:58:06.193124+09:00",
       "status": "WATCH",
       "verified_gates": 0,
       "required_gates": 5,
       "errors": [
         "실시간성/거래일 확인 불가: 매수 신호 불허"
       ],
-      "public_display_price": 9960.0,
-      "quote_timestamp": "2026-12-28T15:09:21+09:00",
+      "public_display_price": 10010.0,
+      "quote_timestamp": "2026-12-29T15:57:22+09:00",
       "quote_source": "Naver mobile public endpoint (may be delayed)",
-      "price_vs_previous_close_pct": -0.5,
+      "price_vs_previous_close_pct": 0.91,
       "gates": {
         "quote_freshness": "UNVERIFIED",
         "opening_support": "UNVERIFIED",
@@ -130,22 +105,47 @@
       }
     },
     {
-      "code": "012790",
-      "name": "신일제약",
+      "code": "027360",
+      "name": "아주IB투자",
       "group": "B",
-      "base_date": "2026-12-28",
-      "base_close": "7910",
-      "checked_at": "2026-12-28T15:09:51.350931+09:00",
+      "base_date": "2026-12-29",
+      "base_close": "5130",
+      "checked_at": "2026-12-29T15:58:06.193124+09:00",
       "status": "WATCH",
       "verified_gates": 0,
       "required_gates": 5,
       "errors": [
         "실시간성/거래일 확인 불가: 매수 신호 불허"
       ],
-      "public_display_price": 7690.0,
-      "quote_timestamp": "2026-12-28T15:09:25+09:00",
+      "public_display_price": 5170.0,
+      "quote_timestamp": "2026-12-29T15:57:22+09:00",
       "quote_source": "Naver mobile public endpoint (may be delayed)",
-      "price_vs_previous_close_pct": -2.78,
+      "price_vs_previous_close_pct": 0.78,
+      "gates": {
+        "quote_freshness": "UNVERIFIED",
+        "opening_support": "UNVERIFIED",
+        "vwap": "UNVERIFIED",
+        "intraday_rvol": "UNVERIFIED",
+        "investor_flow_and_relative_strength": "UNVERIFIED"
+      }
+    },
+    {
+      "code": "009520",
+      "name": "포스코엠텍",
+      "group": "B",
+      "base_date": "2026-12-29",
+      "base_close": "12190",
+      "checked_at": "2026-12-29T15:58:06.193124+09:00",
+      "status": "WATCH",
+      "verified_gates": 0,
+      "required_gates": 5,
+      "errors": [
+        "실시간성/거래일 확인 불가: 매수 신호 불허"
+      ],
+      "public_display_price": 12350.0,
+      "quote_timestamp": "2026-12-29T15:58:11+09:00",
+      "quote_source": "Naver mobile public endpoint (may be delayed)",
+      "price_vs_previous_close_pct": 1.31,
       "gates": {
         "quote_freshness": "UNVERIFIED",
         "opening_support": "UNVERIFIED",
