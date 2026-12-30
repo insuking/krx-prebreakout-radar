@@ -1,68 +1,40 @@
 {
-  "generated_utc": "2026-12-25T03:18:35.422262+00:00",
-  "universe_snapshot_utc": "2026-12-25T03:18:16.426162+00:00",
+  "generated_utc": "2026-12-30T03:39:44.271295+00:00",
+  "universe_snapshot_utc": "2026-12-30T03:39:21.763363+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6184,
+  "universe_count": 6177,
   "batch_offset": 6000,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-12-24",
+  "last_completed_session_estimate": "2026-12-29",
   "candidates": [],
   "failures": [
     {
-      "symbol": "WPM",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "WQEY",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "WRAP",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "WRB",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "WRB$E",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "WRB$F",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "UNSUPPORTED_SYMBOL_FORMAT"
     },
     {
       "symbol": "WRB$G",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "UNSUPPORTED_SYMBOL_FORMAT"
+    },
+    {
+      "symbol": "WRB$E",
+      "error": "UNSUPPORTED_SYMBOL_FORMAT"
     },
     {
       "symbol": "WRB$H",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "WRBY",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "WRLD",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "UNSUPPORTED_SYMBOL_FORMAT"
     },
     {
       "symbol": "WRN",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "WS",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "WSBC",
@@ -405,15 +377,43 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "WPAC",
+      "symbol": "XSLL",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "XSLLU",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "XTER",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "XTERU",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "XTIA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "XTND",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "XTNT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "WS",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "WPC",
+      "symbol": "WRBY",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "WPAC.U",
+      "symbol": "WRLD",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
@@ -424,4 +424,4 @@
     "US market holiday handling is approximate; stale bars are rejected",
     "Do not trade based solely on this screen"
   ]
-}}
+}

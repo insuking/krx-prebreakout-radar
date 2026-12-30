@@ -1,24 +1,32 @@
 {
-  "generated_utc": "2026-12-25T03:18:33.251132+00:00",
-  "universe_snapshot_utc": "2026-12-25T03:18:16.426162+00:00",
+  "generated_utc": "2026-12-30T03:39:41.735450+00:00",
+  "universe_snapshot_utc": "2026-12-30T03:39:21.763363+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6184,
+  "universe_count": 6177,
   "batch_offset": 2800,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-12-24",
+  "last_completed_session_estimate": "2026-12-29",
   "candidates": [],
   "failures": [
     {
-      "symbol": "IHS",
+      "symbol": "IGR",
       "error": "SOURCE_DENIED_BODY"
+    },
+    {
+      "symbol": "IHT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "IIF",
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "III",
@@ -397,23 +405,15 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "IPDN",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "IPGP",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "IHT",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
       "symbol": "IHRT",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "IIF",
+      "symbol": "IHS",
+      "error": "SOURCE_DENIED_BODY"
+    },
+    {
+      "symbol": "IGIC",
       "error": "SOURCE_DENIED_BODY"
     }
   ],

@@ -1,40 +1,24 @@
 {
-  "generated_utc": "2026-12-22T04:04:56.497535+00:00",
-  "universe_snapshot_utc": "2026-12-22T04:04:36.749379+00:00",
+  "generated_utc": "2026-12-30T03:39:42.373875+00:00",
+  "universe_snapshot_utc": "2026-12-30T03:39:21.763363+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6189,
+  "universe_count": 6177,
   "batch_offset": 3600,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-12-21",
+  "last_completed_session_estimate": "2026-12-29",
   "candidates": [],
   "failures": [
     {
-      "symbol": "MOVE",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "MPA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "MPAA",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "MPB",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "MPC",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "MPLT",
@@ -349,6 +333,10 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
+      "symbol": "MTXL",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
       "symbol": "MTZ",
       "error": "SOURCE_DENIED_SKIPPED"
     },
@@ -405,15 +393,27 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "MOS",
+      "symbol": "MWA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MWG",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MWH",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "MPB",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "MP",
+      "symbol": "MPAA",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "MOV",
+      "symbol": "MPA",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
@@ -424,5 +424,4 @@
     "US market holiday handling is approximate; stale bars are rejected",
     "Do not trade based solely on this screen"
   ]
-}} ]
-}}
+}

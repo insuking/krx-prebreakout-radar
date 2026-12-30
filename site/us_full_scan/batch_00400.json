@@ -1,24 +1,28 @@
 {
-  "generated_utc": "2026-12-22T04:04:54.025871+00:00",
-  "universe_snapshot_utc": "2026-12-22T04:04:36.749379+00:00",
+  "generated_utc": "2026-12-30T03:39:39.818870+00:00",
+  "universe_snapshot_utc": "2026-12-30T03:39:21.763363+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6189,
+  "universe_count": 6177,
   "batch_offset": 400,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-12-21",
+  "last_completed_session_estimate": "2026-12-29",
   "candidates": [],
   "failures": [
     {
       "symbol": "ARAY",
       "error": "SOURCE_DENIED_BODY"
+    },
+    {
+      "symbol": "ARBB",
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "ARBE",
@@ -401,19 +405,15 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "ATO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "ARBB",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
       "symbol": "AR",
       "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "ARAI",
+      "error": "SOURCE_DENIED_BODY"
+    },
+    {
+      "symbol": "AQST",
       "error": "SOURCE_DENIED_BODY"
     }
   ],

@@ -1,10 +1,10 @@
 {
-  "snapshot_utc": "2026-12-29T18:49:45.110804+00:00",
+  "snapshot_utc": "2026-12-30T03:39:21.763363+00:00",
   "source_urls": {
     "NASDAQ": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
     "OTHER": "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt"
   },
-  "count": 6182,
+  "count": 6177,
   "point_in_time_history": false,
   "coverage": "Current NASDAQ and other-exchange listed issues; preliminary stock filtering",
   "limitations": [
@@ -23065,13 +23065,6 @@
       "security_classification": "PROVISIONAL"
     },
     {
-      "symbol": "LOCL",
-      "name": "Local Bounti Corporation Common Stock",
-      "exchange_source": "OTHER",
-      "listing_exchange": "N",
-      "security_classification": "PROVISIONAL"
-    },
-    {
       "symbol": "LOCO",
       "name": "El Pollo Loco Holdings, Inc. - Common Stock",
       "exchange_source": "NASDAQ",
@@ -24411,13 +24404,6 @@
     {
       "symbol": "MFIC",
       "name": "MidCap Financial Investment Corporation - Closed End Fund",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "MFICL",
-      "name": "MidCap Financial Investment Corporation - 8.00% Notes due 2028",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
@@ -27547,13 +27533,6 @@
     {
       "symbol": "NSLR",
       "name": "Neostellar Capital Corp. - Closed End Fund",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "NSLRL",
-      "name": "Neostellar Capital Corp. - 6.00% Notes due 2026",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"
@@ -33194,13 +33173,6 @@
       "security_classification": "PROVISIONAL"
     },
     {
-      "symbol": "RILYG",
-      "name": "BRC Group Holdings, Inc. - 5.00% Senior Notes due 2026",
-      "exchange_source": "NASDAQ",
-      "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
       "symbol": "RILYT",
       "name": "BRC Group Holdings, Inc. - 6.00% Senior Notes Due 2028",
       "exchange_source": "NASDAQ",
@@ -34542,13 +34514,6 @@
       "name": "Southern Cross Acquisition II Corp. - Units",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
-      "security_classification": "PROVISIONAL"
-    },
-    {
-      "symbol": "SCCD",
-      "name": "Sachem Capital Corp. 6.00% Notes due 2026",
-      "exchange_source": "OTHER",
-      "listing_exchange": "A",
       "security_classification": "PROVISIONAL"
     },
     {

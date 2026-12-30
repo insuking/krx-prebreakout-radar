@@ -1,40 +1,24 @@
 {
-  "generated_utc": "2026-12-25T03:18:34.971115+00:00",
-  "universe_snapshot_utc": "2026-12-25T03:18:16.426162+00:00",
+  "generated_utc": "2026-12-30T03:39:43.615018+00:00",
+  "universe_snapshot_utc": "2026-12-30T03:39:21.763363+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6184,
+  "universe_count": 6177,
   "batch_offset": 5200,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-12-24",
+  "last_completed_session_estimate": "2026-12-29",
   "candidates": [],
   "failures": [
     {
-      "symbol": "SPRC",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "SPRY",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SPSC",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "SPT",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "SPTX",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "SPWH",
@@ -405,15 +389,31 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "SPRO",
+      "symbol": "SUNC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SUNE",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SUNS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SUPA",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "SPSC",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "SPRU",
+      "symbol": "SPTX",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "SPRB",
+      "symbol": "SPRY",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
