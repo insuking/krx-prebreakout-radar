@@ -1,10 +1,10 @@
 {
-  "snapshot_utc": "2026-12-30T18:26:25.780292+00:00",
+  "snapshot_utc": "2026-12-31T03:48:08.204846+00:00",
   "source_urls": {
     "NASDAQ": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
     "OTHER": "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt"
   },
-  "count": 6177,
+  "count": 6176,
   "point_in_time_history": false,
   "coverage": "Current NASDAQ and other-exchange listed issues; preliminary stock filtering",
   "limitations": [
@@ -22631,13 +22631,6 @@
       "security_classification": "PROVISIONAL"
     },
     {
-      "symbol": "LGCY",
-      "name": "Legacy Education Inc. Common Stock",
-      "exchange_source": "OTHER",
-      "listing_exchange": "A",
-      "security_classification": "PROVISIONAL"
-    },
-    {
       "symbol": "LGI",
       "name": "Lazard Global Total Return and Income Fund Common Stock",
       "exchange_source": "OTHER",
@@ -35596,7 +35589,7 @@
     },
     {
       "symbol": "SLGL",
-      "name": "Sol-Gel Technologies Ltd. - Ordinary Shares",
+      "name": "Sol-Gel Therapeutics Ltd. - Ordinary Shares",
       "exchange_source": "NASDAQ",
       "listing_exchange": "NASDAQ",
       "security_classification": "PROVISIONAL"

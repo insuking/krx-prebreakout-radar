@@ -1,24 +1,32 @@
 {
-  "generated_utc": "2026-12-11T12:13:42.674689+00:00",
-  "universe_snapshot_utc": "2026-12-11T12:13:27.335224+00:00",
+  "generated_utc": "2026-12-31T03:48:27.254961+00:00",
+  "universe_snapshot_utc": "2026-12-31T03:48:08.204846+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6196,
+  "universe_count": 6176,
   "batch_offset": 100,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-12-10",
+  "last_completed_session_estimate": "2026-12-30",
   "candidates": [],
   "failures": [
     {
-      "symbol": "ADP",
+      "symbol": "ADMA",
       "error": "SOURCE_DENIED_BODY"
+    },
+    {
+      "symbol": "ADP",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "ADPT",
+      "error": "SOURCE_DENIED_SKIPPED"
     },
     {
       "symbol": "ADRX",
@@ -397,19 +405,11 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "AIN",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "AIO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "ADPT",
+      "symbol": "ADM",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "ADMA",
+      "symbol": "ADIG",
       "error": "SOURCE_DENIED_BODY"
     },
     {
@@ -424,7 +424,7 @@
     "US market holiday handling is approximate; stale bars are rejected",
     "Do not trade based solely on this screen"
   ]
-}s exceeded with url: /q/d/l/?s="
+} exceeded with url: /q/d/l/?s="
     },
     {
       "symbol": "AGBK",
