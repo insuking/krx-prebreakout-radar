@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-30T15:08:30.477026+09:00",
+  "run_at_kst": "2026-12-31T15:07:14.743795+09:00",
   "market_open_window": true,
   "mode": "public_quote_observation_only",
   "message": "Public quote observations are not verified real-time trades. BUY disabled.",
@@ -10,7 +10,7 @@
       "group": "A",
       "base_date": "2026-12-30",
       "base_close": "27300",
-      "checked_at": "2026-12-30T15:08:30.477026+09:00",
+      "checked_at": "2026-12-31T15:07:14.743795+09:00",
       "status": "WATCH",
       "verified_gates": 0,
       "required_gates": 5,
@@ -18,7 +18,7 @@
         "실시간성/거래일 확인 불가: 매수 신호 불허"
       ],
       "public_display_price": 27200.0,
-      "quote_timestamp": "2026-12-30T15:08:16+09:00",
+      "quote_timestamp": "2026-12-30T20:20:25+09:00",
       "quote_source": "Naver mobile public endpoint (may be delayed)",
       "price_vs_previous_close_pct": -0.37,
       "gates": {
@@ -35,17 +35,17 @@
       "group": "A",
       "base_date": "2026-12-30",
       "base_close": "29200",
-      "checked_at": "2026-12-30T15:08:30.477026+09:00",
+      "checked_at": "2026-12-31T15:07:14.743795+09:00",
       "status": "WATCH",
       "verified_gates": 0,
       "required_gates": 5,
       "errors": [
         "실시간성/거래일 확인 불가: 매수 신호 불허"
       ],
-      "public_display_price": 29550.0,
-      "quote_timestamp": "2026-12-30T15:07:24+09:00",
+      "public_display_price": 29800.0,
+      "quote_timestamp": "2026-12-30T20:20:24+09:00",
       "quote_source": "Naver mobile public endpoint (may be delayed)",
-      "price_vs_previous_close_pct": 1.2,
+      "price_vs_previous_close_pct": 2.05,
       "gates": {
         "quote_freshness": "UNVERIFIED",
         "opening_support": "UNVERIFIED",
@@ -60,17 +60,17 @@
       "group": "A",
       "base_date": "2026-12-30",
       "base_close": "10730",
-      "checked_at": "2026-12-30T15:08:30.477026+09:00",
+      "checked_at": "2026-12-31T15:07:14.743795+09:00",
       "status": "WATCH",
       "verified_gates": 0,
       "required_gates": 5,
       "errors": [
         "실시간성/거래일 확인 불가: 매수 신호 불허"
       ],
-      "public_display_price": 10670.0,
-      "quote_timestamp": "2026-12-30T15:08:16+09:00",
+      "public_display_price": 10790.0,
+      "quote_timestamp": "2026-12-30T20:20:23+09:00",
       "quote_source": "Naver mobile public endpoint (may be delayed)",
-      "price_vs_previous_close_pct": -0.56,
+      "price_vs_previous_close_pct": 0.56,
       "gates": {
         "quote_freshness": "UNVERIFIED",
         "opening_support": "UNVERIFIED",
@@ -85,17 +85,17 @@
       "group": "B",
       "base_date": "2026-12-30",
       "base_close": "2280",
-      "checked_at": "2026-12-30T15:08:30.477026+09:00",
+      "checked_at": "2026-12-31T15:07:14.743795+09:00",
       "status": "WATCH",
       "verified_gates": 0,
       "required_gates": 5,
       "errors": [
         "실시간성/거래일 확인 불가: 매수 신호 불허"
       ],
-      "public_display_price": 2290.0,
-      "quote_timestamp": "2026-12-30T15:08:25+09:00",
+      "public_display_price": 2280.0,
+      "quote_timestamp": "2026-12-30T20:20:25+09:00",
       "quote_source": "Naver mobile public endpoint (may be delayed)",
-      "price_vs_previous_close_pct": 0.44,
+      "price_vs_previous_close_pct": 0.0,
       "gates": {
         "quote_freshness": "UNVERIFIED",
         "opening_support": "UNVERIFIED",
@@ -110,17 +110,17 @@
       "group": "B",
       "base_date": "2026-12-30",
       "base_close": "10400",
-      "checked_at": "2026-12-30T15:08:30.477026+09:00",
+      "checked_at": "2026-12-31T15:07:14.743795+09:00",
       "status": "WATCH",
       "verified_gates": 0,
       "required_gates": 5,
       "errors": [
         "실시간성/거래일 확인 불가: 매수 신호 불허"
       ],
-      "public_display_price": 10330.0,
-      "quote_timestamp": "2026-12-30T15:08:24+09:00",
+      "public_display_price": 10480.0,
+      "quote_timestamp": "2026-12-30T20:20:25+09:00",
       "quote_source": "Naver mobile public endpoint (may be delayed)",
-      "price_vs_previous_close_pct": -0.67,
+      "price_vs_previous_close_pct": 0.77,
       "gates": {
         "quote_freshness": "UNVERIFIED",
         "opening_support": "UNVERIFIED",
@@ -135,15 +135,90 @@
       "group": "B",
       "base_date": "2026-12-30",
       "base_close": "30400",
-      "checked_at": "2026-12-30T15:08:30.477026+09:00",
+      "checked_at": "2026-12-31T15:07:14.743795+09:00",
       "status": "WATCH",
       "verified_gates": 0,
       "required_gates": 5,
       "errors": [
         "실시간성/거래일 확인 불가: 매수 신호 불허"
       ],
-      "public_display_price": 30400.0,
-      "quote_timestamp": "2026-12-30T15:08:23+09:00",
+      "public_display_price": 31000.0,
+      "quote_timestamp": "2026-12-30T20:20:24+09:00",
+      "quote_source": "Naver mobile public endpoint (may be delayed)",
+      "price_vs_previous_close_pct": 1.97,
+      "gates": {
+        "quote_freshness": "UNVERIFIED",
+        "opening_support": "UNVERIFIED",
+        "vwap": "UNVERIFIED",
+        "intraday_rvol": "UNVERIFIED",
+        "investor_flow_and_relative_strength": "UNVERIFIED"
+      }
+    },
+    {
+      "code": "272290",
+      "name": "이녹스첨단소재",
+      "group": "A",
+      "base_date": "2026-12-30",
+      "base_close": "15780",
+      "checked_at": "2026-12-31T15:07:14.743795+09:00",
+      "status": "WATCH",
+      "verified_gates": 0,
+      "required_gates": 5,
+      "errors": [
+        "실시간성/거래일 확인 불가: 매수 신호 불허"
+      ],
+      "public_display_price": 15780.0,
+      "quote_timestamp": "2026-12-30T20:20:26+09:00",
+      "quote_source": "Naver mobile public endpoint (may be delayed)",
+      "price_vs_previous_close_pct": 0.0,
+      "gates": {
+        "quote_freshness": "UNVERIFIED",
+        "opening_support": "UNVERIFIED",
+        "vwap": "UNVERIFIED",
+        "intraday_rvol": "UNVERIFIED",
+        "investor_flow_and_relative_strength": "UNVERIFIED"
+      }
+    },
+    {
+      "code": "108860",
+      "name": "셀바스AI",
+      "group": "A",
+      "base_date": "2026-12-30",
+      "base_close": "9430",
+      "checked_at": "2026-12-31T15:07:14.743795+09:00",
+      "status": "WATCH",
+      "verified_gates": 0,
+      "required_gates": 5,
+      "errors": [
+        "실시간성/거래일 확인 불가: 매수 신호 불허"
+      ],
+      "public_display_price": 9430.0,
+      "quote_timestamp": "2026-12-30T20:20:26+09:00",
+      "quote_source": "Naver mobile public endpoint (may be delayed)",
+      "price_vs_previous_close_pct": 0.0,
+      "gates": {
+        "quote_freshness": "UNVERIFIED",
+        "opening_support": "UNVERIFIED",
+        "vwap": "UNVERIFIED",
+        "intraday_rvol": "UNVERIFIED",
+        "investor_flow_and_relative_strength": "UNVERIFIED"
+      }
+    },
+    {
+      "code": "130660",
+      "name": "한전산업",
+      "group": "B",
+      "base_date": "2026-12-30",
+      "base_close": "10010",
+      "checked_at": "2026-12-31T15:07:14.743795+09:00",
+      "status": "WATCH",
+      "verified_gates": 0,
+      "required_gates": 5,
+      "errors": [
+        "실시간성/거래일 확인 불가: 매수 신호 불허"
+      ],
+      "public_display_price": 10010.0,
+      "quote_timestamp": "2026-12-30T20:20:22+09:00",
       "quote_source": "Naver mobile public endpoint (may be delayed)",
       "price_vs_previous_close_pct": 0.0,
       "gates": {
