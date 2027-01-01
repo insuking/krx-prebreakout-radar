@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-31T15:06:59.479974+09:00",
-  "auth": "NOT_RUN",
-  "quote": "NOT_RUN",
+  "checked_at": "2027-01-01T15:41:34.674158+09:00",
+  "auth": "SUCCESS",
+  "quote": "SUCCESS",
   "trading_enabled": false,
-  "error_type": "ConnectTimeout",
-  "error": "KIS verification failed; check permissions and workflow logs (credentials redacted)"
+  "sample_code": "005930",
+  "sample_price": "176500"
 }
