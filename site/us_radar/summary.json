@@ -1,7 +1,7 @@
 {
   "market": "US",
   "source": "KIS overseas dailyprice HHDFS76240000",
-  "asof_ny": "2027-01-01",
+  "asof_ny": "2027-01-02",
   "mode": "research_only_no_orders",
   "symbols_target": 25,
   "symbols_valid": 23,
