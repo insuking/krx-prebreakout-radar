@@ -1,104 +1,24 @@
 {
-  "generated_utc": "2026-12-05T04:38:52.306137+00:00",
-  "universe_snapshot_utc": "2026-12-05T04:38:35.885720+00:00",
+  "generated_utc": "2027-01-02T03:37:46.956326+00:00",
+  "universe_snapshot_utc": "2027-01-02T03:37:18.344356+00:00",
   "market": "US",
   "mode": "FREE_ONLY_RESEARCH",
   "source": "Stooq daily public CSV",
   "source_denied": true,
   "source_coverage_unverified": true,
   "historical_delistings_included": false,
-  "universe_count": 6208,
+  "universe_count": 6177,
   "batch_offset": 4500,
   "batch_requested": 100,
   "batch_success": 0,
   "batch_failed": 100,
   "workers": 4,
-  "last_completed_session_estimate": "2026-12-04",
+  "last_completed_session_estimate": "2027-01-01",
   "candidates": [],
   "failures": [
     {
-      "symbol": "PRCH",
-      "error": "SOURCE_DENIED_BODY"
-    },
-    {
-      "symbol": "PRFX",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PRG",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PRGO",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PRGS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PRH",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PRHI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PRHIZ",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PRI",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PRIM",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PRK",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PRKS",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PRLB",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PRLD",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PRM",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PRMB",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PRME",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PROF",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "PROK",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PROP",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
-      "symbol": "PROV",
-      "error": "SOURCE_DENIED_SKIPPED"
+      "error": "SOURCE_DENIED_BODY"
     },
     {
       "symbol": "PRPL",
@@ -305,10 +225,6 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "PULM",
-      "error": "SOURCE_DENIED_SKIPPED"
-    },
-    {
       "symbol": "PUMP",
       "error": "SOURCE_DENIED_SKIPPED"
     },
@@ -405,21 +321,105 @@
       "error": "SOURCE_DENIED_SKIPPED"
     },
     {
-      "symbol": "PRE",
+      "symbol": "QCLS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "QCOM",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "QCRH",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "QDEL",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "QGEN",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "QH",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "QLEP",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "QLYS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "QMCO",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "QMLS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "QNBC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "QNC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "QNME",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "QNST",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "QNT",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "QNTM",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "QQQX",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "QRED",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "QRED.U",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "QRHC",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "QS",
+      "error": "SOURCE_DENIED_SKIPPED"
+    },
+    {
+      "symbol": "PROF",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "PRDO",
+      "symbol": "PROP",
       "error": "SOURCE_DENIED_BODY"
     },
     {
-      "symbol": "PRCT",
+      "symbol": "PROV",
       "error": "SOURCE_DENIED_BODY"
     }
   ],
   "warnings": [
     "Current listings only; not point-in-time delisted universe",
-    "Stooq data license, completeness and adjustment basis  not independently validated",
+    "Stooq data license, completeness and adjustment basis not independently validated",
     "Heuristic scores are NOT calibrated probabilities",
     "US market holiday handling is approximate; stale bars are rejected",
     "Do not trade based solely on this screen"
